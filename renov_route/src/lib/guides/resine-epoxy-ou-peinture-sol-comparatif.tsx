@@ -4,8 +4,8 @@ import Link from 'next/link'
 
 export const meta: Guide = {
   slug: 'resine-epoxy-ou-peinture-sol-comparatif',
-  title: 'Résine époxy ou peinture époxy sol (garage, parking) : prix au m² et comparatif',
-  metaTitle: 'Résine époxy sol garage ou peinture : prix m²',
+  title: 'Résine ou peinture époxy pour sol de garage : comparatif des prix et de la durée',
+  metaTitle: 'Résine ou peinture époxy garage : comparatif',
   metaDescription: 'Peinture époxy sol dès 14 €/m² (3-5 ans) ou résine époxy dès 35 €/m² (8-15 ans) : prix au m², usage garage, parking, entrepôt et coût sur 10 ans.',
   publishDate: '2026-03-04',
   updatedDate: '2026-11-11',

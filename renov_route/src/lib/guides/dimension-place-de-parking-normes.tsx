@@ -292,6 +292,9 @@ export default function Content() {
         Les places réservées aux personnes à mobilité réduite répondent à des exigences
         renforcées. La <strong>dimension place de parking</strong> PMR doit permettre
         l&apos;ouverture complète des portières et le déploiement d&apos;un fauteuil roulant.
+        Les repères essentiels sont résumés ci-dessous ; le détail des{' '}
+        <Link href="/guides/dimensions-nombre-places-pmr-parking/">dimensions et du nombre de places PMR obligatoires</Link>{' '}
+        fait l&apos;objet d&apos;un guide dédié.
       </p>
       <div className="overflow-x-auto">
         <table>

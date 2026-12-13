@@ -9,7 +9,7 @@ export const meta: Guide = {
   slug: 'sol-resine-epoxy-prix-types-pose',
   title: 'Sol en résine époxy : prix au m², types, intérieur ou extérieur et pose',
   metaTitle: 'Résine époxy sol : prix au m², types et pose',
-  metaDescription: 'Sol en résine époxy : prix au m² dès 35 € posé, types (autolissant, multicouche, PU, MMA), intérieur ou extérieur, garage, étapes de pose et durée de vie.',
+  metaDescription: 'Sol en résine époxy : prix au m² dès 35 € posé, types (autolissant, multicouche, PU, MMA), intérieur ou extérieur, entrepôt, atelier, étapes de pose et durée de vie.',
   publishDate: '2026-12-13',
   updatedDate: '2026-12-13',
   category: 'prix-tarifs',

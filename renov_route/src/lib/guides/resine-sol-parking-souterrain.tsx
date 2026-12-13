@@ -5,7 +5,7 @@ import Link from 'next/link'
 export const meta: Guide = {
   slug: 'resine-sol-parking-souterrain',
   title: 'Résine sol parking souterrain : quel revêtement choisir ?',
-  metaTitle: 'Résine sol parking souterrain : prix au m²',
+  metaTitle: 'Parking souterrain : quelle résine de sol ?',
   metaDescription: 'Résine sol parking souterrain : époxy dès 35 €/m², polyuréthane dès 45 €, MMA dès 55 €. Tableau des prix pour 50 places, humidité du support et délais.',
   publishDate: '2026-03-04',
   updatedDate: '2026-07-28',
