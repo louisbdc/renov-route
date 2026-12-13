@@ -40,8 +40,9 @@ export default function Content() {
       <h2>Prix au m² selon le type de marquage</h2>
       <p>
         Le prix du marquage au sol varie considérablement selon le matériau utilisé. Chaque
-        type de peinture ou de revêtement à ses avantages en termes de durabilité, de visibilité
-        et de résistance au trafic.
+        type de peinture ou de revêtement a ses avantages en termes de durabilité, de visibilité
+        et de résistance au trafic. Pour choisir le produit lui-même, voir notre guide de la{' '}
+        <Link href="/guides/peinture-marquage-sol-parking/">peinture de marquage au sol</Link>.
       </p>
 
       <table>

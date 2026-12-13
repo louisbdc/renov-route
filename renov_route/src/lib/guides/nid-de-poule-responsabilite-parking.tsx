@@ -32,6 +32,9 @@ export default function Content() {
       <p>
         Mais la situation n'est pas toujours aussi simple. Qui est le « gestionnaire » exactement ? Le propriétaire ? Le syndic ? L'exploitant du commerce ? Et que se passe-t-il quand un piéton se blesse ? Ce guide fait le point sur la responsabilité liée aux nids de poule dans les parkings privés, les recours possibles et les solutions pour se protéger.
       </p>
+      <p>
+        Pour comprendre ce qu&apos;est un <Link href="/guides/nid-de-poule-causes-danger-reparation/">nid-de-poule</Link>, pourquoi il se forme et comment le signaler sur une route publique, consultez notre guide général.
+      </p>
 
       <h2>Qui est responsable d'un nid de poule dans un parking privé ?</h2>
       <p>

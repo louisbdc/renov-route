@@ -35,11 +35,13 @@
 
 ## Guides techniques — méthodes et matériaux
 
+- [Nid-de-poule : causes, dangers, signalement et réparation](https://renov-route.com/guides/nid-de-poule-causes-danger-reparation/) — gel-dégel et eau infiltrée, signalement au gestionnaire de voirie, résine ou enrobé
 - [Enrobé à froid vs résine pour nids de poule](https://renov-route.com/guides/enrobe-froid-vs-resine-nids-de-poule/)
 - [Comment tracer un parking](https://renov-route.com/guides/comment-tracer-parking/)
 - [Peinture marquage au sol parking](https://renov-route.com/guides/peinture-marquage-sol-parking/)
 - [Sol en résine époxy : prix, types et pose](https://renov-route.com/guides/sol-resine-epoxy-prix-types-pose/) — dès 35 €/m² posé, époxy en intérieur, polyuréthane en extérieur
 - [Résine de sol de parking](https://renov-route.com/guides/resine-sol-parking-prix-types/)
+- [Sol en résine extérieur : prix et types](https://renov-route.com/guides/resine-sol-exterieur-prix-types/) — polyuréthane dès 50 €/m², MMA dès 60 €/m², gravillonnée et drainante, pas d'époxy seule aux UV
 - [Peinture de sol de garage](https://renov-route.com/guides/peinture-sol-garage-types-application/)
 - [Sol époxy pour entrepôt](https://renov-route.com/guides/sol-epoxy-entrepot-avantages-pose/)
 - [Revêtement de sol industriel](https://renov-route.com/guides/revetement-sol-industriel-types-prix/)
@@ -54,6 +56,7 @@
 - [Ralentisseur de parking — norme](https://renov-route.com/guides/ralentisseur-parking-norme/)
 - [Dos d'âne parking — réglementation](https://renov-route.com/guides/dos-dane-parking-reglementation-pose/)
 - [Passage piéton parking — norme](https://renov-route.com/guides/passage-pieton-parking-norme/)
+- [Signalisation routière : panneaux et règles](https://renov-route.com/guides/signalisation-routiere-panneaux-regles/) — familles A, AB, B, C, D, K, formes et couleurs, 9 parties et gammes de l'IISR
 - [Panneaux PMR parking](https://renov-route.com/guides/signalisation-pmr-parking/)
 - [Panneaux de limitation de vitesse](https://renov-route.com/guides/panneau-limitation-vitesse-parking/)
 - [Signalisation PMR parking](https://renov-route.com/guides/signalisation-pmr-parking/)

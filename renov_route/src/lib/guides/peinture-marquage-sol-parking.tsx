@@ -5,7 +5,7 @@ import Link from 'next/link'
 export const meta: Guide = {
   slug: 'peinture-marquage-sol-parking',
   title: 'Peinture pour parking : choisir la bonne peinture de marquage au sol',
-  metaTitle: 'Peinture pour parking : laquelle choisir ?',
+  metaTitle: 'Peinture marquage au sol : laquelle choisir ?',
   metaDescription: 'Peinture de marquage pour parking : acrylique (2-3 ans), thermoplastique (4-6 ans) ou résine (5-10 ans) ? Tableau comparatif, prix au m², norme NF EN 1436.',
   publishDate: '2026-03-04',
   updatedDate: '2026-05-22',

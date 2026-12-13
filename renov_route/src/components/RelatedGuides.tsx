@@ -84,6 +84,7 @@ export const COMPETENCE_GUIDES: Record<string, GuideLink[]> = {
     { href: '/guides/marquage-au-sol-piste-cyclable', title: 'Marquage au sol piste cyclable' },
   ],
   'reparation-nids-de-poule': [
+    { href: '/guides/nid-de-poule-causes-danger-reparation', title: 'Nid-de-poule : causes, dangers & réparation' },
     { href: '/guides/enrobe-froid-vs-resine-nids-de-poule', title: 'Enrobé froid vs résine : comparatif nids de poule' },
     { href: '/guides/nid-de-poule-responsabilite-parking', title: 'Nid de poule & responsabilité parking' },
     { href: '/guides/reparer-nid-de-poule-soi-meme', title: 'Réparer un nid de poule soi-même' },
@@ -96,12 +97,14 @@ export const COMPETENCE_GUIDES: Record<string, GuideLink[]> = {
     { href: '/guides/resine-epoxy-ou-peinture-sol-comparatif', title: 'Résine époxy ou peinture sol : comparatif' },
     { href: '/guides/resine-sol-parking-prix-types', title: 'Résine sol parking : prix & types' },
     { href: '/guides/resine-sol-parking-souterrain', title: 'Résine sol parking souterrain' },
+    { href: '/guides/resine-sol-exterieur-prix-types', title: 'Résine sol extérieur : prix & types' },
     { href: '/guides/peinture-sol-garage-types-application', title: 'Peinture sol garage : types & application' },
     { href: '/guides/sol-epoxy-entrepot-avantages-pose', title: 'Sol époxy entrepôt : avantages & pose' },
     { href: '/guides/revetement-sol-industriel-types-prix', title: 'Revêtement sol industriel : types & prix' },
     { href: '/guides/preparation-sol-avant-resine-epoxy', title: 'Préparation sol avant résine époxy' },
   ],
   'signalisation-verticale': [
+    { href: '/guides/signalisation-routiere-panneaux-regles', title: 'Signalisation routière : panneaux & règles' },
     { href: '/guides/signalisation-parking-reglementation', title: 'Signalisation parking : réglementation' },
     { href: '/guides/signalisation-parking-copropriete', title: 'Signalisation parking copropriété' },
     { href: '/guides/signalisation-horizontale-et-verticale', title: 'Signalisation horizontale et verticale' },

@@ -4,11 +4,13 @@ import { meta as prixMarquageSolParking } from './prix-marquage-sol-parking'
 import { meta as normesPmrParking } from './normes-pmr-parking'
 import { meta as enrobeFroidVsResine } from './enrobe-froid-vs-resine-nids-de-poule'
 import { meta as nidDePouleResponsabilite } from './nid-de-poule-responsabilite-parking'
+import { meta as nidDePouleCausesDangerReparation } from './nid-de-poule-causes-danger-reparation'
 import { meta as entretienParkingSignes } from './entretien-parking-signes-renovation'
 import { meta as dimensionsPlacesPmr } from './dimensions-nombre-places-pmr-parking'
 import { meta as renovationParkingEntreprise } from './renovation-parking-entreprise'
 import { meta as coutRenovationParking } from './cout-renovation-parking'
 import { meta as signalisationPmrParking } from './signalisation-pmr-parking'
+import { meta as signalisationRoutierePanneauxRegles } from './signalisation-routiere-panneaux-regles'
 import { meta as peintureMarquageSolParking } from './peinture-marquage-sol-parking'
 import { meta as commentTracerParking } from './comment-tracer-parking'
 import { meta as ralentisseurParkingNorme } from './ralentisseur-parking-norme'
@@ -32,6 +34,7 @@ import { meta as marquageSolSupermarcheGrandeSurface } from './marquage-sol-supe
 import { meta as reparerNidDePouleSoiMeme } from './reparer-nid-de-poule-soi-meme'
 import { meta as dureeVieMarquageSolParking } from './duree-vie-marquage-sol-parking'
 import { meta as resineSolParkingSouterrain } from './resine-sol-parking-souterrain'
+import { meta as resineSolExterieurPrixTypes } from './resine-sol-exterieur-prix-types'
 import { meta as accessibiliteParkingErpNormes } from './accessibilite-parking-erp-normes'
 import { meta as preparationSolAvantResineEpoxy } from './preparation-sol-avant-resine-epoxy'
 import { meta as resineEpoxyOuPeintureSolComparatif } from './resine-epoxy-ou-peinture-sol-comparatif'
@@ -59,11 +62,13 @@ const GUIDES: Guide[] = [
   normesPmrParking,
   enrobeFroidVsResine,
   nidDePouleResponsabilite,
+  nidDePouleCausesDangerReparation,
   entretienParkingSignes,
   dimensionsPlacesPmr,
   renovationParkingEntreprise,
   coutRenovationParking,
   signalisationPmrParking,
+  signalisationRoutierePanneauxRegles,
   peintureMarquageSolParking,
   commentTracerParking,
   ralentisseurParkingNorme,
@@ -87,6 +92,7 @@ const GUIDES: Guide[] = [
   reparerNidDePouleSoiMeme,
   dureeVieMarquageSolParking,
   resineSolParkingSouterrain,
+  resineSolExterieurPrixTypes,
   accessibiliteParkingErpNormes,
   preparationSolAvantResineEpoxy,
   resineEpoxyOuPeintureSolComparatif,

@@ -30,7 +30,7 @@ export default function Content() {
         Le problème n'est pas le prestataire. Le problème, c'est le matériau. L'enrobé à froid a été conçu comme un dépannage temporaire, pas comme une réparation durable. Il existe une alternative que la plupart des gestionnaires de parking ignorent : la résine polyuréthane injectée, qui dure 5 à 10 ans contre quelques mois pour l'enrobé.
       </p>
       <p>
-        Ce guide compare les deux solutions point par point : durée de vie, prix, conditions de mise en œuvre, résistance au trafic et au gel. À la fin, vous saurez exactement laquelle choisir selon votre situation.
+        Ce guide compare les deux solutions point par point : durée de vie, prix, conditions de mise en œuvre, résistance au trafic et au gel. À la fin, vous saurez exactement laquelle choisir selon votre situation. Si vous cherchez d&apos;abord à comprendre pourquoi les <Link href="/guides/nid-de-poule-causes-danger-reparation/">nids-de-poule</Link> se forment et pourquoi ils reviennent, commencez par notre guide général.
       </p>
 
       <h2>Enrobé à froid : la solution d'urgence (et ses limites)</h2>

@@ -113,7 +113,7 @@ export default function Content() {
         La norme <strong>NF EN 12899-1</strong> définit les exigences pour les panneaux de signalisation permanents : résistance au vent, rétroréflexion du film, dimensions et colorimétrie.
       </p>
       <p>
-        L&apos;IISR, parties 1 à 6, définit la forme, la couleur, les dimensions et les règles d&apos;implantation de chaque panneau. Tout panneau installé sur voie publique doit être conforme à ces textes.
+        L&apos;IISR, parties 1 à 6, définit la forme, la couleur, les dimensions et les règles d&apos;implantation de chaque panneau. Tout panneau installé sur voie publique doit être conforme à ces textes, détaillés famille par famille dans notre guide de la <Link href="/guides/signalisation-routiere-panneaux-regles/">signalisation routière</Link>.
       </p>
 
       <h2>Tableau comparatif : signalisation horizontale vs verticale</h2>

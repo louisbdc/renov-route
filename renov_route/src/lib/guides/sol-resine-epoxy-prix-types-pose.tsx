@@ -135,9 +135,9 @@ export default function Content() {
         En intérieur, la résine époxy est le meilleur rapport prix-performance : dure, étanche, résistante aux hydrocarbures. Le support doit afficher moins de 4,5 % d&apos;humidité (6 % pour un polyuréthane), mesurée à la bombe à carbure. Le NF DTU 54.1 (NF P 62-206) exclut d&apos;ailleurs de son domaine les supports exposés à des remontées d&apos;humidité.
       </p>
 
-      <h3>Sol en résine extérieur</h3>
+      <h3>Résine époxy en extérieur</h3>
       <p>
-        Une résine époxy standard jaunit et farine sous les UV : en plein air, elle perd son aspect en quelques mois. Pour une terrasse, une allée, une rampe ou un parking aérien, on choisit un polyuréthane aliphatique, à partir de 50 €/m², ou un méthacrylate, à partir de 60 €/m². Le support extérieur subit aussi le gel et l&apos;humidité, deux contraintes que la souplesse du PU encaisse mieux.
+        Une résine époxy standard jaunit et farine sous les UV : en plein air, elle perd son aspect en quelques mois. Pour une terrasse, une allée, une rampe ou un parking aérien, on choisit un polyuréthane aliphatique, à partir de 50 €/m², ou un méthacrylate, à partir de 60 €/m². Le support extérieur subit aussi le gel et l&apos;humidité, deux contraintes que la souplesse du PU encaisse mieux. Systèmes, prix et usages sont détaillés dans notre guide de la <Link href="/guides/resine-sol-exterieur-prix-types/">résine de sol extérieur</Link>.
       </p>
       <p>
         Dans une zone couverte mais éclairée, comme un garage dont la porte reste ouverte, une couche de finition polyuréthane aliphatique sur l&apos;époxy limite le jaunissement. En extérieur, nous posons aussi des résines gravillonnées pour les cheminements piétons, comme lors de la <Link href="/realisations/lidl-normes-pmr-resine/">mise aux normes PMR de magasins Lidl</Link>.

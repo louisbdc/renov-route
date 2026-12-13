@@ -59,6 +59,38 @@ const FAQ_DATA: Record<string, FAQItem[]> = {
         "Les dimensions de référence (3,30 m x 5,00 m) sont celles de l'arrêté du 20 avril 2017, qui reste la référence pour les ERP neufs.",
     },
   ],
+  'nid-de-poule-causes-danger-reparation': [
+    {
+      question: 'Comment se forme un nid-de-poule ?',
+      answer:
+        "L'eau s'infiltre par une fissure de l'enrobé, ramollit la couche inférieure puis gèle et dégèle en écartant le revêtement. Le passage des véhicules arrache ensuite les granulats fragilisés, et le trou s'agrandit. C'est pourquoi les nids-de-poule se multiplient à la fin de l'hiver.",
+    },
+    {
+      question: 'À qui signaler un nid-de-poule sur la route ?',
+      answer:
+        "Au gestionnaire de la voie : la mairie pour une rue ou une route communale, le conseil départemental pour une route départementale, la DIR pour une route nationale, la société concessionnaire pour une autoroute. Certaines villes ont une application, comme DansMaRue à Paris ou Toodego dans la Métropole de Lyon.",
+    },
+    {
+      question: 'Un nid-de-poule peut-il endommager une voiture ?',
+      answer:
+        "Oui. Le choc de la roue au fond du trou peut couper ou faire éclater un pneu, voiler une jante, dérégler la géométrie et abîmer les amortisseurs. Après un choc violent, faites contrôler le pneu et le parallélisme, même si rien n'est visible.",
+    },
+    {
+      question: 'Peut-on être indemnisé après un pneu crevé dans un nid-de-poule ?',
+      answer:
+        "C'est possible. Sur la route publique, il faut prouver le préjudice et son lien avec la chaussée, et le juge administratif apprécie si la voie était normalement entretenue. Une garantie tous accidents peut aussi couvrir des pneus éclatés. Sur un parking privé, le recours vise le propriétaire ou le gestionnaire.",
+    },
+    {
+      question: 'Qui répare un nid-de-poule sur un parking privé ?',
+      answer:
+        "Le propriétaire ou le gestionnaire du parking : l'enseigne ou le bailleur pour un commerce, le syndic sur décision de la copropriété, l'entreprise pour son propre site. La commune n'a pas à intervenir sur un terrain privé.",
+    },
+    {
+      question: 'Quelle est la meilleure méthode pour réparer un nid-de-poule ?',
+      answer:
+        "Pour un dépannage, l'enrobé à froid, de 20 à 40 € HT par trou, tient quelques mois. Pour une réparation durable sur un parking, la résine polyuréthane, de 80 à 200 € HT par trou, tient 5 à 10 ans. Pour une grande zone affaissée, l'enrobé à chaud, à partir de 55 €/m², tient 10 à 15 ans.",
+    },
+  ],
   'nid-de-poule-responsabilite-parking': [
     {
       question:
@@ -158,6 +190,38 @@ const FAQ_DATA: Record<string, FAQItem[]> = {
       question: "Les dimensions PMR sont-elles les mêmes pour un parking souterrain ?",
       answer:
         "Oui, les dimensions au sol sont identiques. En parc de stationnement, le passage libre sous les obstacles en hauteur doit atteindre au moins 2 m sur le cheminement accessible.",
+    },
+  ],
+  'signalisation-routiere-panneaux-regles': [
+    {
+      question: 'Quels sont les différents types de panneaux de signalisation routière ?',
+      answer:
+        "L'IISR classe les panneaux par lettre : A pour le danger, AB pour les intersections et priorités, B pour les prescriptions, C pour les indications, CE pour les services, D pour la direction, E et EB pour l'identification de voirie et l'agglomération, AK et K pour la signalisation temporaire. Les feux sont de type R et les marques au sol de type T.",
+    },
+    {
+      question: "Que signifient la forme et la couleur d'un panneau routier ?",
+      answer:
+        "Le triangle pointe en haut annonce un danger, le triangle pointe en bas et l'octogone règlent la priorité, le disque impose une prescription : bord rouge pour interdire, fond bleu pour obliger. Le rectangle donne une information, et le fond jaune signale une situation temporaire comme un chantier.",
+    },
+    {
+      question: "Qu'est-ce que l'IISR ?",
+      answer:
+        "L'IISR est l'Instruction interministérielle sur la signalisation routière du 22 octobre 1963, approuvée par l'arrêté du 7 juin 1977. En 9 parties, elle fixe la forme, les couleurs, les dimensions et l'implantation de tous les signaux, panneaux, feux et marquages, sur toutes les voies ouvertes à la circulation publique.",
+    },
+    {
+      question: 'Quelle taille de panneau choisir ?',
+      answer:
+        "Selon l'article 5-3 de la 1re partie de l'IISR, la gamme normale est la règle : disque de 850 mm, triangle de 1 000 mm. La petite gamme, avec un disque de 650 mm et un triangle de 700 mm, sert quand la place manque, comme dans un parking ou sur un trottoir étroit. La très grande gamme équipe les autoroutes.",
+    },
+    {
+      question: 'À quelle hauteur poser un panneau de signalisation ?',
+      answer:
+        "L'article 9 de la 1re partie de l'IISR fixe en principe 1 m entre le sol et le bord inférieur du panneau en rase campagne. En agglomération éclairée, la hauteur peut monter jusqu'à 2,30 m, pour que le panneau reste visible derrière les véhicules et ne gêne pas les piétons.",
+    },
+    {
+      question: 'Qui peut installer des panneaux de signalisation routière ?',
+      answer:
+        "Sur la voie publique, seules les autorités chargées de la voirie peuvent placer des signaux, selon l'article L. 411-6 du code de la route : État, département ou commune, qui peuvent confier la pose à une entreprise. Dans un parking privé ouvert au public, c'est le propriétaire ou l'exploitant qui installe et entretient la signalisation.",
     },
   ],
   'signalisation-pmr-parking': [
@@ -973,6 +1037,38 @@ const FAQ_DATA: Record<string, FAQItem[]> = {
         'Quelle est la solution intermédiaire ?',
       answer:
         "La peinture époxy monocomposant. Elle coûte 10-20 euros/m² (entre la peinture acrylique et la résine bicomposant), dure 3-5 ans et offre une résistance chimique moyenne. C'est un bon compromis pour les parkings à trafic moyen sans agression chimique.",
+    },
+  ],
+  'resine-sol-exterieur-prix-types': [
+    {
+      question: "Quel est le prix d'un sol en résine extérieur au m² ?",
+      answer:
+        "Comptez à partir de 50 €/m² posé pour une résine polyuréthane et à partir de 60 €/m² pour un méthacrylate (70 €/m² en milieu industriel). La préparation du support s'ajoute, à partir de 20 €/m². Les résines gravillonnées et drainantes se chiffrent sur devis.",
+    },
+    {
+      question: 'Pourquoi la résine époxy seule ne convient-elle pas en extérieur ?',
+      answer:
+        "Parce qu'elle jaunit et farine sous les UV et qu'elle est trop rigide pour suivre les dilatations d'une dalle au gel et au soleil. Dehors, on pose un polyuréthane aliphatique ou un méthacrylate, ou à défaut une époxy protégée par une finition polyuréthane.",
+    },
+    {
+      question: 'Quelle résine pour une rampe ou un quai extérieur ?',
+      answer:
+        "Pour une rampe, un polyuréthane saupoudré de quartz, antidérapant et stable aux UV. Pour un quai qui ne peut pas fermer longtemps, un méthacrylate, qui accepte les véhicules 4 à 6 heures après la pose.",
+    },
+    {
+      question: 'Quelle différence entre résine gravillonnée et résine drainante ?',
+      answer:
+        "La résine gravillonnée enrobe les granulats dans une couche continue et étanche, adaptée aux cheminements piétons et accès PMR. La résine drainante ne lie les grains qu'à leurs points de contact et laisse passer l'eau, pour les allées et terrasses sur support perméable.",
+    },
+    {
+      question: 'Combien de temps dure un sol en résine extérieur ?',
+      answer:
+        "Comptez 10 à 20 ans pour un polyuréthane et 10 à 15 ans pour un méthacrylate, si le béton a été grenaillé et réparé avant la pose. Le trafic de véhicules et l'entretien comptent autant que le produit.",
+    },
+    {
+      question: 'Peut-on poser une résine extérieure en hiver ?',
+      answer:
+        "Un polyuréthane ou une époxy demande un sol entre 10 et 30 °C et une météo sèche : en hiver, on attend. Le méthacrylate se pose par temps froid et polymérise en 1 à 2 heures, ce qui en fait la solution des chantiers hivernaux.",
     },
   ],
   'resine-sol-parking-souterrain': [

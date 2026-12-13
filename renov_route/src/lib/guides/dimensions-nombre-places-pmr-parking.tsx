@@ -4,9 +4,9 @@ import Link from 'next/link'
 
 export const meta: Guide = {
   slug: 'dimensions-nombre-places-pmr-parking',
-  title: 'Dimensions et nombre de places PMR en parking : le guide de référence',
-  metaTitle: "Place PMR : dimensions et nombre obligatoire",
-  metaDescription: "Une place PMR mesure 3,30 m × 5 m minimum. 2 % des places sont obligatoires, arrondi à l'unité supérieure. Tableau complet et sanctions jusqu'à 45 000 €.",
+  title: 'Place de parking handicapé (PMR) : dimensions et nombre obligatoire',
+  metaTitle: "Place PMR handicapé : dimensions et nombre",
+  metaDescription: "Une place de parking handicapé (PMR) mesure 3,30 × 5 m minimum. 2 % des places sont obligatoires, arrondi à l'unité supérieure. Tableau complet et sanctions jusqu'à 45 000 €.",
   publishDate: '2026-03-04',
   updatedDate: '2026-07-28',
   category: 'normes-pmr',

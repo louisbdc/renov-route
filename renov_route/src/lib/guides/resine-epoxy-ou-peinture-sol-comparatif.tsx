@@ -90,7 +90,7 @@ export default function Content() {
 
       <h3>Peinture époxy sol extérieur : à éviter</h3>
       <p>
-        L&apos;époxy jaunit sous les UV. Pour un sol extérieur (parking aérien, rampe d&apos;accès), préférez une résine polyuréthane, qui résiste aux UV et aux variations de température. L&apos;époxy reste réservée aux sols couverts.
+        L&apos;époxy jaunit sous les UV. Pour un sol extérieur (parking aérien, rampe d&apos;accès), préférez une résine polyuréthane, qui résiste aux UV et aux variations de température. Tous les systèmes et leurs prix sont dans notre guide de la <Link href="/guides/resine-sol-exterieur-prix-types/">résine de sol extérieur</Link>. L&apos;époxy reste réservée aux sols couverts.
       </p>
 
       <h2>Peinture sol vs r&eacute;sine &eacute;poxy : les diff&eacute;rences fondamentales</h2>

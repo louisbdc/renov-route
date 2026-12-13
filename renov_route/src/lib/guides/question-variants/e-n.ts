@@ -345,6 +345,37 @@ export const VARIANTS_E_N: QuestionVariantsBySlug = {
       "Quelles zones d'un parking de supermarché s'usent le plus vite ?",
     ],
   },
+  'nid-de-poule-causes-danger-reparation': {
+    'Comment se forme un nid-de-poule ?': [
+      "Qu'est-ce qu'un nid-de-poule ?",
+      'Quelle est la définition d’un nid de poule sur la route ?',
+      'Quelles sont les causes des nids-de-poule ?',
+      'Pourquoi y a-t-il autant de nids-de-poule après l’hiver ?',
+      'Le gel provoque-t-il les nids-de-poule ?',
+    ],
+    'À qui signaler un nid-de-poule sur la route ?': [
+      'Comment signaler un nid-de-poule à la mairie ?',
+      'Existe-t-il une application pour signaler un nid de poule ?',
+      'Qui est responsable de l’entretien d’une route départementale abîmée ?',
+      'Où signaler un trou dans la chaussée ?',
+    ],
+    'Un nid-de-poule peut-il endommager une voiture ?': [
+      'Quels dégâts un nid de poule peut-il causer à un véhicule ?',
+      'Une jante peut-elle être voilée par un nid-de-poule ?',
+      'Un nid-de-poule est-il dangereux pour une moto ou un vélo ?',
+      'Que vérifier sur sa voiture après avoir roulé dans un nid de poule ?',
+    ],
+    'Peut-on être indemnisé après un pneu crevé dans un nid-de-poule ?': [
+      'Pneu crevé dans un nid de poule : quelle assurance joue ?',
+      'La mairie rembourse-t-elle un pneu abîmé par un nid-de-poule sur la route ?',
+      'Qu’est-ce que le défaut d’entretien normal de la voirie ?',
+    ],
+    'Quelle est la meilleure méthode pour réparer un nid-de-poule ?': [
+      'Comment répare-t-on un nid-de-poule ?',
+      'Quelles sont les techniques de réparation des nids de poule ?',
+      'Enrobé à chaud, à froid ou résine : quelle réparation pour un nid de poule ?',
+    ],
+  },
   'nid-de-poule-responsabilite-parking': {
     'Un client peut-il me poursuivre en justice pour un nid de poule ?': [
       'Un automobiliste peut-il attaquer un parking en justice pour un nid de poule ?',

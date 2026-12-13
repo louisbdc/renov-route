@@ -4,11 +4,13 @@ import PrixMarquageSolParking from './prix-marquage-sol-parking'
 import NormesPmrParking from './normes-pmr-parking'
 import EnrobeFroidVsResine from './enrobe-froid-vs-resine-nids-de-poule'
 import NidDePouleResponsabilite from './nid-de-poule-responsabilite-parking'
+import NidDePouleCausesDangerReparation from './nid-de-poule-causes-danger-reparation'
 import EntretienParkingSignes from './entretien-parking-signes-renovation'
 import DimensionsPlacesPmr from './dimensions-nombre-places-pmr-parking'
 import RenovationParkingEntreprise from './renovation-parking-entreprise'
 import CoutRenovationParking from './cout-renovation-parking'
 import SignalisationPmrParking from './signalisation-pmr-parking'
+import SignalisationRoutierePanneauxRegles from './signalisation-routiere-panneaux-regles'
 import PeintureMarquageSolParking from './peinture-marquage-sol-parking'
 import CommentTracerParking from './comment-tracer-parking'
 import RalentisseurParkingNorme from './ralentisseur-parking-norme'
@@ -32,6 +34,7 @@ import MarquageSolSupermarcheGrandeSurface from './marquage-sol-supermarche-gran
 import ReparerNidDePouleSoiMeme from './reparer-nid-de-poule-soi-meme'
 import DureeVieMarquageSolParking from './duree-vie-marquage-sol-parking'
 import ResineSolParkingSouterrain from './resine-sol-parking-souterrain'
+import ResineSolExterieurPrixTypes from './resine-sol-exterieur-prix-types'
 import AccessibiliteParkingErpNormes from './accessibilite-parking-erp-normes'
 import PreparationSolAvantResineEpoxy from './preparation-sol-avant-resine-epoxy'
 import ResineEpoxyOuPeintureSolComparatif from './resine-epoxy-ou-peinture-sol-comparatif'
@@ -58,11 +61,13 @@ const CONTENT_MAP: Record<string, ComponentType> = {
   'normes-pmr-parking': NormesPmrParking,
   'enrobe-froid-vs-resine-nids-de-poule': EnrobeFroidVsResine,
   'nid-de-poule-responsabilite-parking': NidDePouleResponsabilite,
+  'nid-de-poule-causes-danger-reparation': NidDePouleCausesDangerReparation,
   'entretien-parking-signes-renovation': EntretienParkingSignes,
   'dimensions-nombre-places-pmr-parking': DimensionsPlacesPmr,
   'renovation-parking-entreprise': RenovationParkingEntreprise,
   'cout-renovation-parking': CoutRenovationParking,
   'signalisation-pmr-parking': SignalisationPmrParking,
+  'signalisation-routiere-panneaux-regles': SignalisationRoutierePanneauxRegles,
   'peinture-marquage-sol-parking': PeintureMarquageSolParking,
   'comment-tracer-parking': CommentTracerParking,
   'ralentisseur-parking-norme': RalentisseurParkingNorme,
@@ -86,6 +91,7 @@ const CONTENT_MAP: Record<string, ComponentType> = {
   'reparer-nid-de-poule-soi-meme': ReparerNidDePouleSoiMeme,
   'duree-vie-marquage-sol-parking': DureeVieMarquageSolParking,
   'resine-sol-parking-souterrain': ResineSolParkingSouterrain,
+  'resine-sol-exterieur-prix-types': ResineSolExterieurPrixTypes,
   'accessibilite-parking-erp-normes': AccessibiliteParkingErpNormes,
   'preparation-sol-avant-resine-epoxy': PreparationSolAvantResineEpoxy,
   'resine-epoxy-ou-peinture-sol-comparatif': ResineEpoxyOuPeintureSolComparatif,

@@ -143,7 +143,7 @@ export default function Content() {
         <li>Les panonceaux complémentaires autorisés</li>
       </ul>
       <p>
-        Pour les parkings privés ouverts au public (centres commerciaux, hôpitaux, entreprises recevant du public), l&apos;IISR s&apos;applique dès lors que le parking est accessible depuis la voie publique. Les <strong>panneaux parking</strong> doivent être conformes aux modèles officiels.
+        Pour les parkings privés ouverts au public (centres commerciaux, hôpitaux, entreprises recevant du public), l&apos;IISR s&apos;applique dès lors que le parking est accessible depuis la voie publique. Les <strong>panneaux parking</strong> doivent être conformes aux modèles officiels, dont les familles, les formes et les couleurs sont expliquées dans notre guide de la <Link href="/guides/signalisation-routiere-panneaux-regles/">signalisation routière</Link>.
       </p>
 
       <h3>Normes NF et certification</h3>

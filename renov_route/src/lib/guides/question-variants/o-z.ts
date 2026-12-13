@@ -536,6 +536,37 @@ export const VARIANTS_O_Z: QuestionVariantsBySlug = {
       'Quelle résine permet de rouvrir un parking le plus vite ?',
     ],
   },
+  'resine-sol-exterieur-prix-types': {
+    "Quel est le prix d'un sol en résine extérieur au m² ?": [
+      'Combien coûte un sol en résine extérieur ?',
+      'Quel est le prix au m² d’une résine de sol extérieure posée ?',
+      'Combien coûte une résine polyuréthane pour un sol extérieur ?',
+      'Quel budget prévoir pour une résine de sol en extérieur ?',
+    ],
+    'Pourquoi la résine époxy seule ne convient-elle pas en extérieur ?': [
+      'Quelle résine choisir pour un sol extérieur ?',
+      'Par quoi remplacer la résine époxy en extérieur ?',
+      'Une finition polyuréthane protège-t-elle une époxy en extérieur ?',
+    ],
+    'Quelle résine pour une rampe ou un quai extérieur ?': [
+      'Quel revêtement antidérapant pour une rampe extérieure ?',
+      'Quelle résine pour un quai de livraison en extérieur ?',
+      'Quelle résine pour un cheminement PMR extérieur ?',
+    ],
+    'Quelle différence entre résine gravillonnée et résine drainante ?': [
+      'Qu’est-ce qu’une moquette de pierre ?',
+      'Quel revêtement en résine pour une terrasse ou une allée ?',
+      'La résine drainante laisse-t-elle passer l’eau de pluie ?',
+    ],
+    'Combien de temps dure un sol en résine extérieur ?': [
+      'Quelle est la durée de vie d’une résine polyuréthane en extérieur ?',
+      'Comment entretenir un sol en résine extérieur ?',
+    ],
+    'Peut-on poser une résine extérieure en hiver ?': [
+      'À quelle température poser une résine de sol en extérieur ?',
+      'Que se passe-t-il s’il pleut sur une résine fraîche ?',
+    ],
+  },
   'resine-sol-parking-souterrain': {
     'Peut-on mettre de la résine sur un sol humide ?': [
       'Que faire si le sol du parking souterrain est trop humide pour la résine ?',
@@ -675,6 +706,43 @@ export const VARIANTS_O_Z: QuestionVariantsBySlug = {
       'Un vote en AG est-il nécessaire pour installer des panneaux en copropriété ?',
     ],
   },
+  'signalisation-routiere-panneaux-regles': {
+    'Quels sont les différents types de panneaux de signalisation routière ?': [
+      'Quelles sont les catégories de panneaux routiers ?',
+      'Que veulent dire les lettres A, B, C et D sur les panneaux routiers ?',
+      'Comment sont classés les panneaux de signalisation en France ?',
+      'C’est quoi la signalisation routière ?',
+    ],
+    "Que signifient la forme et la couleur d'un panneau routier ?": [
+      'Quels sont les panneaux de signalisation routière et leur signification ?',
+      'Pourquoi certains panneaux sont ronds et d’autres triangulaires ?',
+      'Que signifie un panneau rond à bord rouge ?',
+      'Que signifie un panneau routier à fond jaune ?',
+      'Quelle différence entre un panneau rond bleu et un panneau rond rouge ?',
+    ],
+    "Qu'est-ce que l'IISR ?": [
+      'Que contient l’instruction interministérielle sur la signalisation routière ?',
+      'Quelles sont les 9 parties de l’IISR ?',
+      'Qui doit appliquer l’instruction interministérielle sur la signalisation routière ?',
+      'Quels sont les nouveaux panneaux de signalisation routière ?',
+    ],
+    'Quelle taille de panneau choisir ?': [
+      'Quelles sont les dimensions d’un panneau de signalisation routière ?',
+      'Quelle est la différence entre la petite gamme et la gamme normale ?',
+      'Quel diamètre pour un panneau rond de signalisation ?',
+    ],
+    'À quelle hauteur poser un panneau de signalisation ?': [
+      'À quelle hauteur fixer un panneau routier en agglomération ?',
+      'À quelle distance de la chaussée implanter un panneau ?',
+      'De quel côté de la route placer un panneau de signalisation ?',
+    ],
+    'Qui peut installer des panneaux de signalisation routière ?': [
+      'Qui est responsable de la signalisation routière ?',
+      'Un particulier peut-il poser un panneau sur la voie publique ?',
+      'Qui entretient les panneaux de signalisation d’une route ?',
+      'Comment choisir une entreprise de signalisation routière ?',
+    ],
+  },
   'signalisation-pmr-parking': {
     'Le panneau PMR est-il obligatoire en plus du marquage au sol ?': [
       'Le marquage au sol suffit-il pour une place handicapée ?',
@@ -735,9 +803,7 @@ export const VARIANTS_O_Z: QuestionVariantsBySlug = {
       'Quel budget prévoir pour couler une résine époxy sur 100 m² ?',
     ],
     'Peut-on mettre de la résine époxy sur un sol extérieur ?': [
-      'Quelle résine choisir pour un sol extérieur ?',
       'La résine époxy résiste-t-elle aux UV en extérieur ?',
-      'Quel revêtement en résine pour une terrasse ou une allée ?',
       'Pourquoi la résine époxy jaunit-elle au soleil ?',
     ],
     'Quelle résine choisir pour un sol de garage ?': [

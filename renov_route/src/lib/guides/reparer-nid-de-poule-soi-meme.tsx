@@ -61,7 +61,7 @@ export default function Content() {
         Prenons l&apos;exemple du propriétaire d&apos;un petit parking de 12 places, qui a rebouché 3 nids de poule lui-même avec de l&apos;enrob&eacute; &agrave; froid en sac. Co&ucirc;t : 75 euros de mat&eacute;riaux + 3 heures de travail. Six mois plus tard, les 3 réparations avaient c&eacute;d&eacute;. Les nids de poule avaient doubl&eacute; de taille. Le professionnel appel&eacute; en urgence a factur&eacute; 650 euros pour r&eacute;parer les 3 zones &agrave; la r&eacute;sine polyur&eacute;thane. Bilan : 725 euros au total et 6 mois de parking d&eacute;grad&eacute; au lieu de 650 euros et une r&eacute;paration durable d&egrave;s le d&eacute;part.
       </p>
       <p>
-        Ce guide explique quand la r&eacute;paration DIY peut fonctionner, quand elle est contre-productive et comment faire si vous d&eacute;cidez de la tenter.
+        Ce guide explique quand la r&eacute;paration DIY peut fonctionner, quand elle est contre-productive et comment faire si vous d&eacute;cidez de la tenter. Pour les causes et les dangers d&apos;un <Link href="/guides/nid-de-poule-causes-danger-reparation/">nid-de-poule</Link>, ou pour en signaler un sur la route, voyez notre guide d&apos;ensemble.
       </p>
 
       <h2>Quand la r&eacute;paration DIY peut fonctionner</h2>

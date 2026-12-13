@@ -79,7 +79,7 @@ export default function Content() {
         <li>Sensibilité aux rayures superficielles</li>
       </ul>
       <p>
-        La polyuréthane est recommandée pour les parkings extérieurs, les rampes, les terrasses de parking et les zones exposées aux intempéries.
+        La polyuréthane est recommandée pour les parkings extérieurs, les rampes, les terrasses de parking et les zones exposées aux intempéries. Pour les quais, cheminements PMR et résines gravillonnées, voir notre guide de la <Link href="/guides/resine-sol-exterieur-prix-types/">résine de sol extérieur</Link>.
       </p>
 
       <h3>Résine méthacrylate (PMMA)</h3>
