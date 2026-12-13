@@ -142,7 +142,7 @@ const FAQ_DATA: Record<string, FAQItem[]> = {
     {
       question: "La place PMR doit-elle être peinte en bleu ?",
       answer:
-        "Non, le fond bleu n'est pas obligatoire mais fortement recommandé. La réglementation impose le pictogramme PMR et les lignes de délimitation, mais pas de couleur de fond spécifique. En pratique, le marquage bleu est devenu un standard car il améliore la visibilité et identifie immédiatement la place.",
+        "Non, le fond bleu est facultatif. Selon l'article 118-2 de la 7e partie de l'IISR, seul le pictogramme blanc est obligatoire : 0,50 x 0,60 m sur les limites de la place, ou 1 x 1,20 m au milieu. Beaucoup de gestionnaires choisissent tout de même un fond bleu, qui rend la place plus visible.",
     },
     {
       question: "Faut-il une place PMR dans un parking de 10 places ?",
@@ -165,12 +165,12 @@ const FAQ_DATA: Record<string, FAQItem[]> = {
       question:
         'Le panneau PMR est-il obligatoire en plus du marquage au sol ?',
       answer:
-        "Oui. Le panneau B6d et le pictogramme au sol sont deux éléments distincts, tous deux obligatoires. L'un ne remplacé pas l'autre. Le panneau signalé la place à distance, le pictogramme l'identifié au sol.",
+        "Oui. Le panneau B6d et le pictogramme au sol sont deux éléments distincts, tous deux obligatoires. L'un ne remplace pas l'autre. Le panneau signale la place à distance, le pictogramme l'identifie au sol.",
     },
     {
       question: 'Quelle couleur pour le marquage PMR ?',
       answer:
-        "Le bleu est recommandé par le CERTU pour distinguer les places PMR des places standard, mais le blanc est également conforme. Le pictogramme fauteuil roulant doit être blanc. Le fond de la place peut être bleu ou rester en enrobé naturel.",
+        "Selon l'article 118-2 de la 7e partie de l'IISR, seul le pictogramme fauteuil roulant, peint en blanc, est obligatoire. Le fond bleu est facultatif : la place peut rester en enrobé naturel avec des lignes blanches, ou recevoir un fond bleu pour être plus visible.",
     },
     {
       question:
@@ -182,7 +182,7 @@ const FAQ_DATA: Record<string, FAQItem[]> = {
       question:
         'Le panneau B6d peut-il être fixé au mur au lieu d’être sur poteau ?',
       answer:
-        "Oui, à condition de respecter la hauteur minimale de 2,30 m (bord inférieur) et d'être visible depuis la voie de circulation. La fixation murale est courante dans les parkings souterrains.",
+        "Oui, à condition de laisser 2,20 m de passage libre s'il surplombe un cheminement (article 2 de l'arrêté du 20 avril 2017) et d'être visible depuis la voie de circulation. La fixation murale est courante dans les parkings souterrains.",
     },
     {
       question:
@@ -353,19 +353,19 @@ const FAQ_DATA: Record<string, FAQItem[]> = {
       question:
         'Le passage piéton est-il obligatoire dans un parking privé ?',
       answer:
-        "Pas d'obligation légale dans un parking strictement privé. Mais pour un parking ouvert au public (commerce, ERP), l'accessibilité PMR impose des cheminements sécurisés incluant des passages piétons.",
+        "Pas d'obligation légale dans un parking strictement privé. Mais pour un parking ouvert au public (commerce, ERP), l'accessibilité PMR impose des cheminements sécurisés incluant des passages piétons. La responsabilité civile du propriétaire est engagée en cas d'accident piéton, avec ou sans obligation légale.",
     },
     {
       question:
         "Quelle est la largeur réglementaire d'un passage piéton ?",
       answer:
-        "Les bandes doivent mesurer 50 centimètres de large, espacées de 50 centimètres. La largeur totale du passage dépend du nombre de bandes (minimum 2,50 mètres). En parking, une largeur de 2,50 à 4 mètres est courante.",
+        "Selon l'article 118 de la 7e partie de l'IISR, les bandes mesurent 50 centimètres de large, espacées de 50 à 80 centimètres, et leur longueur, qui donne la largeur du passage, atteint au moins 2,50 mètres en ville. En parking, une largeur de 2,50 à 4 mètres est courante.",
     },
     {
       question:
         'Peut-on utiliser du jaune pour un passage piéton en parking ?',
       answer:
-        "Non. Le passage piéton est toujours blanc en France. Le jaune est réservé aux interdictions de stationner et aux zébras.",
+        "Non. Le passage piéton est toujours blanc en France. Le jaune est réservé aux interdictions de stationner et aux zébras. Utiliser du jaune pour un passage piéton n'a aucune valeur réglementaire.",
     },
     {
       question: "Les bandes podotactiles sont-elles obligatoires ?",
@@ -376,7 +376,12 @@ const FAQ_DATA: Record<string, FAQItem[]> = {
       question:
         "Combien coûte le marquage d'un passage piéton ?",
       answer:
-        "Comptez 200 à 500 euros par passage piéton en peinture acrylique (marquage + panneau). En thermoplastique ou résine, le coût monte à 500-1 200 euros. L'ajout de bandes podotactiles représente 150 à 300 euros supplémentaires par passage.",
+        "Comptez à partir de 350 euros par passage piéton en peinture acrylique (marquage + panneau). En thermoplastique ou résine, le coût monte à partir de 800 euros. L'ajout de bandes podotactiles représente à partir de 200 euros supplémentaires par passage.",
+    },
+    {
+      question: "Peut-on stationner à moins de 5 mètres d'un passage piéton ?",
+      answer:
+        "Non pour un véhicule motorisé. L'article R. 417-11 du code de la route qualifie de très gênant le stationnement sur cinq mètres en amont d'un passage piéton, hors emplacements matérialisés : c'est une contravention de 4e classe. L'article L. 118-5-1 du code de la voirie routière, issu de la loi LOM de 2019, interdit d'y aménager des places, sauf pour les vélos et engins de déplacement personnel, avec une mise en conformité exigée au plus tard le 31 décembre 2026.",
     },
   ],
   'signalisation-parking-reglementation': [
@@ -670,13 +675,18 @@ const FAQ_DATA: Record<string, FAQItem[]> = {
     {
       question: "Le parking de copropriété doit-il avoir des places PMR ?",
       answer:
-        "Les immeubles d'habitation neufs sont soumis à des règles d'accessibilité qui concernent le stationnement. Pour un immeuble existant, l'obligation dépend de la nature des travaux : faites-la vérifier avant le vote en AG.",
+        "Pour un immeuble d'habitation collectif neuf, oui : l'arrêté du 24 décembre 2015 impose au moins 5 % de places adaptées parmi les places des occupants et 5 % parmi celles des visiteurs. Pour un immeuble existant, l'obligation dépend de la nature des travaux : faites-la vérifier avant le vote en AG.",
     },
     {
       question:
         'Peut-on imposer un sens de circulation dans le parking ?',
       answer:
-        "Oui, par vote en AG à la majorité absolue (article 25 de la loi du 10 juillet 1965). Le sens de circulation modifié l'usage des parties communes, ce qui justifie cette majorité.",
+        "Oui, par vote en AG à la majorité absolue (article 25 de la loi du 10 juillet 1965). Le sens de circulation modifie l'usage des parties communes, ce qui justifie cette majorité. Une fois voté, le sens de circulation est opposable à tous les copropriétaires.",
+    },
+    {
+      question: "Combien coûte un retraçage complet du parking ?",
+      answer:
+        "À partir de 10 euros par place pour un retraçage standard (lignes + numéros). Pour 60 places, comptez à partir de 700 euros. Ajoutez à partir de 400 euros par place PMR à créer et à partir de 180 euros par panneau supplémentaire.",
     },
   ],
   'ombriere-photovoltaique-parking-2026': [
@@ -1085,7 +1095,22 @@ const FAQ_DATA: Record<string, FAQItem[]> = {
     {
       question: "Quelle est la largeur réglementaire d'un passage piéton ?",
       answer:
-        "Un passage piéton à bandes doit avoir une largeur minimale de 2,50 mètres. En pratique, la largeur standard est de 4 à 6 mètres. Les bandes qui le composent mesurent 50 cm de large avec un espacement de 50 cm entre elles.",
+        "Selon l'article 118 de la 7e partie de l'IISR, un passage piéton à bandes a une largeur minimale de 2,50 mètres en ville, et de 4 à 6 mètres en rase campagne. Les bandes qui le composent mesurent 50 cm de large, avec un espacement de 50 à 80 cm entre elles.",
+    },
+    {
+      question: "Comment est marqué un cédez-le-passage au sol ?",
+      answer:
+        "Selon l'article 117-4 de la 7e partie de l'IISR, le cédez-le-passage est marqué par une ligne transversale discontinue de 50 cm de large, faite de traits de 0,50 m et de vides de 0,50 m (modulation T'2). Un triangle peut être peint avant la ligne, pointe vers les véhicules qui arrivent. La ligne ne doit jamais être tracée sans le panneau correspondant.",
+    },
+    {
+      question: "Quelle est la largeur de la ligne d'un stop au sol ?",
+      answer:
+        "Selon l'article 117-4 de la 7e partie de l'IISR, la ligne d'un stop est continue et mesure 50 cm de large. Elle couvre toutes les voies qui doivent marquer l'arrêt et ne se trace jamais sans panneau STOP. L'article R. 415-6 du code de la route impose un temps d'arrêt à cette limite, sous peine d'une contravention de 4e classe et d'un retrait de 4 points.",
+    },
+    {
+      question: "Que signifie un carrefour sans marquage au sol ?",
+      answer:
+        "Sans ligne de stop, sans ligne de cédez-le-passage et sans panneau, la priorité à droite s'applique. Selon l'article R. 415-5 du code de la route, le conducteur qui vient de gauche doit céder le passage à celui qui vient de droite. Ne pas la respecter est une contravention de 4e classe avec retrait de 4 points.",
     },
   ],
   'dimension-place-de-parking-normes': [
@@ -1153,7 +1178,7 @@ const FAQ_DATA: Record<string, FAQItem[]> = {
     {
       question: "Quelles sont les dimensions réglementaires du pictogramme PMR ?",
       answer:
-        "Le pictogramme PMR parking mesure couramment au moins 0,50 m x 0,60 m. Pour une visibilité optimale, une dimension de 1,00 m x 1,20 m est recommandée. Il est généralement blanc sur fond bleu et placé au centre ou à l'avant de la place, visible depuis l'allée de circulation.",
+        "L'IISR (article 118-2) fixe 0,50 m x 0,60 m, ou 0,25 m x 0,30 m, pour un pictogramme PMR peint sur les limites de la place, et 1,00 m x 1,20 m lorsqu'il est placé au milieu de l'emplacement. Il est peint en blanc, souvent sur un fond bleu facultatif, et placé au centre ou à l'avant de la place, visible depuis l'allée de circulation.",
     },
     {
       question: "Combien coûte le marquage d'un logo parking au sol ?",
@@ -1214,7 +1239,7 @@ const FAQ_DATA: Record<string, FAQItem[]> = {
     {
       question: "Le marquage au sol est-il obligatoire sur un parking privé ?",
       answer:
-        "Le marquage des places standard n'est pas juridiquement obligatoire sur un parking strictement privé (copropriété fermée). En revanche, les places PMR sont obligatoires des que le parking dessert un ERP. Et dans tous les cas, le propriétaire engage sa responsabilité civile en cas d'accident lié à un défaut de signalisation.",
+        "Le marquage des places standard n'est pas juridiquement obligatoire sur un parking strictement privé (copropriété fermée). En revanche, selon l'article 3 de l'arrêté du 20 avril 2017, au moins 2 % de places PMR sont obligatoires dès que le parking dessert un ERP. Et dans tous les cas, le propriétaire engage sa responsabilité civile en cas d'accident lié à un défaut de signalisation.",
     },
     {
       question: "Qui est responsable du marquage sur un parking de copropriété ?",
@@ -1372,7 +1397,7 @@ const FAQ_DATA: Record<string, FAQItem[]> = {
     {
       question: "Combien de places visiteurs sont obligatoires dans un parking d'entreprise ?",
       answer:
-        "Il n'existe pas de règle nationale fixant un nombre précis pour les entreprises privées. Le PLU de votre commune et le permis de construire de votre bâtiment peuvent imposer un ratio. En l'absence d'obligation, prévoyez 10% du nombre total de places.",
+        "Il n'existe pas de règle nationale fixant un nombre précis pour les entreprises privées. Le PLU de votre commune et le permis de construire de votre bâtiment peuvent imposer un ratio. En l'absence d'obligation, prévoyez 10 % du nombre total de places. Si le site est un ERP, l'article 3 de l'arrêté du 20 avril 2017 impose au moins 2 % de places adaptées aux PMR parmi celles destinées au public.",
     },
     {
       question: "Quelle est la durée de vie du marquage au sol \"VISITEUR\" ?",
@@ -1526,6 +1551,38 @@ const FAQ_DATA: Record<string, FAQItem[]> = {
       question: "À quelle fréquence faut-il renouveler la signalisation ?",
       answer:
         "Le marquage au sol (signalisation horizontale) doit être retracé tous les 1 à 3 ans selon le matériau et le trafic. La signalisation verticale (panneaux) dure 7 à 15 ans. Prévoyez un audit annuel pour vérifier l'état des deux.",
+    },
+  ],
+  'sol-resine-epoxy-prix-types-pose': [
+    {
+      question: "Quel est le prix d'un sol en résine époxy au m² ?",
+      answer:
+        "Comptez à partir de 35 €/m² posé pour une résine époxy autolissante, à partir de 14 €/m² pour une peinture époxy et à partir de 65 €/m² pour un multicouche industriel. La préparation du support s'ajoute, à partir de 20 €/m² pour un béton à grenailler et réparer.",
+    },
+    {
+      question: 'Peut-on mettre de la résine époxy sur un sol extérieur ?',
+      answer:
+        "Ce n'est pas recommandé : l'époxy standard jaunit et farine sous les UV. En extérieur, choisissez un polyuréthane aliphatique, à partir de 50 €/m², ou un méthacrylate, à partir de 60 €/m², plus souples face au gel et aux écarts de température.",
+    },
+    {
+      question: 'Quelle résine choisir pour un sol de garage ?',
+      answer:
+        "Pour un garage privé fermé, une peinture époxy bicomposant suffit, à partir de 20 €/m² pose incluse. Pour un garage mécanique ou un atelier exposé aux huiles et aux chocs, prenez une résine époxy autolissante de 2 à 3 mm. Si la porte reste souvent ouverte au soleil, ajoutez une finition polyuréthane.",
+    },
+    {
+      question: 'Combien de temps dure un sol en résine époxy ?',
+      answer:
+        "Un sol en résine époxy autolissante dure 8 à 15 ans, un polyuréthane 10 à 20 ans, un multicouche industriel 20 à 25 ans et une peinture époxy 3 à 5 ans. La préparation du support et l'entretien comptent autant que le produit.",
+    },
+    {
+      question: 'Combien de temps attendre avant de marcher ou rouler sur une résine époxy ?',
+      answer:
+        "Comptez environ 24 heures avant le passage piéton et 48 à 72 heures avant les véhicules, avec un sol entre 10 et 30 °C. Un méthacrylate permet de rouler dessus après 4 à 6 heures.",
+    },
+    {
+      question: 'Peut-on poser soi-même une résine époxy au sol ?',
+      answer:
+        "Une peinture époxy de garage, oui, avec un ponçage soigné et un sol sec. Une résine autolissante ou multicouche demande grenaillage, mesure d'humidité et une pose rapide avant que le mélange ne durcisse : au-delà de quelques dizaines de m², faites appel à un applicateur.",
     },
   ],
 }

@@ -6,7 +6,7 @@ export const meta: Guide = {
   slug: 'panneau-limitation-vitesse-parking',
   title:
     'Panneau limitation de vitesse en parking : réglementation, choix et pose',
-  metaTitle: 'Panneau limitation vitesse parking : 10, 20 ou 30 km/h ?',
+  metaTitle: 'Panneau vitesse parking : 10, 20 ou 30 km/h ?',
   metaDescription:
     'Vitesse autorisée en parking privé, public ou supermarché : que dit la loi ? Panneaux, sanctions et prix de pose. Guide complet, devis gratuit en 48h.',
   publishDate: '2026-03-04',
@@ -70,7 +70,8 @@ export default function Content() {
       <p>
         En l&apos;absence de signalisation sp&eacute;cifique, c&apos;est la
         r&egrave;gle g&eacute;n&eacute;rale qui s&apos;applique : 50 km/h en
-        agglom&eacute;ration. Cette vitesse est &eacute;videmment
+        agglom&eacute;ration, fix&eacute;s par l&apos;article R. 413-3 du code de la
+        route pour les voies ouvertes &agrave; la circulation publique. Cette vitesse est &eacute;videmment
         inadapt&eacute;e &agrave; un parking o&ugrave; les distances de
         visibilit&eacute; sont courtes, les pi&eacute;tons nombreux et les
         manoeuvres fr&eacute;quentes.
@@ -133,7 +134,9 @@ export default function Content() {
         La vitesse de 10 km/h est le standard en parking couvert. En
         ext&eacute;rieur, 20 km/h est la norme la plus courante. La limitation
         &agrave; 30 km/h ne s&apos;applique qu&apos;aux voies d&apos;acc&egrave;s
-        longues (rampes, all&eacute;es de desserte).
+        longues (rampes, all&eacute;es de desserte). Ces paliers reprennent ceux
+        que l&apos;article R. 110-2 du code de la route fixe pour la zone de
+        rencontre (20 km/h) et la zone 30.
       </p>
 
       <h3>Valeur juridique de la signalisation priv&eacute;e</h3>
@@ -189,7 +192,9 @@ export default function Content() {
         <li>Forme ronde, fond blanc, bordure rouge</li>
         <li>Chiffre noir central (10, 15, 20 ou 30)</li>
         <li>
-          Diam&egrave;tre : 400, 600 ou 800 mm selon le contexte
+          Diam&egrave;tre : 450 mm (miniature), 650 mm (petite gamme) ou
+          850 mm (gamme normale), selon l&apos;article 5-3 de la 1re partie de
+          l&apos;IISR
         </li>
         <li>
           Aluminium avec film r&eacute;tror&eacute;fl&eacute;chissant classe 1
@@ -328,12 +333,15 @@ export default function Content() {
       <ul>
         <li>
           <strong>Hauteur standard</strong> : bord inf&eacute;rieur du panneau
-          &agrave; 2,20 m du sol (passage libre pi&eacute;tons)
+          &agrave; 2,20 m du sol au-dessus d&apos;un cheminement pi&eacute;ton,
+          passage libre minimal impos&eacute; par l&apos;article 2 de l&apos;arr&ecirc;t&eacute;
+          du 20 avril 2017 dans les ERP
         </li>
         <li>
           <strong>En parking souterrain</strong> : adapter &agrave; la hauteur
-          sous plafond (minimum 1,00 m du sol, ne pas obstruer le gabarit de
-          passage)
+          sous plafond (1,00 m du sol, hauteur de r&eacute;f&eacute;rence de
+          l&apos;article 9 de la 1re partie de l&apos;IISR, sans obstruer le gabarit
+          de passage)
         </li>
         <li>
           <strong>Position lat&eacute;rale</strong> : &agrave; droite de la

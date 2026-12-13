@@ -68,11 +68,12 @@ export default function Content() {
         <li>Parking de 30 places (boulangerie, cabinet médical) : <strong>1 place PMR</strong> (30 × 2 % = 0,6 ; arrondi à 1)</li>
         <li>Parking de 80 places (supermarché) : <strong>2 places PMR</strong> (80 / 50 = 1,6 ; arrondi à 2)</li>
         <li>Parking de 200 places (centre commercial) : <strong>4 places PMR</strong> (200 / 50 = 4)</li>
-        <li>Parking de 600 places (hypermarché) : <strong>fixé par arrêté municipal</strong>, 10 places minimum</li>
+        <li>Parking de 600 places (hypermarché) : <strong>fixé par arrêté municipal</strong>, 10 places minimum selon l&apos;article 3 de l&apos;arrêté du 20 avril 2017</li>
       </ul>
 
       <p>
-        Le calcul s'arrondit toujours à l'entier supérieur. Un parking de 120 places doit prévoir 3 places PMR (120 / 50 = 2,4, arrondi à 3).
+        Le calcul s'arrondit toujours à l'entier supérieur, comme le prévoit l&apos;article 3 de l&apos;arrêté du 20 avril 2017. Un parking de 120 places doit prévoir 3 places PMR (120 / 50 = 2,4, arrondi à 3). Notre{' '}
+        <Link href="/calculateur-places-pmr/">calculateur de places PMR</Link> fait ce calcul pour vous.
       </p>
 
       <h3>Parking de copropriété</h3>
@@ -106,7 +107,7 @@ export default function Content() {
         <li><strong>La bande d'accès latérale</strong> : 0,80 m de large minimum, sur toute la longueur de la place</li>
       </ol>
       <p>
-        <strong>Largeur totale minimale : 3,30 m</strong> (2,50 m + 0,80 m)
+        <strong>Largeur totale minimale : 3,30 m</strong> (2,50 m + 0,80 m), valeur fixée par l&apos;article 3 de l&apos;arrêté du 20 avril 2017 avec une longueur minimale de 5 m.
       </p>
       <p>
         La bande d'accès latérale est l'élément le plus important. C'est cette bande qui permet à une personne en fauteuil roulant d'ouvrir sa portière complètement et de déployer la rampe ou le hayon. Sans cette bande, la place est inutilisable.
@@ -147,10 +148,10 @@ export default function Content() {
         La réglementation impose que la place PMR et son cheminement vers l'entrée du bâtiment respectent des contraintes de pente :
       </p>
       <ul>
-        <li><strong>Pente maximale du cheminement</strong> : 5 % (tolérance de 8 % sur 2 m et de 10 % sur 0,50 m) ; place horizontale</li>
-        <li><strong>Dévers maximal</strong> : 2 % sur la place et le cheminement</li>
-        <li><strong>Largeur du cheminement</strong> : 1,40 m minimum (1,20 m en cas de rétrécissement ponctuel)</li>
-        <li><strong>Ressaut maximal</strong> : 2 cm, arrondi ou chanfreiné (4 cm si la pente du chanfrein ne dépasse pas 33 %)</li>
+        <li><strong>Pente maximale du cheminement</strong> : 5 % (tolérance de 8 % sur 2 m et de 10 % sur 0,50 m) ; place horizontale (article 2 de l&apos;arrêté du 20 avril 2017)</li>
+        <li><strong>Dévers maximal</strong> : 2 % sur la place et le cheminement (articles 2 et 3 de l&apos;arrêté du 20 avril 2017)</li>
+        <li><strong>Largeur du cheminement</strong> : 1,40 m minimum (1,20 m en cas de rétrécissement ponctuel), selon l&apos;article 2 du même arrêté</li>
+        <li><strong>Ressaut maximal</strong> : 2 cm, arrondi ou chanfreiné (4 cm si la pente du chanfrein ne dépasse pas 33 %), selon l&apos;article 2 du même arrêté</li>
       </ul>
       <p>
         Si votre parking est en pente, les places PMR doivent être implantées dans la zone la plus plane possible, généralement près de l'entrée du bâtiment.
@@ -186,7 +187,7 @@ export default function Content() {
 
       <h3>Éléments à prévoir</h3>
       <ol>
-        <li><strong>Le pictogramme PMR (fauteuil roulant)</strong> : peint au sol, en blanc sur fond bleu, au centre de la place. Dimensions recommandées : 0,50 m x 0,60 m minimum.</li>
+        <li><strong>Le pictogramme PMR (fauteuil roulant)</strong> : peint en blanc au sol. Selon l&apos;article 118-2 de la 7e partie de l&apos;IISR, il mesure 0,50 m x 0,60 m (ou 0,25 m x 0,30 m) s&apos;il est peint sur les limites de la place, et 1 m x 1,20 m s&apos;il est placé au milieu. Le fond bleu est un usage courant, pas une obligation.</li>
         <li><strong>Les lignes de délimitation</strong> : en peinture blanche ou bleue.</li>
         <li><strong>La bande d'accès</strong> : matérialisée par des hachures diagonales blanches sur fond bleu (ou inversement), pour signaler clairement l'interdiction de s'y garer.</li>
         <li><strong>Le <Link href="/competences/signalisation-verticale">panneau vertical B6d avec panonceau M6h</Link></strong> : arrêt et stationnement interdits sauf titulaires de la carte, implanté en tête de place, visible depuis l'allée de circulation. Le panneau seul ne suffit pas, il doit être accompagné du marquage au sol.</li>
@@ -298,12 +299,12 @@ export default function Content() {
 
       <h3>La place PMR doit-elle être peinte en bleu ?</h3>
       <p>
-        Non, le fond bleu n'est pas obligatoire mais fortement recommandé. La réglementation impose le pictogramme PMR et les lignes de délimitation, mais pas de couleur de fond spécifique. En pratique, le marquage bleu est devenu un standard car il améliore la visibilité et identifie immédiatement la place.
+        Non, le fond bleu est facultatif. Selon l&apos;article 118-2 de la 7e partie de l&apos;IISR, seul le pictogramme blanc est obligatoire : 0,50 x 0,60 m sur les limites de la place, ou 1 x 1,20 m au milieu. Beaucoup de gestionnaires choisissent tout de même un fond bleu, qui rend la place plus visible.
       </p>
 
       <h3>Faut-il une place PMR dans un parking de 10 places ?</h3>
       <p>
-        Oui. La règle des 2 % s'arrondit à l'unité supérieure : même un parking de 10 places doit comporter 1 place PMR (2 % de 10 = 0,2, arrondi à 1). Le minimum réglementaire est d'une place, quelle que soit la capacité.
+        Oui. La règle des 2 % de l&apos;article 3 de l&apos;arrêté du 20 avril 2017 s'arrondit à l'unité supérieure : même un parking de 10 places doit comporter 1 place PMR (2 % de 10 = 0,2, arrondi à 1). Le minimum réglementaire est d'une place, quelle que soit la capacité.
       </p>
 
       <h3>Peut-on transformer une place standard en place PMR sans refaire tout le parking ?</h3>
@@ -323,7 +324,7 @@ export default function Content() {
 
       <p><strong>Ce qu'il faut retenir :</strong></p>
       <ul>
-        <li><strong>Nombre</strong> : 2 % minimum, arrondi à l&apos;unité supérieure</li>
+        <li><strong>Nombre</strong> : 2 % minimum, arrondi à l&apos;unité supérieure (article 3 de l&apos;arrêté du 20 avril 2017)</li>
         <li><strong>Largeur</strong> : 3,30 m minimum (place de 2,50 m + bande d'accès de 0,80 m)</li>
         <li><strong>Longueur</strong> : 5 m minimum</li>
         <li><strong>Dévers</strong> : 2 % maximum</li>

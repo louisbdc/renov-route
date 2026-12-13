@@ -157,6 +157,44 @@ export default function ResineSolMarquageInterieurPage() {
             </p>
           </div>
         </section>
+        {/* Repères chiffrés repris de la FAQ ci-dessous */}
+        <section className="py-16 sm:py-20 px-4">
+          <div className="max-w-6xl mx-auto">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#0F172A] mb-3 font-display">Sol époxy industriel : les repères chiffrés</h2>
+            <p className="text-slate-500 text-base sm:text-lg max-w-2xl mb-8">Épaisseur, délais de remise en service et exigences du support, selon l&apos;usage du sol.</p>
+            <div className="overflow-x-auto">
+              <table className="w-full text-left text-sm sm:text-base border border-slate-200">
+                <thead className="bg-[#0F172A] text-white">
+                  <tr>
+                    <th className="p-3">Critère</th>
+                    <th className="p-3">Usage courant</th>
+                    <th className="p-3">Usage intensif (chariots, chimie)</th>
+                  </tr>
+                </thead>
+                <tbody className="text-slate-600">
+                  <tr className="border-t border-slate-200">
+                    <td className="p-3 font-semibold text-[#0F172A]">Épaisseur de la chape époxy</td>
+                    <td className="p-3">2 à 5 mm</td>
+                    <td className="p-3">6 à 8 mm, en plusieurs couches</td>
+                  </tr>
+                  <tr className="border-t border-slate-200">
+                    <td className="p-3 font-semibold text-[#0F172A]">Remise en service</td>
+                    <td className="p-3">À pied après 24 h, véhicules légers après 72 h</td>
+                    <td className="p-3">Charges lourdes après 5 à 7 jours</td>
+                  </tr>
+                  <tr className="border-t border-slate-200">
+                    <td className="p-3 font-semibold text-[#0F172A]">Support béton</td>
+                    <td className="p-3" colSpan={2}>Grenaillé, dépoussiéré, résistance à la traction supérieure à 1,5 MPa</td>
+                  </tr>
+                  <tr className="border-t border-slate-200">
+                    <td className="p-3 font-semibold text-[#0F172A]">Antidérapant</td>
+                    <td className="p-3" colSpan={2}>Classement R11 à R13 pour zones humides, rampes et entrées</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
         <ServiceBeforeAfter
           title="Avant / Après"
           subtitle="La transformation d'un sol industriel avec notre résine époxy."

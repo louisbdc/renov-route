@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     default: "Entreprise de marquage au sol et rénovation de parking",
     template: "%s | Rénov'Route"
   },
-  description: "Marquage au sol & signalisation routière à Lyon : traçage parking, peinture routière, réparation de nids de poule. Devis gratuit en 48h, 1 000+ projets depuis 2016.",
+  description: "Marquage au sol et signalisation routière à Lyon : traçage parking, peinture routière, nids de poule. Devis gratuit en 48h, 1 000+ projets depuis 2016.",
   applicationName: 'Rénov\'Route',
   manifest: '/manifest.json',
   appleWebApp: {

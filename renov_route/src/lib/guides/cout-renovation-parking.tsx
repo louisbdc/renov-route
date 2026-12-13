@@ -59,7 +59,7 @@ export default function Content() {
         </table>
       </div>
       <p>
-        <strong>Prix par place de parking</strong> : comptez à partir de 25 euros par place pour un retraçage standard (lignes + numéro). Ajoutez à partir de 100 euros par place PMR (pictogramme + bande latérale).
+        <strong>Prix par place de parking</strong> : comptez à partir de 25 euros par place pour un retraçage standard (lignes + numéro). Ajoutez à partir de 100 euros par place PMR (pictogramme + bande latérale). Le pictogramme blanc est le seul marquage que l&apos;article 118-2 de la 7e partie de l&apos;IISR rend obligatoire sur ces places : 0,50 × 0,60 m sur les limites, ou 1 × 1,20 m au centre.
       </p>
       <p>
         Pour un détail complet des tarifs de marquage, consultez notre <Link href="/guides/prix-marquage-sol-parking">guide des prix du marquage au sol parking</Link>.
@@ -149,7 +149,7 @@ export default function Content() {
 
       <h3>5. Mise en conformité PMR</h3>
       <p>
-        La mise aux normes PMR est un poste obligatoire pour tout parking desservant un ERP. Son coût dépend du nombre de places à créer ou à corriger.
+        La mise aux normes PMR est un poste obligatoire pour tout parking desservant un ERP. Son coût dépend du nombre de places à créer ou à corriger. L&apos;arrêté du 8 décembre 2014 (ERP existants) et celui du 20 avril 2017 (ERP neufs) fixent ce nombre à au moins 2 % des places destinées au public, arrondi à l&apos;unité supérieure, avec une largeur d&apos;au moins 3,30 m par place.
       </p>
       <div className="overflow-x-auto">
         <table>
@@ -313,7 +313,7 @@ export default function Content() {
 
       <h3>7. Le nombre de places PMR à créer</h3>
       <p>
-        La mise en conformité PMR représente un coût supplémentaire significatif, surtout si des travaux de génie civil sont nécessaires (abaissements de trottoir, reprise de pente). Consultez notre guide sur les <Link href="/guides/dimensions-nombre-places-pmr-parking">dimensions et nombre de places PMR</Link> pour évaluer vos besoins.
+        La mise en conformité PMR représente un coût supplémentaire significatif, surtout si des travaux de génie civil sont nécessaires (abaissements de trottoir, reprise de pente) : la place adaptée doit être horizontale au dévers près, 2 % au plus selon l&apos;arrêté du 20 avril 2017 pour un ERP neuf, 3 % selon l&apos;arrêté du 8 décembre 2014 pour un ERP existant. Consultez notre guide sur les <Link href="/guides/dimensions-nombre-places-pmr-parking">dimensions et nombre de places PMR</Link> pour évaluer vos besoins.
       </p>
 
       <h2>Comment obtenir un devis juste</h2>

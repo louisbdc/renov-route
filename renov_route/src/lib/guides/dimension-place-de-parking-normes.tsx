@@ -4,9 +4,9 @@ import Link from 'next/link'
 
 export const meta: Guide = {
   slug: 'dimension-place-de-parking-normes',
-  title: 'Dimension place de parking : normes, tailles et guide complet',
-  metaTitle: 'Dimension place de parking : largeur 2,50 m, longueur 5 m',
-  metaDescription: 'Une place standard mesure 2,50 m × 5 m. Toutes les dimensions par configuration : épi 45°/75°, bataille, longitudinale, PMR (3,30 m). Tableaux et largeurs de voie.',
+  title: 'Place de parking : dimension, taille, largeur et longueur selon les normes',
+  metaTitle: 'Place de parking : dimension 2,50 × 5 m',
+  metaDescription: "Taille d'une place de parking : 2,50 m de largeur, 5 m de longueur, soit 12,5 m². Dimensions en épi, bataille, longitudinale, PMR (3,30 m) et largeur de voie.",
   publishDate: '2026-03-31',
   updatedDate: '2026-11-11',
   category: 'marquage-parking',
@@ -323,7 +323,10 @@ export default function Content() {
       </div>
       <p>
         La bande de circulation latérale de 0,80 m est indispensable pour le transfert du
-        fauteuil. Elle peut être partagée entre deux places PMR adjacentes.
+        fauteuil. Elle peut être partagée entre deux places PMR adjacentes. Pour les places en
+        épi ou en bataille, l&apos;article 3 de l&apos;arrêté du 20 avril 2017 impose en plus une
+        surlongueur de 1,20 m matérialisée au sol sur la voie de circulation, pour sortir le
+        fauteuil par l&apos;arrière du véhicule.
       </p>
 
       <h3>Exemple : des places PMR trop étroites</h3>
@@ -331,7 +334,7 @@ export default function Content() {
         Prenons l&apos;exemple de Marc, qui gérait un parking de 200 places pour un centre commercial de 3 000 m2. Lors du
         contrôle d&apos;accessibilité de 2025, les quatre places PMR ont été jugées non
         conformes. Le problème : une <strong>largeur place de parking</strong> PMR de 3,00 m
-        au lieu des 3,30 m réglementaires. La bande de circulation mesurait 50 cm au lieu de
+        au lieu des 3,30 m exigés par l&apos;arrêté du 20 avril 2017. La bande de circulation mesurait 50 cm au lieu de
         80 cm.
       </p>
       <p>
@@ -540,20 +543,23 @@ export default function Content() {
       <p>
         La <strong>largeur place de parking</strong> dépend de la configuration. Les cotes
         courantes sont de 2,50 m en perpendiculaire, 2,40 m en épi 60 degrés, 2,20 m en épi
-        45 degrés et 2,00 m en longitudinal. Le minimum exact dépend de la norme applicable et du PLU.
+        45 degrés et 2,00 m en longitudinal. Le minimum exact dépend de la norme applicable
+        (NF P 91-100 pour un parc ouvert au public, NF P 91-120 pour un parc privatif) et du PLU.
       </p>
 
       <h3>Quelle est la dimension d&apos;une place de parking PMR ?</h3>
       <p>
-        Une place PMR doit mesurer au minimum <strong>3,30 m de large</strong> (dont 0,80 m de
-        bande de circulation latérale) sur <strong>5,00 m de long</strong>. La pente ne doit
-        pas excéder 2 %.
+        Selon l&apos;article 3 de l&apos;arrêté du 20 avril 2017, une place PMR mesure au minimum{' '}
+        <strong>3,30 m de large</strong> sur <strong>5,00 m de long</strong>, avec un dévers
+        inférieur ou égal à 2 %. En pratique, on y réserve une bande latérale de 0,80 m pour
+        le transfert du fauteuil.
       </p>
 
       <h3>Combien de places PMR sont obligatoires ?</h3>
       <p>
-        Le nombre de places PMR obligatoires représente 2 % du nombre total de places, avec un
-        minimum d&apos;une place. Pour un parking de 100 places, il faut au moins 2 places PMR.
+        Dans un ERP neuf, l&apos;article 3 de l&apos;arrêté du 20 avril 2017 fixe les places PMR à
+        2 % au moins des places destinées au public, arrondis à l&apos;unité supérieure : il en faut
+        donc une dès la première place. Pour un parking de 100 places, il faut au moins 2 places PMR.
       </p>
 
       <h3>Quelle est la largeur minimale d&apos;une voie de circulation de parking ?</h3>

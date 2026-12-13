@@ -5,8 +5,8 @@ import Link from 'next/link'
 export const meta: Guide = {
   slug: 'logo-parking-pictogrammes',
   title: 'Logo parking : guide complet des pictogrammes et marquage au sol',
-  metaTitle: "Logo parking : pictogrammes, normes et marquage",
-  metaDescription: "Logo parking : pictogrammes PMR, vélo et électrique, dimensions, couleurs, techniques de marquage et prix. Le guide pour un marquage conforme et durable.",
+  metaTitle: "Logo parking : pictogrammes, normes et prix",
+  metaDescription: "Logo parking et pictogramme parking : PMR obligatoire (2 % des places), vélo, électrique. Dimensions, couleurs, marquage et prix : 30 à 80 € le logo.",
   publishDate: '2026-03-31',
   updatedDate: '2026-07-28',
   category: 'marquage-parking',
@@ -72,13 +72,13 @@ export default function Content() {
 
       <h3>Pictogramme PMR : le plus réglementé</h3>
       <p>
-        Le pictogramme PMR parking est sans doute le logo stationnement le plus encadré par la réglementation. Il représente une personne en fauteuil roulant, de profil, en blanc sur fond bleu. Voici les repères à respecter :
+        Le pictogramme PMR parking est sans doute le logo stationnement le plus encadré par la réglementation. Il représente une personne en fauteuil roulant, de profil, peinte en blanc, souvent sur un fond bleu. Voici les repères à respecter :
       </p>
       <ul>
-        <li><strong>Dimensions courantes</strong> : 0,50 m x 0,60 m au sol au minimum (recommandé : 1 m x 1,20 m pour une meilleure visibilité)</li>
-        <li><strong>Couleur</strong> : blanc sur fond bleu (RAL 5005 ou équivalent)</li>
+        <li><strong>Dimensions</strong> : l&apos;IISR (article 118-2) fixe 0,50 m x 0,60 m, ou 0,25 m x 0,30 m, pour un pictogramme peint sur les limites de la place, et 1 m x 1,20 m quand il est placé au milieu de l&apos;emplacement</li>
+        <li><strong>Couleur</strong> : pictogramme blanc, le seul marquage imposé par l&apos;IISR ; le fond bleu (RAL 5005 ou équivalent) est facultatif</li>
         <li><strong>Positionnement</strong> : centre de la place ou à l&apos;avant, visible depuis l&apos;allée de circulation</li>
-        <li><strong>Obligation</strong> : 2 % des places minimum, avec au moins une place</li>
+        <li><strong>Obligation</strong> : dans les parcs des ERP neufs, l&apos;arrêté du 20 avril 2017 impose au moins 2 % de places adaptées, arrondi à l&apos;unité supérieure</li>
       </ul>
       <p>
         Prenons l&apos;exemple d&apos;un centre commercial dont les places PMR portent un pictogramme de seulement 0,30 m de large, trop petit pour être lisible. Un retraçage permet de reprendre les pictogrammes à la bonne dimension, avec un thermocollage longue durée.
@@ -104,7 +104,7 @@ export default function Content() {
       <ul>
         <li><strong>Vert</strong> (RAL 6024 ou équivalent) : la couleur la plus répandue, associée à l&apos;écologie</li>
         <li><strong>Blanc sur fond vert</strong> : pour un contraste maximal</li>
-        <li><strong>Dimensions</strong> : 1 m à 1,50 m de hauteur</li>
+        <li><strong>Dimensions</strong> : sur voie ouverte à la circulation, l&apos;IISR (article 118-2) prévoit un pictogramme blanc de 0,60 m x 0,30 m, ou 0,30 m x 0,15 m, peint sur les limites de l&apos;emplacement</li>
       </ul>
       <p>
         Ce pictogramme est recommandé sur les places équipées de bornes de recharge, pour éviter qu&apos;elles soient occupées par des véhicules thermiques.
@@ -171,9 +171,9 @@ export default function Content() {
             </tr>
             <tr>
               <td>Véhicule électrique</td>
-              <td>0,80 m</td>
-              <td>1,20 m</td>
-              <td>0,60 m min.</td>
+              <td>0,30 m x 0,15 m (IISR)</td>
+              <td>0,60 m x 0,30 m (IISR)</td>
+              <td>Format fixé par l&apos;IISR</td>
             </tr>
             <tr>
               <td>Flèche directionnelle</td>
@@ -277,10 +277,10 @@ export default function Content() {
         Le pictogramme PMR parking est le seul logo au sol dont le marquage est une obligation légale stricte. La loi du 11 février 2005 et, pour les ERP neufs, l&apos;<a href="https://www.legifrance.gouv.fr/loda/id/JORFTEXT000034485459/" target="_blank" rel="noopener noreferrer">arrêté du 20 avril 2017</a> imposent :
       </p>
       <ul>
-        <li>Un minimum de <strong>2% des places</strong> (avec au minimum une place) réservées aux PMR</li>
+        <li>Un minimum de <strong>2 % des places</strong> réservées aux PMR, arrondi à l&apos;unité supérieure (article 3 de l&apos;arrêté), soit au moins une place</li>
         <li>Un <strong>pictogramme au sol</strong> clairement identifiable sur chaque place</li>
         <li>Un <strong>panneau vertical</strong> complémentaire</li>
-        <li>Des places de <strong>3,30 m de large minimum</strong> (bande de transfert latérale de 0,80 m incluse)</li>
+        <li>Des places de <strong>3,30 m de large</strong> et 5 m de long au minimum (article 3 de l&apos;arrêté), soit une place standard de 2,50 m complétée par une bande latérale de 0,80 m</li>
         <li>Un cheminement accessible entre la place PMR et l&apos;entrée du bâtiment</li>
       </ul>
 
@@ -289,10 +289,10 @@ export default function Content() {
         En plus de dix ans d&apos;interventions sur des parkings à Lyon et en Rhône-Alpes, Renov&apos;Route constate les mêmes erreurs récurrentes sur le pictogramme PMR parking :
       </p>
       <ol>
-        <li><strong>Pictogramme trop petit</strong> : un logo de 0,30 m est illisible depuis un véhicule. Minimum recommandé : 1 m.</li>
+        <li><strong>Pictogramme trop petit</strong> : l&apos;IISR admet 0,25 m x 0,30 m sur les limites de la place, mais un pictogramme peint au milieu de l&apos;emplacement doit mesurer 1 m x 1,20 m.</li>
         <li><strong>Mauvaise orientation</strong> : le pictogramme doit faire face à l&apos;allée de circulation, pas au mur.</li>
-        <li><strong>Couleur effacée</strong> : un fond bleu devenu gris n&apos;est plus conforme. Le contraste doit être maintenu.</li>
-        <li><strong>Absence de bande latérale</strong> : la place fait 2,50 m au lieu des 3,30 m réglementaires.</li>
+        <li><strong>Couleur effacée</strong> : un pictogramme blanc devenu gris, ou un fond bleu délavé, n&apos;assure plus le repérage. Le contraste doit être maintenu.</li>
+        <li><strong>Absence de bande latérale</strong> : la place fait 2,50 m au lieu des 3,30 m exigés par l&apos;arrêté du 20 avril 2017.</li>
         <li><strong>Place mal positionnée</strong> : la place PMR doit être la plus proche de l&apos;entrée accessible.</li>
       </ol>
       <p>
@@ -421,7 +421,7 @@ export default function Content() {
 
       <h3>Pictogrammes sous-dimensionnés</h3>
       <p>
-        C&apos;est l&apos;erreur numéro un. Un logo parking trop petit est invisible pour un conducteur en mouvement. Un pictogramme PMR de 0,30 m se voit difficilement depuis un véhicule. La règle : toujours privilégier le format recommandé plutôt que le format minimal.
+        C&apos;est l&apos;erreur numéro un. Un logo parking trop petit est invisible pour un conducteur en mouvement. Un pictogramme PMR de 0,30 m se voit difficilement depuis un véhicule : l&apos;IISR ne l&apos;admet que sur les limites de la place et impose 1 m x 1,20 m au milieu de l&apos;emplacement. La règle : toujours privilégier le format recommandé plutôt que le format minimal.
       </p>
 
       <h3>Contraste insuffisant</h3>
@@ -453,12 +453,12 @@ export default function Content() {
 
       <h3>Quel est le pictogramme obligatoire dans un parking ?</h3>
       <p>
-        Le seul pictogramme légalement obligatoire est le pictogramme PMR parking (personne en fauteuil roulant) sur les places réservées aux personnes à mobilité réduite. Au moins 2 % des places, avec un minimum d&apos;une, doivent être équipées de ce marquage. Les autres pictogrammes (P, vélo, électrique) sont fortement recommandés mais pas imposés par la loi.
+        Le seul pictogramme légalement obligatoire est le pictogramme PMR parking (personne en fauteuil roulant) sur les places réservées aux personnes à mobilité réduite. Dans les parcs des ERP neufs, l&apos;arrêté du 20 avril 2017 impose au moins 2 % de places adaptées, arrondi à l&apos;unité supérieure, chacune repérée par un marquage au sol et une signalisation verticale. Les autres pictogrammes (P, vélo, électrique) sont fortement recommandés mais pas imposés par la loi.
       </p>
 
       <h3>Quelles sont les dimensions réglementaires du pictogramme PMR ?</h3>
       <p>
-        Le pictogramme PMR parking mesure couramment au moins 0,50 m x 0,60 m. Pour une visibilité optimale, une dimension de 1,00 m x 1,20 m est recommandée. Il est généralement blanc sur fond bleu et placé au centre ou à l&apos;avant de la place, visible depuis l&apos;allée de circulation.
+        L&apos;IISR (article 118-2) fixe 0,50 m x 0,60 m, ou 0,25 m x 0,30 m, pour un pictogramme PMR peint sur les limites de la place, et 1,00 m x 1,20 m lorsqu&apos;il est placé au milieu de l&apos;emplacement. Il est peint en blanc, souvent sur un fond bleu facultatif, et placé au centre ou à l&apos;avant de la place, visible depuis l&apos;allée de circulation.
       </p>
 
       <h3>Combien coûte le marquage d&apos;un logo parking au sol ?</h3>

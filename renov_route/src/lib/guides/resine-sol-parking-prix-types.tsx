@@ -5,7 +5,7 @@ import Link from 'next/link'
 export const meta: Guide = {
   slug: 'resine-sol-parking-prix-types',
   title: 'Résine sol parking : prix au m², types et guide d\'application',
-  metaTitle: 'Résine sol parking : prix au m², types et application',
+  metaTitle: 'Résine sol parking : prix au m² et types',
   metaDescription: 'Résine époxy, polyuréthane, méthacrylate : prix au m², avantages et application pour parking. Comparatif complet avec durée de vie et conditions de pose.',
   publishDate: '2026-03-04',
   updatedDate: '2026-05-22',
@@ -84,7 +84,7 @@ export default function Content() {
 
       <h3>Résine méthacrylate (PMMA)</h3>
       <p>
-        La résine méthacrylate est la solution rapide. Son temps de polymérisation est de 1 à 2 heures, ce qui permet de rendre le parking accessible le jour même de l&apos;application.
+        La résine méthacrylate est la solution rapide. Son temps de polymérisation est de 1 à 2 heures, ce qui permet de rendre le parking accessible le jour même de l&apos;application. Contrepartie : le méthacrylate de méthyle est volatil, et l&apos;article R. 4412-149 du code du travail lui fixe une valeur limite d&apos;exposition contraignante de 50 ppm sur 8 heures (<a href="https://www.inrs.fr/accueil/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_62" target="_blank" rel="noopener noreferrer">fiche toxicologique INRS n° 62</a>).
       </p>
       <p><strong>Avantages :</strong></p>
       <ul>
@@ -168,7 +168,7 @@ export default function Content() {
         <Link href="/guides/cout-renovation-parking">guide du coût de rénovation de parking</Link>.
       </p>
       <p>
-        Prenons l&apos;exemple d&apos;une gérante de garage automobile de 400 m², qui hésitait entre une peinture époxy et une résine époxy autolissante. Elle a choisi la peinture, moins chère. Résultat : après 3 ans, la peinture s&apos;écaille dans les zones de passage intensif. La résine de son voisin garagiste, posée à la même époque, est intacte. Elle va devoir poncer et réappliquer, soit un coût total supérieur à celui de la résine sur 10 ans.
+        Prenons l&apos;exemple d&apos;une gérante de garage automobile de 400 m², qui hésitait entre une <Link href="/guides/resine-epoxy-ou-peinture-sol-comparatif/">peinture époxy de sol</Link> et une résine époxy autolissante. Elle a choisi la peinture, moins chère. Résultat : après 3 ans, la peinture s&apos;écaille dans les zones de passage intensif. La résine de son voisin garagiste, posée à la même époque, est intacte. Elle va devoir poncer et réappliquer, soit un coût total supérieur à celui de la résine sur 10 ans.
       </p>
 
       <h2>Conditions d&apos;application</h2>
@@ -235,7 +235,7 @@ export default function Content() {
 
       <h3>Peinture de sol (couche mince)</h3>
       <ul>
-        <li>Épaisseur : 0,1 à 0,5 mm</li>
+        <li>Épaisseur : 0,1 à 0,5 mm ; en intérieur, l&apos;arrêté du 19 avril 2011 impose d&apos;afficher sa classe d&apos;émission de polluants volatils, de A+ à C</li>
         <li>Prix : à partir de 18 euros/m²</li>
         <li>Durée de vie : 3 à 5 ans</li>
         <li>Usage : garage privé, zone à faible trafic</li>
@@ -243,7 +243,7 @@ export default function Content() {
 
       <h3>Résine de sol (revêtement épais)</h3>
       <ul>
-        <li>Épaisseur : 1 à 5 mm</li>
+        <li>Épaisseur : 1 à 5 mm, un matériau que la norme NF EN 13813 désigne par le sigle SR (résine synthétique) et classe selon son adhérence, sa résistance à l&apos;usure et au choc</li>
         <li>Prix : à partir de 30 euros/m²</li>
         <li>Durée de vie : 8 à 20 ans</li>
         <li>Usage : parking commercial, industriel, souterrain</li>

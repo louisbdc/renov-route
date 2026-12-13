@@ -133,7 +133,8 @@ export default function FAQPage() {
                   Toutes les <br /><span className="text-[#FACC15]">réponses.</span>
                 </h1>
                 <p className="text-lg text-slate-300 mb-10 max-w-2xl leading-relaxed font-medium">
-                  Trouvez toutes les réponses à vos questions sur le marquage au sol, la peinture de parking et la réparation de chaussée.
+                  Trouvez toutes les réponses à vos questions sur le marquage au sol, la peinture de parking et la réparation de chaussée. Pour les bases, lisez notre guide de la{' '}
+                  <Link href="/guides/signalisation-horizontale-et-verticale/" className="text-[#FACC15] underline">signalisation horizontale et verticale</Link>.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4">
                   <Link

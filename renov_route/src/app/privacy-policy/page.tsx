@@ -5,7 +5,7 @@ import { CookiePreferences } from '@/components/CookieConsent'
 
 export const metadata: Metadata = {
   title: 'Politique de confidentialité',
-  description: 'Découvrez comment Rénov\'Route collecte, utilisé et protège vos données personnelles conformément au RGPD.',
+  description: "Comment Rénov'Route collecte, utilise et protège vos données personnelles conformément au RGPD : finalités, cookies, durée de conservation et droits.",
   robots: 'index, follow',
   alternates: {
     canonical: 'https://renov-route.com/privacy-policy/',

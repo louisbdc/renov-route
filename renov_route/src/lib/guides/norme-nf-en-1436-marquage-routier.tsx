@@ -5,7 +5,7 @@ import Link from 'next/link'
 export const meta: Guide = {
   slug: 'norme-nf-en-1436-marquage-routier',
   title: 'Norme NF EN 1436 : ce qu’elle impose pour le marquage au sol de parking',
-  metaTitle: 'Norme NF EN 1436 : marquage routier et parking privé',
+  metaTitle: 'Norme NF EN 1436 : marquage routier expliqué',
   metaDescription:
     'Norme NF EN 1436 expliquée : rétroréflexion, luminance, adhérence du marquage au sol. Application en parking privé, critères de qualité et durée de vie.',
   publishDate: '2026-03-04',
@@ -257,8 +257,8 @@ export default function Content() {
         Le SRT (Skid Résistance Tester) mesure la r&eacute;sistance au
         d&eacute;rapage avec un pendule normalis&eacute;. En parking, la classe
         S1 est suffisante pour les zones plates. La classe S2 est
-        recommand&eacute;e pour les rampes d&apos;acc&egrave;s et les passages
-        pi&eacute;tons.
+        recommand&eacute;e pour les rampes d&apos;acc&egrave;s et les{' '}
+        <Link href="/guides/passage-pieton-parking-norme/">passages pi&eacute;tons</Link>.
       </p>
 
       <h3>4. Dur&eacute;e de vie fonctionnelle</h3>
@@ -282,7 +282,7 @@ export default function Content() {
             <tr>
               <td>P0</td>
               <td>Temporaire</td>
-              <td>Marquage de chantier</td>
+              <td><Link href="/guides/marquage-au-sol-travaux-chantier/">Marquage de chantier</Link></td>
             </tr>
             <tr>
               <td>P1</td>
@@ -419,7 +419,9 @@ export default function Content() {
         <Link href="/guides/peinture-marquage-sol-parking">
           peinture de marquage au sol de parking
         </Link>
-        .
+        . Pour un revêtement de sol intérieur complet, voyez notre comparatif
+        résine ou{' '}
+        <Link href="/guides/resine-epoxy-ou-peinture-sol-comparatif/">peinture de sol époxy</Link>.
       </p>
 
       <h2>Impact sur les prix</h2>
@@ -519,7 +521,8 @@ export default function Content() {
         <Link href="/guides/marquage-au-sol-signification-couleurs">
           couleur du marquage
         </Link>{' '}
-        influe aussi sur le co&ucirc;t (les pigments color&eacute;s
+        influe aussi sur le co&ucirc;t (les pigments color&eacute;s, comme le bleu d&apos;une{' '}
+        <Link href="/guides/place-bleu-parking-zone-bleue/">zone bleue</Link>,
         co&ucirc;tent 10 &agrave; 20% de plus que le blanc).
       </p>
 

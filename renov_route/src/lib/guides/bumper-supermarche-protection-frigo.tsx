@@ -356,7 +356,10 @@ export default function Content() {
         pour gagner de l&apos;espace dans les all&eacute;es. R&eacute;sultat :
         &agrave; chaque impact fort, le bumper transmettait le choc au meuble.
         Apr&egrave;s repositionnement &agrave; 8 cm, les impacts ne sont plus
-        transmis.
+        transmis. Gagner de la place a d&apos;ailleurs une limite : dans un ERP
+        neuf, l&apos;article 6 de l&apos;arr&ecirc;t&eacute; du 20 avril 2017
+        impose aux circulations int&eacute;rieures une largeur minimale de
+        1,40 m libre de tout obstacle, &agrave; mesurer bumpers compris.
       </p>
 
       <h3>Longueur</h3>
@@ -364,7 +367,13 @@ export default function Content() {
       <p>
         Le bumper doit d&eacute;passer de 20-30 cm de chaque c&ocirc;t&eacute;
         du meuble prot&eacute;g&eacute; pour couvrir les angles, qui sont les
-        zones les plus expos&eacute;es aux chocs.
+        zones les plus expos&eacute;es aux chocs. Si cette extr&eacute;mit&eacute;
+        empi&egrave;te sur le cheminement accessible d&apos;un ERP neuf,
+        l&apos;article 2 de l&apos;arr&ecirc;t&eacute; du 20 avril 2017 exige
+        un dispositif de d&eacute;tection situ&eacute; dans la zone de balayage
+        d&apos;une canne blanche, contrast&eacute;, &agrave; angles arrondis et sans ar&ecirc;te
+        vive : pr&eacute;voyez des embouts arrondis et une couleur qui tranche
+        avec le sol.
       </p>
 
       <h2>Fixation au sol</h2>

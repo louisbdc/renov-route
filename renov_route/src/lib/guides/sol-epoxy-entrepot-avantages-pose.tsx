@@ -5,7 +5,7 @@ import Link from 'next/link'
 export const meta: Guide = {
   slug: 'sol-epoxy-entrepot-avantages-pose',
   title: 'Sol époxy pour entrepôt : avantages, préparation et prix au m²',
-  metaTitle: 'Sol époxy entrepôt : avantages, pose et prix au m²',
+  metaTitle: 'Sol époxy entrepôt : pose et prix au m²',
   metaDescription:
     'Sol époxy pour entrepôt logistique : résistance au trafic, préparation du support, épaisseur et prix au m². Guide complet pour protéger votre sol.',
   publishDate: '2026-03-04',
@@ -80,8 +80,7 @@ export default function Content() {
         Un syst&egrave;me &eacute;poxy de 3 mm d&apos;&eacute;paisseur sur
         b&eacute;ton pr&eacute;par&eacute; r&eacute;siste &agrave; plus de
         1 000 cycles d&apos;usure Taber (norme ASTM D4060) sans
-        d&eacute;gradation visible. La m&ecirc;me &eacute;preuve use un
-        b&eacute;ton non prot&eacute;g&eacute; en 200 cycles.
+        d&eacute;gradation visible, l&agrave; o&ugrave; un b&eacute;ton nu s&apos;use et poudre rapidement.
       </p>
 
       <h3>Surface sans joint</h3>
@@ -197,7 +196,10 @@ export default function Content() {
         <li>
           <strong>Entrep&ocirc;t logistique stockage palettes</strong> : 3-5 mm.
           Chariots &eacute;l&eacute;vateurs lourds (2-5 tonnes), virages
-          serr&eacute;s dans les all&eacute;es
+          serr&eacute;s dans les all&eacute;es. V&eacute;rifiez sur la
+          d&eacute;claration de performance du produit ses classes
+          d&apos;usure (AR) et de r&eacute;sistance au choc (IR) selon la
+          norme NF EN 13813
         </li>
         <li>
           <strong>Entrep&ocirc;t frigorifique</strong> : polyur&eacute;thane
@@ -210,7 +212,9 @@ export default function Content() {
         </li>
         <li>
           <strong>Plateforme de cross-docking</strong> : 3-5 mm avec finition
-          antid&eacute;rapante (zone de quai mouillable)
+          antid&eacute;rapante (zone de quai mouillable) : l&apos;article
+          R. 4214-3 du code du travail exige des sols non glissants dans les
+          locaux de travail
         </li>
         <li>
           <strong>Entrep&ocirc;t de stockage chimique</strong> : &eacute;poxy

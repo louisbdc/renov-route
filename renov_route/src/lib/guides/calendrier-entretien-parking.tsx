@@ -255,7 +255,7 @@ export default function Content() {
         </li>
         <li>
           <strong>Nettoyage haute pression :</strong> avant le retraçage, un
-          nettoyage du support améliore l'adhérence de 30-40 %.
+          nettoyage du support est indispensable pour que la nouvelle peinture adhère.
         </li>
       </ol>
 
@@ -385,7 +385,11 @@ export default function Content() {
         <li>Vérifier le stock de sel ou d'agents de déverglaçage</li>
         <li>
           S'assurer que l'éclairage fonctionne à 100 % (sécurité nocturne
-          accrue)
+          accrue). Pour un ERP construit depuis 2017, l'
+          <a href="https://www.legifrance.gouv.fr/loda/id/JORFTEXT000034485459/" target="_blank" rel="noopener noreferrer">arrêté du 20 avril 2017</a>{' '}
+          (article 14) impose un éclairement moyen d'au moins 20 lux au sol
+          dans les parcs de stationnement et leurs circulations piétonnes
+          accessibles.
         </li>
         <li>
           Bilan annuel : récapituler les interventions de l'année, évaluer les

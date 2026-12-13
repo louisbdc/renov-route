@@ -5,7 +5,7 @@ import Link from 'next/link'
 export const meta: Guide = {
   slug: 'entretien-parking-signes-renovation',
   title: 'Entretien de parking : 7 signes qu\'il est temps de rénover',
-  metaTitle: "Entretien parking : 7 signes qu'il faut rénover",
+  metaTitle: "Entretien parking : 7 signes pour rénover",
   metaDescription: 'Votre parking montre des signes d\'usure ? Marquages effacés, nids de poule, fissures : 7 signes qu\'il est temps de rénover. Checklist et coûts estimatifs.',
   publishDate: '2026-03-04',
   updatedDate: '2026-05-22',
@@ -35,13 +35,13 @@ export default function Content() {
 
       <h2>Signe 1 : Les marquages au sol sont effacés ou à peine visibles</h2>
       <p>
-        C'est le premier signe d'usure, et le plus fréquent. Les lignes de délimitation des places s'estompent progressivement sous l'effet du trafic, des UV et des intempéries. Au bout de 3 à 5 ans (selon le type de peinture), les marquages deviennent difficiles à distinguer.
+        C'est le premier signe d'usure, et le plus fréquent. Les lignes de délimitation des places s'estompent progressivement sous l'effet du trafic, des UV et des intempéries. Au bout de 3 à 5 ans (selon le type de peinture), les marquages deviennent difficiles à distinguer. La norme NF EN 1436 mesure cette perte de visibilité de nuit par le coefficient de luminance rétroréfléchie (RL), qui baisse avec l'usure.
       </p>
 
       <p><strong>Les conséquences :</strong></p>
       <ul>
         <li>Les usagers se garent de travers, gaspillant des places</li>
-        <li>Les places PMR (Personne à Mobilité Réduite) ne sont plus identifiables, vous exposant à des sanctions (jusqu'à 225 000 € d'amende pour les ERP non conformes, voir notre guide des <Link href="/guides/normes-pmr-parking">normes PMR parking</Link>)</li>
+        <li>Les places PMR (Personne à Mobilité Réduite) ne sont plus identifiables, vous exposant à des sanctions (l'article L. 183-4 du code de la construction et de l'habitation prévoit jusqu'à 45 000 € d'amende pour une personne physique et 225 000 € pour une personne morale, voir notre guide des <Link href="/guides/normes-pmr-parking">normes PMR parking</Link>)</li>
         <li>Les passages piétons et flèches directionnelles invisibles créent des risques d'accident</li>
         <li>L'image de votre établissement se dégrade</li>
       </ul>
@@ -194,7 +194,7 @@ export default function Content() {
       </p>
 
       <p>
-        <strong>La règle des 5 ans :</strong> c'est la durée de vie moyenne d'un marquage au sol standard (peinture acrylique). Au-delà de 5 ans sans intervention, les marquages sont presque certainement hors normes.
+        <strong>La règle des 5 ans :</strong> c'est la durée de vie moyenne d'un marquage au sol standard (peinture acrylique). Au-delà de 5 ans sans intervention, les marquages sont presque certainement passés sous les seuils de rétroréflexion et de luminance définis par la norme NF EN 1436.
       </p>
 
       <p>
@@ -292,7 +292,7 @@ export default function Content() {
 
       <h3>Un nid de poule sur un parking est-il urgent à réparer ?</h3>
       <p>
-        Oui, son niveau d'urgence est élevé. L'eau s'infiltre, gèle et élargit le trou à chaque cycle, et le gestionnaire peut être tenu responsable des dommages aux véhicules. Une réparation par résine polyuréthane coûte 80 à 200 € par nid de poule.
+        Oui, son niveau d'urgence est élevé. L'eau s'infiltre, gèle et élargit le trou à chaque cycle, et le gestionnaire, gardien du parking au sens de l'article 1242 du Code civil, peut être tenu responsable des dommages aux véhicules. Une réparation par résine polyuréthane coûte 80 à 200 € par nid de poule.
       </p>
 
       <h3>À quelle fréquence faut-il inspecter un parking ?</h3>

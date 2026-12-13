@@ -50,6 +50,7 @@ import MarquageAuSolPisteCyclable from './marquage-au-sol-piste-cyclable'
 import SignalisationHorizontaleEtVerticale from './signalisation-horizontale-et-verticale'
 import MarquageAuSolTravauxChantier from './marquage-au-sol-travaux-chantier'
 import ChoisirEntrepriseMarquageAuSol from './choisir-entreprise-marquage-au-sol'
+import SolResineEpoxyPrixTypesPose from './sol-resine-epoxy-prix-types-pose'
 
 const CONTENT_MAP: Record<string, ComponentType> = {
   'renovation-parking-copropriete': RenovationParkingCopropriete,
@@ -103,6 +104,7 @@ const CONTENT_MAP: Record<string, ComponentType> = {
   'signalisation-horizontale-et-verticale': SignalisationHorizontaleEtVerticale,
   'marquage-au-sol-travaux-chantier': MarquageAuSolTravauxChantier,
   'choisir-entreprise-marquage-au-sol': ChoisirEntrepriseMarquageAuSol,
+  'sol-resine-epoxy-prix-types-pose': SolResineEpoxyPrixTypesPose,
 }
 
 export default CONTENT_MAP

@@ -39,6 +39,8 @@ export interface City {
   // Affichées dans une FAQ locale dédiée, à la fin de la page.
   localFAQ?: { question: string; answer: string }[]
   references?: CityReference[]
+  // Meta description propre à la commune (120-158 caractères), sinon gabarit générique.
+  metaDescription?: string
   nearbyCities: string[]
 }
 
@@ -242,6 +244,7 @@ export const CITIES: City[] = [
     description: "Pôle commercial du sud-est lyonnais. Présence de grandes surfaces (Lidl notamment) et de zones logistiques avec des besoins de marquage industriel récurrents.",
     emblematic: 'Centre commercial Carrefour, Vénissy, Parilly',
     references: [{ client: 'Lidl Vénissieux', caseStudySlug: 'lidl-venissieux-anti-stationnement' }],
+    metaDescription: 'Marquage au sol à Vénissieux (69200) : parkings de grandes surfaces, zones logistiques, PMR. Chantier réalisé : Lidl Vénissieux. Devis gratuit en 48h.',
     nearbyCities: ['lyon-7', 'lyon-8', 'saint-priest', 'mions', 'corbas'],
   },
   {
@@ -890,6 +893,8 @@ export function getNearbyCities(city: City, limit = 4): City[] {
   return city.nearbyCities
     .map(slug => CITIES_BY_SLUG[slug])
     .filter((c): c is City => Boolean(c))
+    // Les arrondissements redirigent en 301 vers /marquage-au-sol-lyon/ : ne pas y lier.
+    .filter(c => !CONSOLIDATED_CITY_SLUGS.has(c.slug))
     .slice(0, limit)
 }
 

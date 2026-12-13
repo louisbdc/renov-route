@@ -9,7 +9,7 @@ export const meta: Guide = {
   // « marquage au sol entreprise » : l'une traite du marquage DANS l'entreprise,
   // l'autre du choix D'UNE entreprise. Les deux intentions sont separees dans les titres.
   title: 'Marquage au sol en entreprise : obligations, techniques et prix en 2026',
-  metaTitle: "Marquage au sol en entreprise et industrie : normes et prix",
+  metaTitle: "Marquage au sol en entreprise : normes, prix",
   metaDescription:
     "Marquage au sol en entrepôt et site industriel : code couleur, allées de circulation, Code du travail, techniques époxy et résine, prix au m².",
   publishDate: '2026-03-31',
@@ -81,7 +81,7 @@ export default function Content() {
 
       <ul>
         <li><strong>Faute inexcusable</strong> de l&apos;employeur : majoration de la rente versée à la victime</li>
-        <li><strong>Poursuites pénales</strong> : 10 000 EUR d&apos;amende, appliquée autant de fois qu&apos;il y a de travailleurs concernés (article L4741-1 du Code du travail)</li>
+        <li><strong>Poursuites pénales</strong> : 10 000 € d&apos;amende, appliquée autant de fois qu&apos;il y a de travailleurs concernés, et en cas de récidive un an d&apos;emprisonnement et 30 000 € d&apos;amende (article L4741-1 du Code du travail)</li>
         
       </ul>
 
@@ -104,8 +104,8 @@ export default function Content() {
       </p>
 
       <ul>
-        <li><strong>Voies de circulation véhicules :</strong> bandes continues blanches ou jaunes, largeur minimale adaptée aux engins utilisés</li>
-        <li><strong>Allées piétonnes :</strong> bandes vertes délimitant des cheminements protégés</li>
+        <li><strong>Voies de circulation véhicules :</strong> bandes continues blanches ou jaunes, largeur minimale adaptée aux engins utilisés. L&apos;article R4214-11 du Code du travail impose de mettre en évidence ce marquage dès que l&apos;importance de la circulation le justifie ; pour un piéton conduisant un engin de manutention, l&apos;INRS (brochure ED 975) retient la largeur de l&apos;engin ou de la charge plus 1 m en sens unique, et celle de deux engins plus 1,40 m en double sens</li>
+        <li><strong>Allées piétonnes :</strong> bandes vertes délimitant des cheminements protégés, d&apos;au moins 0,80 m de large en sens unique (0,90 m s&apos;il s&apos;agit d&apos;une issue de secours) et 1,50 m en double sens selon l&apos;INRS (brochure ED 975)</li>
         <li><strong>Passages piétons :</strong> bandes blanches aux points de traversée</li>
         <li><strong>Intersections :</strong> marquage renforcé avec hachures jaune/noir et miroirs de sécurité</li>
       </ul>
@@ -133,7 +133,7 @@ export default function Content() {
       <h3>Zones dangereuses</h3>
 
       <p>
-        Les zones présentant un danger permanent doivent être signalées par des hachures alternées jaune et noir, selon l&apos;usage de la signalisation de sécurité. Cela concerne :
+        Les zones présentant un danger permanent doivent être signalées par des hachures alternées jaune et noir : l&apos;annexe II de l&apos;arrêté du 4 novembre 1993 demande des bandes inclinées d&apos;environ 45° et de dimensions à peu près égales. Cela concerne :
       </p>
 
       <ul>
@@ -151,7 +151,7 @@ export default function Content() {
 
       <ul>
         <li><strong>Issues de secours :</strong> flèches directionnelles vertes au sol, completant la{' '}
-          <Link href="/competences/signalisation-verticale">signalisation</Link> verticale</li>
+          <Link href="/competences/signalisation-verticale">signalisation</Link> verticale. Le marquage ne doit pas réduire les dégagements : l&apos;article R4227-5 du Code du travail exige 0,80 m de largeur cumulée pour un local de moins de 20 personnes et 1,50 m de 20 à 100 personnes</li>
         <li><strong>Extincteurs :</strong> carré rouge au sol devant chaque appareil, zone de dégagement obligatoire</li>
         <li><strong>Robinets d&apos;incendie armes (RIA) :</strong> marquage rouge avec zone libre de 1 m minimum</li>
       </ul>
@@ -244,7 +244,7 @@ export default function Content() {
 
       <ul>
         <li>Places de stationnement (y compris places PMR conformes)</li>
-        <li>Voies de circulation avec sens unique ou double sens</li>
+        <li>Voies de circulation avec sens unique ou double sens, éclairées à 10 lux au minimum (article R4223-4 du Code du travail pour les voies extérieures, 40 lux pour les voies intérieures)</li>
         <li>Passages piétons entre le parking et les bâtiments</li>
         <li>Limitation de vitesse (20 km/h recommandé)</li>
       </ul>

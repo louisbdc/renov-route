@@ -5,8 +5,8 @@ import Link from 'next/link'
 export const meta: Guide = {
   slug: 'place-bleu-parking-zone-bleue',
   title: 'Zone bleue : règles de stationnement, disque et marquage des places',
-  metaTitle: 'Zone bleue : durée, disque obligatoire et amende de 35 €',
-  metaDescription: 'Gratuit mais limité, souvent à 1h30, avec disque obligatoire. Durée, arrêté municipal, marquage de la place bleue et amende de 35 € : les règles clés.',
+  metaTitle: 'Zone bleue : durée, disque, panneau et amende',
+  metaDescription: 'Zone bleue : gratuite, souvent limitée à 1h30, disque obligatoire. Panneau B6b4, horaires, place bleue le dimanche, marquage et amende de 35 €.',
   publishDate: '2026-03-31',
   updatedDate: '2026-07-28',
   category: 'marquage-parking',
@@ -46,7 +46,7 @@ export default function Content() {
       </p>
       <ul>
         <li><strong>Gratuité</strong> : aucune redevance ni horodateur</li>
-        <li><strong>Durée limitée</strong> : généralement 1h30, parfois 30 minutes ou 2 heures selon l&apos;arrêté</li>
+        <li><strong>Durée limitée</strong> : généralement 1h30, parfois 30 minutes ou 2 heures selon l&apos;arrêté municipal pris en application de l&apos;article R. 417-3 du code de la route</li>
         <li><strong>Contrôle par disque</strong> : l&apos;automobiliste affiche son heure d&apos;arrivée sur un disque normalisé</li>
       </ul>
       <p>
@@ -237,7 +237,7 @@ export default function Content() {
 
       <h3>Contester un PV en zone bleue</h3>
       <p>
-        La contestation est possible dans un délai de 45 jours. Les motifs recevables incluent :
+        La contestation est possible dans un délai de 45 jours, fixé par l&apos;article 529-2 du code de procédure pénale pour les amendes forfaitaires. Les motifs recevables incluent :
       </p>
       <ul>
         <li>Signalisation absente ou non conforme (panneau manquant, marquage effacé)</li>
@@ -429,7 +429,7 @@ export default function Content() {
 
       <h3>Combien de temps peut-on rester sur une place bleue ?</h3>
       <p>
-        La durée maximale est fixée par l&apos;arrêté municipal. Elle varie généralement entre 30 minutes et 2 heures. La durée la plus courante est <strong>1 heure 30</strong>. Au-delà, le véhicule est en infraction.
+        La durée maximale est fixée par l&apos;arrêté municipal, que le maire prend sur le fondement de l&apos;article R. 417-3 du code de la route. Elle varie généralement entre 30 minutes et 2 heures. La durée la plus courante est <strong>1 heure 30</strong>. Au-delà, le véhicule est en infraction.
       </p>
 
       <h3>Les places bleues sont-elles gratuites ?</h3>
@@ -449,7 +449,7 @@ export default function Content() {
 
       <h3>Quelle est la différence entre une place bleue et une place PMR ?</h3>
       <p>
-        La place bleue est une place à durée limitée ouverte à tous les véhicules. La place PMR est réservée aux personnes handicapées titulaires d&apos;une carte mobilité inclusion (CMI). Le marquage PMR est blanc, avec un pictogramme de fauteuil roulant et parfois un fond bleu facultatif. Ce sont deux dispositifs distincts.
+        La place bleue est une place à durée limitée ouverte à tous les véhicules. La place PMR est réservée aux personnes handicapées titulaires d&apos;une carte mobilité inclusion (CMI). Le marquage PMR est blanc, avec un pictogramme de fauteuil roulant et parfois un fond bleu facultatif. Ce sont deux dispositifs distincts, et la place PMR est aussi plus large (voir la <Link href="/guides/dimensions-nombre-places-pmr-parking/">largeur d&apos;une place PMR</Link>).
       </p>
 
       <h2>Conclusion : un marquage conforme pour des places bleues efficaces</h2>

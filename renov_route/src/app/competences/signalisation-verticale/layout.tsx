@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Devis signalisation verticale : panneaux parking et voirie',
+  title: 'Signalisation verticale : panneaux de parking',
   description:
     "Installation de signalisation verticale à Lyon : panneaux stop, PMR, limitation vitesse, direction. Fourniture et pose conforme aux normes. Devis gratuit.",
   alternates: {

@@ -5,7 +5,7 @@ import Link from 'next/link'
 export const meta: Guide = {
   slug: 'marquage-au-sol-piste-cyclable',
   title: 'Marquage au sol piste cyclable : réglementation, techniques et prix en 2026',
-  metaTitle: "Marquage au sol piste cyclable : normes, types et prix",
+  metaTitle: "Marquage au sol piste cyclable : normes, prix",
   metaDescription: 'Marquage au sol piste cyclable : réglementation CEREMA, pictogrammes vélo, couleurs, dimensions, prix au m2. 1 000+ projets depuis 2016. Devis en 48h.',
   publishDate: '2026-03-31',
   updatedDate: '2026-07-28',
@@ -104,7 +104,11 @@ export default function Content() {
         <li>Flèches directionnelles aux intersections</li>
         <li>
           Largeur minimale : 2 mètres pour une piste unidirectionnelle, 3 mètres pour une
-          piste bidirectionnelle
+          piste bidirectionnelle, selon les recommandations du Cerema
+        </li>
+        <li>
+          Ligne axiale de largeur 2u sur une piste bidirectionnelle, avec u = 3 cm, soit 6 cm
+          (articles 113-1 et 118-1 de la 7e partie de l&apos;IISR)
         </li>
       </ul>
       <p>
@@ -120,13 +124,19 @@ export default function Content() {
       <p><strong>Marquage spécifique :</strong></p>
       <ul>
         <li>
-          Ligne blanche continue T3 5u (largeur 3u, plein 3 m, vide 1,33 m) en séparation de
-          la voie générale
+          Ligne blanche discontinue de type T3 et de largeur 5u (plein 3 m, vide 1,33 m) en
+          séparation de la voie générale, selon les articles 113-1 et 114-3 de la 7e partie de
+          l&apos;IISR
         </li>
         <li>Pictogramme vélo blanc au sol</li>
         <li>
-          Largeur recommandée : 1,50 mètre minimum (hors caniveau), 1,80 mètre en présence de
-          stationnement
+          Largeur recommandée par le Cerema : 1,50 mètre minimum hors marquage (et hors
+          caniveau), plus un espace tampon de 0,50 mètre le long d&apos;un stationnement
+          longitudinal
+        </li>
+        <li>
+          Début et fin de bande : soit une simple interruption, soit un trait oblique de 5u
+          avec une interruption médiane de 50 cm (article 118-1 de la 7e partie de l&apos;IISR)
         </li>
         <li>
           <strong>Bande cyclable marquage</strong> en peinture blanche conforme à la norme
@@ -154,8 +164,8 @@ export default function Content() {
 
       <h3>La zone de rencontre</h3>
       <p>
-        La zone de rencontré est un espace de voirie ou la vitesse est limitée à 20 km/h, les
-        piétons sont prioritaires et les cyclistes circulent librement dans les deux sens.
+        Selon l&apos;article R. 110-2 du code de la route, la zone de rencontre est un espace de
+        voirie où la vitesse est limitée à 20 km/h, les piétons sont prioritaires et les cyclistes circulent librement dans les deux sens.
       </p>
       <p><strong>Marquage spécifique :</strong></p>
       <ul>
@@ -199,7 +209,8 @@ export default function Content() {
       <ul>
         <li>
           <strong>Hauteur standard :</strong> 1,60 mètre (taille réduite 0,80 mètre possible
-          sur voies étroites)
+          sur voies étroites, l&apos;article 118-1 de la 7e partie de l&apos;IISR autorisant une
+          figurine réduite de moitié)
         </li>
         <li>
           <strong>Couleur :</strong> blanc (bandes cyclables) ou intégré dans le revêtement
@@ -234,7 +245,8 @@ export default function Content() {
       </p>
       <ul>
         <li>
-          <strong>Profondeur :</strong> 3 à 5 mètres devant la ligne de feu
+          <strong>Profondeur :</strong> 3 à 5 mètres entre deux lignes d&apos;effet des feux de
+          15 cm, selon l&apos;article 118-1 de la 7e partie de l&apos;IISR
         </li>
         <li>
           <strong>Marquage :</strong> pictogramme vélo au centre, revêtement vert recommandé

@@ -5,7 +5,7 @@ import Link from 'next/link'
 export const meta: Guide = {
   slug: 'peinture-sol-garage-types-application',
   title: 'Peinture sol garage : types, prix et guide d\'application',
-  metaTitle: 'Peinture sol garage : types, prix et application',
+  metaTitle: 'Peinture sol garage : types et prix au m²',
   metaDescription: "Peinture époxy, polyuréthane, alkyde : comparatif des peintures de sol de garage avec prix au m², préparation du support et conseils d'application.",
   publishDate: '2026-03-04',
   updatedDate: '2026-07-28',
@@ -106,7 +106,7 @@ export default function Content() {
         <li>Résistance mécanique inférieure à l&apos;époxy</li>
         <li>Durée de vie limitée : 2 à 4 ans en usage garage</li>
         <li>Résistance chimique faible (taches d&apos;huile persistantes)</li>
-        <li>Odeur forte (solvant organique)</li>
+        <li>Odeur forte (solvant organique) : comparez l&apos;étiquette d&apos;émissions dans l&apos;air intérieur, de A+ à C, obligatoire sur les peintures d&apos;intérieur depuis le décret n° 2011-321 du 23 mars 2011</li>
       </ul>
       <p>
         <strong>Prix moyen :</strong> à partir de 5 euros/m2 en fourniture, à partir de 14 euros/m2 pose incluse.
@@ -227,7 +227,7 @@ export default function Content() {
 
       <h3>Étape 2 : test d&apos;humidité</h3>
       <p>
-        Scotchez un carre de plastique transparent (50 x 50 cm) au sol pendant 24 heures. Si de la condensation apparait sous le plastique, le sol est trop humide pour la peinture. Attendez ou traitez le problème d&apos;humidité avant de peindre.
+        Scotchez un carre de plastique transparent (50 x 50 cm) au sol pendant 24 heures. Si de la condensation apparait sous le plastique, le sol est trop humide pour la peinture. Attendez ou traitez le problème d&apos;humidité avant de peindre. Ce test reprend le principe de la méthode de la feuille plastique décrite par la norme américaine <a href="https://store.astm.org/d4263-24.html" target="_blank" rel="noopener noreferrer">ASTM D4263</a>, qui indique la présence d&apos;humidité dans le béton sans la chiffrer.
       </p>
 
       <h3>Étape 3 : test de porosité</h3>

@@ -25,7 +25,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   return {
     title: { absolute: project.title },
-    description: `${project.summary} Projet de ${project.category} pour ${project.client} réalisé en ${project.year}.`,
+    // Le résumé seul : la catégorie brute (« industrial ») produisait un texte anglais et dépassait 158 caractères.
+    description: project.summary,
     alternates: {
       canonical: url,
     },

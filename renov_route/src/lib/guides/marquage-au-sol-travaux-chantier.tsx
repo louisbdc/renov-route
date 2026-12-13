@@ -5,7 +5,7 @@ import Link from 'next/link'
 export const meta: Guide = {
   slug: 'marquage-au-sol-travaux-chantier',
   title: 'Marquage au sol travaux : code couleur, réglementation et obligations du maître d\'ouvrage',
-  metaTitle: "Marquage au sol travaux : code couleur et règles",
+  metaTitle: "Marquage au sol travaux : code couleur",
   metaDescription: 'Marquage au sol travaux : code couleur jaune/orange, réglementation IISR, hiérarchie sur le blanc. Guide complet + prix et durée. Expert depuis 2016.',
   publishDate: '2026-03-31',
   updatedDate: '2026-07-28',
@@ -111,7 +111,7 @@ export default function Content() {
         Le cas du parking en travaux mérite une attention particulière. Lorsque Renov&apos;Route intervient pour la <Link href="/competences/tracage-retracage-parking">rénovation d&apos;un parking</Link>, le marquage temporaire permet de maintenir une partie du parking accessible pendant les travaux. Des bandes jaunes délimitent les zones en chantier, des flèches provisoires reorganisent la circulation et des passages piétons temporaires sécurisent les déplacements à pied.
       </p>
       <p>
-        Prenons l&apos;exemple d&apos;un supermarché qui refait le marquage de son parking de 300 places. Fermer tout le parking pendant les travaux pèserait sur son activité. La solution : un phasage en plusieurs étapes avec marquage temporaire, pour garder une partie des places accessible en permanence.
+        Prenons l&apos;exemple d&apos;un supermarché qui refait le marquage de son parking de 300 places. Fermer tout le parking pendant les travaux pèserait sur son activité. La solution : un phasage en plusieurs étapes avec marquage temporaire jaune, la couleur que l&apos;article 113-1 de la 7e partie de l&apos;IISR réserve à ce marquage, pour garder une partie des places accessible en permanence.
       </p>
 
       <div className="bg-blue-50 border-l-4 border-blue-500 p-6 my-8 rounded-r-lg">
@@ -131,7 +131,7 @@ export default function Content() {
       <ul>
         <li><strong>Peinture à l&apos;eau effaçable :</strong> Application rapide, coût modéré (2 à 5 EUR/ml), retrait par lavage haute pression. Idéale pour les chantiers de courte durée (quelques jours à quelques semaines). Limite : elle résiste mal aux intempéries prolongées.</li>
         <li><strong>Bandes adhésives :</strong> Pose en quelques minutes, arrachage sans trace. Adaptées aux chantiers très courts ou aux urgences. Limite : l&apos;adhérence diminue avec la chaleur et le trafic intense.</li>
-        <li><strong>Enduit à chaud temporaire :</strong> Meilleure tenue (3 à 12 mois), retrait par rabotage ou décapage thermique. Réservé aux chantiers longs ou la durée justifie le surcoût.</li>
+        <li><strong>Enduit à chaud temporaire :</strong> Meilleure tenue (3 à 12 mois), retrait par rabotage ou décapage thermique. Réservé aux chantiers longs où la durée justifie le surcoût. Comme tout marquage temporaire, il reste jaune, conformément à l&apos;article 122 de la 8e partie de l&apos;IISR auquel renvoie la 7e partie.</li>
       </ul>
       <p>
         Quel que soit le matériau, la visibilité nocturne est non négociable. Les produits doivent intégrer des microbilles rétroréfléchissantes conformes à la norme NF EN 1436. Un marquage jaune invisible de nuit est un danger, pas une protection.

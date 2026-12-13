@@ -32,7 +32,8 @@ export default function CtaBand({ className = '' }: CtaBandProps) {
           </h2>
 
           <p className="text-lg text-slate-300 leading-relaxed mb-12 max-w-2xl mx-auto font-medium">
-            Contactez-nous pour discuter de votre projet de marquage routier ou de rénovation de parking. Nous vous accompagnons de l&apos;étude à la réalisation avec expertise et professionnalisme.
+            Contactez-nous pour discuter de votre projet de marquage routier ou de rénovation de parking. Nous vous accompagnons de l&apos;étude à la réalisation avec expertise et professionnalisme. Découvrez toutes les compétences de notre{' '}
+            <Link href="/competences/" className="text-[#FACC15] underline">entreprise de signalisation routière</Link>.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">

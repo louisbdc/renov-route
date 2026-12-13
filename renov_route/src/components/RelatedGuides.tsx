@@ -92,6 +92,7 @@ export const COMPETENCE_GUIDES: Record<string, GuideLink[]> = {
     { href: '/guides/entretien-parking-signes-renovation', title: 'Entretien parking : signes de rénovation' },
   ],
   'resine-sol-marquage-interieur': [
+    { href: '/guides/sol-resine-epoxy-prix-types-pose', title: 'Sol en résine époxy : prix, types & pose' },
     { href: '/guides/resine-epoxy-ou-peinture-sol-comparatif', title: 'Résine époxy ou peinture sol : comparatif' },
     { href: '/guides/resine-sol-parking-prix-types', title: 'Résine sol parking : prix & types' },
     { href: '/guides/resine-sol-parking-souterrain', title: 'Résine sol parking souterrain' },
@@ -124,7 +125,7 @@ export const COMPETENCE_GUIDES: Record<string, GuideLink[]> = {
     { href: '/guides/normes-pmr-parking', title: 'Mise en conformité parking PMR' },
     { href: '/guides/accessibilite-parking-erp-normes', title: 'Accessibilité parking ERP : normes' },
     { href: '/guides/ombriere-photovoltaique-parking-2026', title: 'Ombrière photovoltaïque parking 2026' },
-    { href: '/guides/parking-visiteurs-aménagement', title: 'Parking visiteurs : aménagement' },
+    { href: '/guides/parking-visiteurs-amenagement', title: 'Parking visiteurs : aménagement' },
     { href: '/guides/place-bleu-parking-zone-bleue', title: 'Place bleue parking : zone bleue' },
   ],
 }

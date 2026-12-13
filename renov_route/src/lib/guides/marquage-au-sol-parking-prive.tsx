@@ -5,10 +5,10 @@ import Link from 'next/link'
 export const meta: Guide = {
   slug: 'marquage-au-sol-parking-prive',
   title: 'Marquage au sol parking privé : réglementation, obligations et bonnes pratiques en 2026',
-  metaTitle: "Marquage au sol parking privé : règles et prix 2026",
-  metaDescription: 'Marquage au sol parking privé : réglementation, obligations PMR, signalisation, prix et erreurs à éviter. 1 000+ projets depuis 2016. Devis gratuit en 48h.',
+  metaTitle: "Marquage au sol parking privé : loi et prix",
+  metaDescription: 'Marquage au sol parking privé : budget de 1 800 à 3 740 € HT pour 50 places, tableau des prix par poste, règles PMR (2 %) et erreurs à éviter. Devis 48h.',
   publishDate: '2026-03-31',
-  updatedDate: '2026-07-28',
+  updatedDate: '2026-12-13',
   category: 'marquage-parking',
   readingTime: 10,
   excerpt: 'Guide complet du marquage au sol de parking privé en 2026 : réglementation, obligations PMR, signalisation verticale, accessoires, normes, prix et erreurs à éviter.',
@@ -19,7 +19,7 @@ export default function Content() {
     <>
       <KeyAnswer question={"Le marquage au sol d'un parking privé est-il obligatoire ?"}>
         <p>
-        Le <strong>marquage au sol d&apos;un parking privé</strong> n&apos;est pas imposé pour les places standard d&apos;un site strictement fermé. En revanche, un parking desservant un ERP doit compter au moins 2 % de places PMR, avec un minimum d&apos;une. Pour 50 places, le budget va de 1 800 à 3 740 € HT.
+        Le <strong>marquage au sol d&apos;un parking privé</strong> n&apos;est pas imposé pour les places standard d&apos;un site strictement fermé. En revanche, selon l&apos;article 3 de l&apos;arrêté du 20 avril 2017, un parking desservant un ERP doit compter au moins 2 % de places PMR, avec un minimum d&apos;une. Pour 50 places, le budget va de 1 800 à 3 740 € HT.
         </p>
       </KeyAnswer>
 
@@ -55,7 +55,7 @@ export default function Content() {
       </p>
       <p>Les parkings privés se déclinent en plusieurs catégories :</p>
       <ul>
-        <li><strong>Parking de copropriété :</strong> réservé aux résidents, gère par le syndic</li>
+        <li><strong>Parking de copropriété :</strong> réservé aux résidents, géré par le syndic</li>
         <li><strong>Parking d&apos;entreprise :</strong> réservé aux salariés et visiteurs professionnels</li>
         <li><strong>Parking commercial :</strong> accessible aux clients (supermarchés, restaurants, cliniques)</li>
         <li><strong>Parking d&apos;ERP :</strong> établissement recevant du public, soumis à des règles renforcées</li>
@@ -71,7 +71,7 @@ export default function Content() {
       <p>
         En revanche, le Code civil s&apos;applique pleinement. L&apos;article 1242 est clair :
         le propriétaire est responsable des dommages causés par les choses dont il a la garde.
-        Un parking mal signalise, mal éclairé ou dont le marquage est effacé constitue un défaut
+        Un parking mal signalé, mal éclairé ou dont le marquage est effacé constitue un défaut
         d&apos;entretien qui engage votre responsabilité.
       </p>
 
@@ -93,20 +93,23 @@ export default function Content() {
       <p>Certaines obligations s&apos;appliquent à tous les parkings privés, sans exception :</p>
       <ul>
         <li>
-          <strong>Places PMR :</strong> obligatoires dès que le parking dessert un ERP, un
-          bâtiment d&apos;habitation collectif neuf ou rénové, ou un lieu de travail. Le nombre
-          de places PMR doit représenter au minimum 2 % du nombre total de places, avec un
-          minimum d&apos;une place.
+          <strong>Places PMR :</strong> obligatoires dès que le parking dessert un ERP ou un
+          bâtiment d&apos;habitation collectif neuf. Selon l&apos;article 3 de l&apos;arrêté du
+          20 avril 2017, un parking d&apos;ERP compte au moins 2 % de places adaptées parmi
+          celles destinées au public, arrondies à l&apos;unité supérieure ; pour les logements
+          collectifs neufs, l&apos;arrêté du 24 décembre 2015 porte ce minimum à 5 %.
         </li>
         <li>
-          <strong>Signalisation de sécurité :</strong> les sens de circulation, les passages
-          piétons, les zones de danger et les issues de secours doivent être matérialisés si le
+          <strong>Signalisation de sécurité :</strong> les sens de circulation, les{' '}
+          <Link href="/guides/passage-pieton-parking-norme/">passages piétons</Link>, les zones de danger et les issues de secours doivent être matérialisés si le
           parking accueille du public.
         </li>
         <li>
-          <strong>Marquage des places PMR :</strong> chaque place PMR doit être identifiée par
-          le pictogramme international du handicap, peint au sol en blanc sur fond bleu, et
-          signalée par un panneau vertical conforme.
+          <strong>Marquage des places PMR :</strong> selon l&apos;article 3 de l&apos;arrêté du
+          20 avril 2017, chaque place adaptée est repérée par un marquage au sol et une
+          signalisation verticale. L&apos;article 118-2 de la 7e partie de l&apos;IISR impose
+          un pictogramme blanc de 0,50 x 0,60 m sur les limites ou de 1 x 1,20 m au milieu ;
+          le fond bleu est facultatif.
         </li>
       </ul>
 
@@ -143,13 +146,14 @@ export default function Content() {
       <p>
         L&apos;accessibilité PMR est le volet le plus réglementé du <strong>marquage au sol
         parking privé</strong>. Les sanctions en cas de non-conformité sont sévères, et les
-        contrôlés se multiplient.
+        contrôles se multiplient.
       </p>
 
       <h3>Combien de places PMR prévoir</h3>
       <p>
-        La règle des 2 % s&apos;applique à tout parking desservant un ERP ou un bâtiment
-        d&apos;habitation collectif :
+        Selon l&apos;article 3 de l&apos;arrêté du 20 avril 2017, la règle des 2 %, arrondie à
+        l&apos;unité supérieure, s&apos;applique aux places destinées au public d&apos;un ERP
+        (pour les logements collectifs neufs, le minimum est de 5 %) :
       </p>
       <div className="overflow-x-auto">
         <table>
@@ -178,28 +182,29 @@ export default function Content() {
             </tr>
             <tr>
               <td>201 à 500</td>
-              <td>2 % du total</td>
+              <td>2 % du total, arrondi à l&apos;unité supérieure</td>
             </tr>
             <tr>
               <td>Plus de 500</td>
-              <td>10 + 1 par tranche de 50 au-delà</td>
+              <td>Fixé par arrêté municipal, 10 au minimum</td>
             </tr>
           </tbody>
         </table>
       </div>
 
       <h3>Les dimensions réglementaires</h3>
-      <p>Une place PMR conforme doit respecter des dimensions précises :</p>
+      <p>Selon l&apos;article 3 de l&apos;arrêté du 20 avril 2017, une place PMR conforme doit respecter des dimensions précises :</p>
       <ul>
         <li>
-          <strong>Largeur :</strong> 3,30 m minimum (contre 2,30 m pour une place standard),
-          incluant une bande de transfert latérale de 0,80 m
+          <strong>Largeur :</strong> 3,30 m minimum selon l&apos;article 3 de l&apos;arrêté du
+          20 avril 2017, contre 2,30 à 2,50 m d&apos;usage pour une place standard
         </li>
-        <li><strong>Longueur :</strong> 5,00 m minimum</li>
-        <li><strong>Dévers :</strong> 2 % maximum en tout sens</li>
+        <li><strong>Longueur :</strong> 5,00 m minimum, selon le même article 3</li>
+        <li><strong>Surlongueur :</strong> 1,20 m matérialisée au sol sur la voie de circulation pour les places en épi ou en bataille, selon l&apos;article 3 de l&apos;arrêté du 20 avril 2017</li>
+        <li><strong>Dévers :</strong> 2 % maximum, selon le même article 3</li>
         <li>
           <strong>Cheminement accessible :</strong> raccordement au cheminement piéton accessible
-          sans ressaut supérieur à 2 cm
+          sans ressaut supérieur à 2 cm (arrêté du 20 avril 2017, art. 3)
         </li>
       </ul>
 
@@ -207,16 +212,17 @@ export default function Content() {
       <p>Chaque place PMR doit comporter :</p>
       <ul>
         <li>
-          Le <strong>pictogramme international du handicap</strong> peint au sol (fauteuil
-          roulant blanc sur fond bleu)
+          Le <strong>pictogramme international du handicap</strong> peint en blanc au sol :
+          selon l&apos;article 118-2 de l&apos;IISR, 0,50 x 0,60 m (ou 0,25 x 0,30 m) sur les
+          limites de la place, ou 1 x 1,20 m au milieu
         </li>
         <li>
           Un <strong>panneau vertical</strong> conforme au modèle réglementaire, visible depuis
           la voie de circulation
         </li>
         <li>
-          Un <strong>marquage de couleur bleue</strong> au sol délimitant la place et la bande
-          de transfert
+          Des <strong>lignes de délimitation</strong> blanches, avec un fond bleu facultatif :
+          l&apos;article 118-2 de l&apos;IISR ne rend obligatoire que le pictogramme
         </li>
         <li>
           La mention &laquo; PMR &raquo; ou le pictogramme en entrée de parking si les places ne
@@ -229,13 +235,13 @@ export default function Content() {
 
       <h2>Signalisation verticale : le complément indispensable</h2>
       <p>
-        Le <strong>marquage au sol parking privé</strong> ne se suffit pas a lui-même. La{' '}
+        Le <strong>marquage au sol parking privé</strong> ne se suffit pas à lui-même. La{' '}
         <Link href="/competences/signalisation-verticale">signalisation verticale</Link> complète
         le dispositif et le rend lisible, notamment la nuit ou par temps de pluie.
       </p>
 
       <h3>Les panneaux indispensables</h3>
-      <p>Un parking privé correctement signalise comporte au minimum :</p>
+      <p>Un parking privé correctement signalé comporte au minimum :</p>
       <ul>
         <li>
           <strong>Panneau d&apos;entrée :</strong> indication &laquo; parking privé &raquo; ou
@@ -339,7 +345,7 @@ export default function Content() {
       </p>
 
       <h3>Dimensions standard des places</h3>
-      <p>Les dimensions de référence pour les places de stationnement sur parking privé :</p>
+      <p>Aucun texte national n&apos;impose la largeur d&apos;une place standard : le PLU peut en fixer une, et les normes NF P 91-100 (parcs accessibles au public) et NF P 91-120 (parcs privatifs) servent de référence. Seule la place PMR a des dimensions réglementaires, fixées par l&apos;article 3 de l&apos;arrêté du 20 avril 2017. Voici les dimensions d&apos;usage sur parking privé :</p>
       <div className="overflow-x-auto">
         <table>
           <thead>
@@ -366,12 +372,12 @@ export default function Content() {
               <td>5,00 m</td>
             </tr>
             <tr>
-              <td>Place en epi à 45 degrés</td>
+              <td>Place en épi à 45 degrés</td>
               <td>2,20 m</td>
               <td>4,80 m</td>
             </tr>
             <tr>
-              <td>Place en epi à 60 degrés</td>
+              <td>Place en épi à 60 degrés</td>
               <td>2,30 m</td>
               <td>5,00 m</td>
             </tr>
@@ -393,7 +399,7 @@ export default function Content() {
       <p>Le choix du produit dépend du support et du trafic :</p>
       <ul>
         <li>
-          <strong>Peinture acrylique :</strong> économique, adaptée aux parkings extérieurs a
+          <strong>Peinture acrylique :</strong> économique, adaptée aux parkings extérieurs à
           trafic modéré, durée de vie 12 à 18 mois
         </li>
         <li>
@@ -413,7 +419,9 @@ export default function Content() {
       <h2>Prix et budget du marquage au sol parking privé</h2>
       <p>
         Le coût d&apos;un projet de <strong>marquage au sol parking privé</strong> dépend de la
-        surface, du nombre de places, du type de peinture et des accessoires.
+        surface, du nombre de places, du type de peinture et des accessoires. Le détail des
+        tarifs est dans notre guide du{' '}
+        <Link href="/guides/prix-marquage-sol-parking/">prix du marquage au sol de parking</Link>.
       </p>
 
       <h3>Fourchettes de prix indicatives</h3>
@@ -527,7 +535,7 @@ export default function Content() {
 
       <h2>Les 7 erreurs les plus fréquentes sur les parkings privés</h2>
       <p>
-        Après plus de 1 000 projets réalisés depuis 2016, Renov&apos;Route a identifie les
+        Après plus de 1 000 projets réalisés depuis 2016, Renov&apos;Route a identifié les
         erreurs récurrentes sur les parkings privés.
       </p>
 
@@ -539,15 +547,16 @@ export default function Content() {
 
       <h3>2. Tracer des places trop étroites</h3>
       <p>
-        Des places de 2,00 m de large génèrent des accrochages quotidiens. La norme prévoit
-        2,30 m minimum, mais 2,50 m est le standard de confort que nous recommandons
-        systématiquement.
+        Des places de 2,00 m de large génèrent des accrochages quotidiens. Aucun texte national
+        ne fixe de largeur minimale pour une place standard, mais les normes NF P 91-100 et
+        NF P 91-120 servent de référence : dans la pratique, 2,30 m est un plancher et 2,50 m
+        le standard de confort que nous recommandons systématiquement.
       </p>
 
       <h3>3. Négliger les voies de circulation</h3>
       <p>
         Un parking sans flèches directionnelles ni voies de circulation clairement tracées
-        provoque des conflits de priorité et des manoeuvres dangereuses.
+        provoque des conflits de priorité et des manœuvres dangereuses.
       </p>
 
       <h3>4. Ignorer la signalisation verticale</h3>
@@ -564,7 +573,7 @@ export default function Content() {
 
       <h3>6. Retracer sans réparer le support</h3>
       <p>
-        Peindre sur un enrobé fissure ou un béton écaille, c&apos;est gaspiller son budget. La
+        Peindre sur un enrobé fissuré ou un béton écaillé, c&apos;est gaspiller son budget. La
         préparation du support est l&apos;étape la plus souvent négligée, et la plus déterminante
         pour la durée de vie du marquage.
       </p>
@@ -581,7 +590,7 @@ export default function Content() {
       <h3>Le marquage au sol est-il obligatoire sur un parking privé ?</h3>
       <p>
         Le marquage des places standard n&apos;est pas juridiquement obligatoire sur un parking
-        strictement privé (copropriété fermée). En revanche, les places PMR sont obligatoires des
+        strictement privé (copropriété fermée). En revanche, selon l&apos;article 3 de l&apos;arrêté du 20 avril 2017, au moins 2 % de places PMR sont obligatoires dès
         que le parking dessert un ERP. Et dans tous les cas, le propriétaire engage sa
         responsabilité civile en cas d&apos;accident lié à un défaut de signalisation.
       </p>
@@ -589,7 +598,8 @@ export default function Content() {
       <h3>Qui est responsable du marquage sur un parking de copropriété ?</h3>
       <p>
         Le syndicat des copropriétaires, représenté par le syndic, répond de l&apos;entretien des parties communes, parking inclus. Le marquage relève donc du budget d&apos;entretien voté en assemblée générale. En
-        cas de sinistre, c&apos;est la copropriété qui est mise en cause.
+        cas de sinistre, c&apos;est la copropriété qui est mise en cause. Voir notre guide de la rénovation d&apos;un{' '}
+        <Link href="/guides/renovation-parking-copropriete/">parking de copropriété</Link>.
       </p>
 
       <h3>Combien coûte le marquage d&apos;un parking privé de 50 places ?</h3>

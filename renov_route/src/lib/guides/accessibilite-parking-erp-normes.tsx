@@ -104,7 +104,7 @@ export default function Content() {
       <ul>
         <li><strong>Les plus proches possible</strong> de l&apos;entr&eacute;e de l&apos;ERP ou de l&apos;ascenseur (parking souterrain)</li>
         <li><strong>Reli&eacute;es par un cheminement accessible</strong> : trottoir abaiss&eacute;, absence de ressaut &gt; 2 cm, pente &lt; 5%</li>
-        <li><strong>De plain-pied</strong> ou accessibles par rampe (pente &lt; 5%, palier de repos tous les 10 m)</li>
+        <li><strong>De plain-pied</strong> ou accessibles par rampe (pente ≤ 5 %, palier de repos en haut et en bas, puis tous les 10 m d&egrave;s 4 % de pente, selon l&apos;article 2 de l&apos;arr&ecirc;t&eacute; du 20 avril 2017)</li>
         <li><strong>&Agrave; proximit&eacute; de la sortie pi&eacute;ton</strong> du parking (pas au fond du parking)</li>
       </ul>
 
@@ -137,10 +137,10 @@ export default function Content() {
       <h3>Du parking &agrave; l&apos;entr&eacute;e de l&apos;ERP</h3>
       <p>Le cheminement entre la place PMR et l&apos;entr&eacute;e de l&apos;ERP doit respecter :</p>
       <ul>
-        <li><strong>Largeur</strong> : 1,40 m minimum (1,20 m en r&eacute;tr&eacute;cissement ponctuel)</li>
-        <li><strong>Pente</strong> : 5% maximum (avec palier de repos tous les 10 m si pente ≥ 4 %)</li>
-        <li><strong>D&eacute;vers</strong> : 2% maximum</li>
-        <li><strong>Ressaut</strong> : 2 cm maximum (arrondi ou chanfreiné), 4 cm si la pente du chanfrein ne dépasse pas 33 %</li>
+        <li><strong>Largeur</strong> : 1,40 m minimum (1,20 m en r&eacute;tr&eacute;cissement ponctuel), selon l&apos;article 2 de l&apos;arr&ecirc;t&eacute; du 20 avril 2017</li>
+        <li><strong>Pente</strong> : 5% maximum, tol&eacute;r&eacute;e jusqu&apos;&agrave; 8 % sur 2 m et 10 % sur 0,50 m (avec palier de repos tous les 10 m si pente ≥ 4 %), selon le m&ecirc;me article 2</li>
+        <li><strong>D&eacute;vers</strong> : 2% maximum (article 2 de l&apos;arr&ecirc;t&eacute; du 20 avril 2017)</li>
+        <li><strong>Ressaut</strong> : 2 cm maximum (arrondi ou chanfreiné), 4 cm si la pente du chanfrein ne dépasse pas 33 %, toujours selon l&apos;article 2</li>
         <li><strong>Rev&ecirc;tement</strong> : non meuble, non glissant, sans obstacle au sol</li>
         <li><strong>Contraste</strong> : le cheminement doit &ecirc;tre visuellement rep&eacute;rable (bande de guidage ou contraste de couleur)</li>
       </ul>
@@ -219,7 +219,7 @@ export default function Content() {
 
       <h3>Mon parking n&apos;a que 5 places, dois-je avoir une place PMR ?</h3>
       <p>
-        Oui. D&egrave;s la premi&egrave;re place de stationnement accessible au public, une place PMR est obligatoire. La r&egrave;gle des 2% avec arrondi &agrave; l&apos;entier sup&eacute;rieur s&apos;applique : 5 places = 1 place PMR minimum.
+        Oui. D&egrave;s la premi&egrave;re place de stationnement accessible au public, une place PMR est obligatoire. La r&egrave;gle des 2% avec arrondi &agrave; l&apos;entier sup&eacute;rieur, fix&eacute;e par l&apos;article 3 de l&apos;arr&ecirc;t&eacute; du 20 avril 2017, s&apos;applique : 5 places = 1 place PMR minimum.
       </p>
 
       <h3>Les places PMR sont-elles obligatoires en parking priv&eacute; ?</h3>
@@ -238,7 +238,7 @@ export default function Content() {
       </p>
       <p>
         <strong>Votre parking d&apos;ERP doit &ecirc;tre mis en conformit&eacute; ?</strong>{' '}
-        <Link href="/devis">Demandez un devis gratuit en 48h</Link>. Notre &eacute;quipe r&eacute;alise le <Link href="/competences/tracage-retracage-parking">tra&ccedil;age de parking</Link>, la signalisation PMR et le conseil pour la mise en conformit&eacute; de votre &eacute;tablissement.
+        <Link href="/devis">Demandez un devis gratuit en 48h</Link>. Notre &eacute;quipe r&eacute;alise le <Link href="/competences/tracage-retracage-parking">tra&ccedil;age de parking</Link>, la signalisation PMR et le <Link href="/competences/conseil-expertise/">conseil pour la mise en conformit&eacute;</Link> de votre &eacute;tablissement.
       </p>
     </>
   )

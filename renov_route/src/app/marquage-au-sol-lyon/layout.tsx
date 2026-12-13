@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: { absolute: 'Entreprise de marquage au sol à Lyon : devis sous 48h' },
   description:
-    "Entreprise de marquage au sol à Lyon et Rhône-Alpes depuis 2016 : parking, voirie, industriel, PMR. Déjà 1 000+ chantiers pour Carrefour, Lidl, McDonald's. Devis gratuit en 48h, sans engagement.",
+    "Entreprise de marquage au sol à Lyon depuis 2016 : parking, voirie, industriel, PMR. 1 000+ chantiers pour Carrefour, Lidl, McDonald's. Devis gratuit en 48h.",
   alternates: {
     canonical: 'https://renov-route.com/marquage-au-sol-lyon/',
   },

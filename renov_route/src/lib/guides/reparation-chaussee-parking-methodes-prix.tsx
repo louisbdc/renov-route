@@ -5,7 +5,7 @@ import Link from 'next/link'
 export const meta: Guide = {
   slug: 'reparation-chaussee-parking-methodes-prix',
   title: 'Réparation de chaussée en parking : méthodes, prix et durée de vie',
-  metaTitle: 'Réparation chaussée parking : méthodes, prix et durée',
+  metaTitle: 'Réparation chaussée parking : méthodes, prix',
   metaDescription:
     'Réparation de chaussée en parking privé : fissures, affaissements, nids de poule. Méthodes (enrobé, résine, patch), prix au m² et délais. Guide complet.',
   publishDate: '2026-03-04',
@@ -374,7 +374,9 @@ export default function Content() {
       <p>
         <strong>Id&eacute;al pour</strong> : r&eacute;fection de voies de
         circulation, reprises de surface &gt; 10 m&sup2;, r&eacute;novation
-        lourde.
+        lourde. Le mat&eacute;riau est un b&eacute;ton bitumineux
+        fabriqu&eacute; en centrale, dont les sp&eacute;cifications
+        rel&egrave;vent de la norme NF EN 13108-1.
       </p>
 
       <h3>Pontage de fissures</h3>
@@ -676,7 +678,11 @@ export default function Content() {
         Le propri&eacute;taire d&apos;un parking priv&eacute; est responsable
         de l&apos;&eacute;tat de la chauss&eacute;e. Un accident
         caus&eacute; par un nid de poule ou un affaissement peut engager sa
-        responsabilit&eacute; civile. Pour en savoir plus, consultez notre
+        responsabilit&eacute; civile, en tant que gardien des lieux au sens
+        de l&apos;article 1242 du Code civil. La victime d&apos;un dommage
+        mat&eacute;riel dispose de 5 ans pour agir &agrave; compter du jour
+        o&ugrave; elle a connu les faits (article 2224 du Code civil). Pour
+        en savoir plus, consultez notre
         guide sur la{' '}
         <Link href="/guides/nid-de-poule-responsabilite-parking">
           responsabilit&eacute; en cas de nid de poule dans un parking
@@ -780,7 +786,8 @@ export default function Content() {
         <Link href="/competences/resine-sol-marquage-interieur">
           protection de sol
         </Link>
-        .
+        . Pour protéger un sol en béton, comparez la résine et la{' '}
+        <Link href="/guides/resine-epoxy-ou-peinture-sol-comparatif/">peinture époxy de sol</Link>.
       </p>
     </>
   )

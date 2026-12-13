@@ -5,8 +5,8 @@ import Link from 'next/link'
 export const meta: Guide = {
   slug: 'resine-sol-parking-souterrain',
   title: 'Résine sol parking souterrain : quel revêtement choisir ?',
-  metaTitle: 'Résine sol parking souterrain : types, prix et pose',
-  metaDescription: 'Résine sol parking souterrain : époxy, polyuréthane ou MMA ? Avantages, prix au m², préparation du support et durée de vie. Guide complet et devis gratuit.',
+  metaTitle: 'Résine sol parking souterrain : prix au m²',
+  metaDescription: 'Résine sol parking souterrain : époxy dès 35 €/m², polyuréthane dès 45 €, MMA dès 55 €. Tableau des prix pour 50 places, humidité du support et délais.',
   publishDate: '2026-03-04',
   updatedDate: '2026-07-28',
   category: 'marquage-parking',
@@ -136,7 +136,7 @@ export default function Content() {
         </table>
       </div>
       <p>
-        La MMA est id&eacute;ale quand le parking ne peut pas &ecirc;tre ferm&eacute; longtemps. Son s&eacute;chage ultra-rapide (1-2h) permet une intervention de nuit sans perte d&apos;exploitation. Son inconv&eacute;nient : l&apos;odeur forte lors de l&apos;application n&eacute;cessite une ventilation forc&eacute;e.
+        La MMA est id&eacute;ale quand le parking ne peut pas &ecirc;tre ferm&eacute; longtemps. Son s&eacute;chage ultra-rapide (1-2h) permet une intervention de nuit sans perte d&apos;exploitation. Son inconv&eacute;nient : l&apos;odeur forte lors de l&apos;application n&eacute;cessite une ventilation forc&eacute;e. Le m&eacute;thacrylate de m&eacute;thyle est en effet volatil, et l&apos;article R. 4412-149 du code du travail lui fixe une valeur limite d&apos;exposition contraignante de 50 ppm sur 8 heures (<a href="https://www.inrs.fr/accueil/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_62" target="_blank" rel="noopener noreferrer">fiche toxicologique INRS n° 62</a>).
       </p>
 
       <h2>Comparatif des 3 r&eacute;sines</h2>

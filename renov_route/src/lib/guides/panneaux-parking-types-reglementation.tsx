@@ -92,12 +92,12 @@ export default function Content() {
 
       <h3>Panneau stationnement réservé PMR</h3>
       <p>
-        Le <strong>panneau stationnement</strong> réservé aux personnes à mobilité réduite doit équiper les places adaptées des parkings d&apos;ERP, qui représentent au moins 2 % des places destinées au public (<a href="https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000034485459" target="_blank" rel="noopener noreferrer">arrêté du 20 avril 2017</a>). Il combine :
+        Le <strong>panneau stationnement</strong> réservé aux personnes à mobilité réduite doit équiper les places adaptées des <Link href="/guides/accessibilite-parking-erp-normes/">parkings d&apos;ERP</Link>, qui représentent au moins 2 % des places destinées au public (<a href="https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000034485459" target="_blank" rel="noopener noreferrer">arrêté du 20 avril 2017</a>). Il combine :
       </p>
       <ul>
-        <li>Le panneau B6d (arrêt et stationnement interdits) avec un panonceau M6h représentant une personne en fauteuil roulant</li>
+        <li>Le panneau B6d (arrêt et stationnement interdits) avec un panonceau M6h représentant une personne en fauteuil roulant (article 55-3 de la 4e partie de l&apos;IISR)</li>
         <li>Un marquage au sol spécifique (logo PMR peint, bande bleue)</li>
-        <li>Des dimensions de place majorées (3,30 m de large minimum)</li>
+        <li>Des <Link href="/guides/dimensions-nombre-places-pmr-parking/">dimensions de place majorées</Link> (3,30 m de large minimum selon l&apos;article 3 de l&apos;arrêté du 20 avril 2017, contre 2,50 m pour la <Link href="/guides/dimension-place-de-parking-normes/">largeur d&apos;une place de parking</Link> standard)</li>
       </ul>
       <p>
         La conformité PMR est vérifiée lors des commissions d&apos;accessibilité. Un <strong>panneau parking</strong> PMR manquant ou non conforme peut entraîner une mise en demeure et des sanctions financières.
@@ -199,34 +199,34 @@ export default function Content() {
           </thead>
           <tbody>
             <tr>
-              <td>Voie urbaine (parking)</td>
-              <td>600 mm</td>
+              <td>Voie urbaine (parking) : petite gamme</td>
+              <td>650 mm</td>
               <td>700 mm</td>
             </tr>
             <tr>
-              <td>Voie de desserte</td>
-              <td>800 mm</td>
+              <td>Voie de desserte : gamme normale</td>
               <td>850 mm</td>
+              <td>1 000 mm</td>
             </tr>
             <tr>
-              <td>Route nationale</td>
-              <td>1 000 mm</td>
-              <td>1 000 mm</td>
+              <td>Route nationale : grande gamme</td>
+              <td>1 050 mm</td>
+              <td>1 250 mm</td>
             </tr>
           </tbody>
         </table>
       </div>
       <p>
-        Pour les parkings, la gamme <strong>petite taille (600 mm)</strong> est généralement suffisante. Les panneaux directionnels et les panneaux d&apos;information utilisent des formats rectangulaires adaptés au contenu.
+        Pour les parkings, la <strong>petite gamme</strong> est généralement suffisante : selon l&apos;article 5-3 de la 1re partie de l&apos;IISR, elle correspond à un disque de 650 mm, un triangle de 700 mm et un carré de 500 mm. Les panneaux directionnels et les panneaux d&apos;information utilisent des formats rectangulaires adaptés au contenu.
       </p>
 
       <h3>Hauteur d&apos;implantation</h3>
       <p>
-        L&apos;IISR impose une hauteur minimale du bord inférieur du panneau :
+        La hauteur se mesure au bord inférieur du panneau :
       </p>
       <ul>
-        <li><strong>En agglomération et parking</strong> : 2,30 m minimum au-dessus du sol (pour le passage des piétons)</li>
-        <li><strong>Hors agglomération</strong> : 1,00 m minimum</li>
+        <li><strong>En agglomération et parking</strong> : jusqu&apos;à 2,30 m au-dessus du sol selon l&apos;article 9 de la 1re partie de l&apos;IISR ; au-dessus d&apos;un cheminement piéton d&apos;ERP, l&apos;article 2 de l&apos;arrêté du 20 avril 2017 impose au moins 2,20 m de passage libre</li>
+        <li><strong>Hors agglomération</strong> : 1,00 m en principe, selon le même article 9 de l&apos;IISR</li>
         <li><strong>Sur mat dédié</strong> : la hauteur dépend du support, mais le panneau ne doit jamais empiéter sur le gabarit de passage des véhicules (4,30 m en hauteur)</li>
       </ul>
       <p>
@@ -390,7 +390,7 @@ export default function Content() {
 
       <h3>Erreur n&#176;2 : une implantation approximative</h3>
       <p>
-        Un panneau trop bas (sous 2,30 m en zone piétonne) constitue un danger. Un panneau tourné du mauvais côté ne s&apos;applique pas. Un panneau caché par la végétation est inopposable. L&apos;implantation doit respecter les règles de l&apos;IISR en matière de hauteur, d&apos;orientation et de visibilité.
+        Un panneau trop bas (sous les 2,20 m de passage libre exigés au-dessus d&apos;un cheminement par l&apos;article 2 de l&apos;arrêté du 20 avril 2017) constitue un danger. Un panneau tourné du mauvais côté ne s&apos;applique pas. Un panneau caché par la végétation est inopposable. L&apos;implantation doit respecter les règles de l&apos;IISR en matière de hauteur, d&apos;orientation et de visibilité.
       </p>
 
       <h3>Erreur n&#176;3 : oublier la signalisation PMR</h3>

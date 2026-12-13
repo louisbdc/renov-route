@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Devis marquage au sol gratuit sous 48h',
-  description: 'Devis gratuit et détaillé : marquage au sol, signalisation horizontale et verticale, barrières et bornes de parking. Dès 2,50 €/ml. Réponse sous 48h, sans engagement.',
+  description: 'Devis gratuit et détaillé : marquage au sol, signalisation horizontale et verticale, barrières et bornes. Dès 2,50 €/ml. Réponse sous 48h, sans engagement.',
   alternates: {
     canonical: 'https://renov-route.com/devis/',
   },

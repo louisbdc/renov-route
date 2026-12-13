@@ -4,14 +4,14 @@ import Link from 'next/link'
 
 export const meta: Guide = {
   slug: 'code-de-la-route-marquage-au-sol',
-  title: 'Code de la route marquage au sol : guide complet 2026',
-  metaTitle: "Code de la route marquage au sol : les règles",
-  metaDescription: "Code de la route et marquage au sol : lignes blanches et jaunes, flèches, passages piétons, places PMR. Signification, normes et responsabilités.",
+  title: 'Marquage au sol code de la route : lignes, stop, cédez-le-passage',
+  metaTitle: "Marquage au sol code de la route : les règles",
+  metaDescription: "Marquage au sol du code de la route : lignes continues, discontinues, mixtes, stop, cédez-le-passage, priorité à droite. Dimensions IISR et articles.",
   publishDate: '2026-03-31',
-  updatedDate: '2026-07-28',
+  updatedDate: '2026-12-13',
   category: 'marquage-parking',
-  readingTime: 12,
-  excerpt: 'Signification des lignes, couleurs et symboles du marquage au sol. Normes NF EN 1436, IISR, responsabilité du gestionnaire et entretien.',
+  readingTime: 14,
+  excerpt: 'Ce que dit le code de la route sur le marquage au sol : lignes, stop, cédez-le-passage, priorité à droite, passages piétons. Dimensions de l’IISR et articles R. 412-19 et R. 415-5 à R. 415-7.',
 }
 
 export default function Content() {
@@ -19,10 +19,12 @@ export default function Content() {
     <>
       <KeyAnswer question="Que dit le code de la route sur le marquage au sol ?">
         <p>
-        Une <strong>ligne continue</strong> interdit tout franchissement : l’enfreindre est une
-        contravention de 4e classe (135 € et retrait de 3 points). Une <strong>ligne discontinue</strong>
-        autorise le dépassement si la visibilité le permet. Le marquage temporaire <strong>jaune ou
-        orange prévaut</strong> toujours sur le marquage blanc permanent.
+        Selon l&apos;article R. 412-19 du code de la route, une <strong>ligne continue</strong> interdit
+        tout franchissement (contravention de 4e classe, retrait de 3 points) ; une <strong>ligne
+        discontinue</strong> peut être franchie. Au carrefour, l&apos;article 117-4 de l&apos;IISR impose
+        une ligne continue de 50 cm au <strong>stop</strong> et une ligne discontinue de 50 cm au
+        <strong> cédez-le-passage</strong>. Sans panneau ni marquage, la <strong>priorité à
+        droite</strong> s&apos;applique (article R. 415-5).
         </p>
       </KeyAnswer>
 
@@ -30,58 +32,59 @@ export default function Content() {
         Le <strong>marquage au sol</strong> guide le conducteur à chaque seconde de conduite, consciemment ou non. Lorsqu&apos;il est effacé ou non conforme, il peut contribuer à des accidents, à des litiges et engager la responsabilité du gestionnaire.
       </p>
       <p>
-        Que vous soyez conducteur, gestionnaire de parking, responsable de voirie ou chef d&apos;entreprise, comprendre le <strong>code de la route marquage au sol</strong> est indispensable. Ce guide vous explique la signification de chaque ligne, couleur et symbole, les normes &agrave; respecter et les cons&eacute;quences d&apos;un marquage d&eacute;faillant.
+        Que vous soyez conducteur, gestionnaire de parking, responsable de voirie ou chef d&apos;entreprise, comprendre le <strong>marquage au sol du code de la route</strong> est indispensable. Ce guide vous explique la signification de chaque ligne, couleur et symbole, les normes &agrave; respecter et les cons&eacute;quences d&apos;un marquage d&eacute;faillant.
       </p>
       <p>
         <strong>Votre marquage au sol est-il conforme ?</strong> Renov&apos;Route r&eacute;alise depuis 2016 le <Link href="/competences/tracage-retracage-parking">marquage au sol professionnel</Link> de parkings, voiries et zones industrielles dans toute la France. <Link href="/devis">Demandez un devis gratuit</Link> en 48h ou appelez le 07 86 81 96 92.
       </p>
 
-      <h2>Les diff&eacute;rents types de lignes au sol et leur signification</h2>
+      <h2>Code de la route : les lignes au sol et leur signification</h2>
       <p>
-        La <strong>signalisation au sol code de la route</strong> repose sur un syst&egrave;me de lignes codifi&eacute; par l&apos;Instruction Interminist&eacute;rielle sur la Signalisation Routi&egrave;re (IISR). Chaque ligne a une signification pr&eacute;cise et une valeur r&eacute;glementaire.
+        La <strong>signalisation au sol code de la route</strong> repose sur un syst&egrave;me de lignes codifi&eacute; par l&apos;Instruction Interminist&eacute;rielle sur la Signalisation Routi&egrave;re (IISR). L&apos;article 113 de sa 7e partie distingue les lignes longitudinales (continues, discontinues, mixtes), les lignes transversales (stop, c&eacute;dez-le-passage, effet des feux), les fl&egrave;ches et les autres marques (pi&eacute;tons, cycles, stationnement).
       </p>
 
       <h3>Ligne continue</h3>
       <p>
-        La ligne continue est la plus stricte. Elle interdit tout franchissement et tout chevauchement. En axe de chauss&eacute;e, elle s&eacute;pare les sens de circulation et interdit le d&eacute;passement. En rive, elle délimite le bord de la chaussée.
+        La ligne continue est la plus stricte. Selon l&apos;article R. 412-19 du code de la route, une ligne continue axiale ou s&eacute;parative de voies interdit son franchissement et son chevauchement. Seul son chevauchement est tol&eacute;r&eacute; pour d&eacute;passer un cycle, un engin de d&eacute;placement personnel motoris&eacute; ou un cyclomobile l&eacute;ger, dans les conditions de l&apos;article R. 414-4.
       </p>
       <p><strong>Caract&eacute;ristiques techniques :</strong></p>
       <ul>
-        <li>Largeur : 2U ou 3U (U = unit&eacute; de base, g&eacute;n&eacute;ralement 6 cm en agglom&eacute;ration et 7,5 cm hors agglom&eacute;ration)</li>
+        <li>Largeur : 2u ou 3u. Selon l&apos;article 113-1 de la 7e partie de l&apos;IISR, l&apos;unit&eacute; u vaut 7,5 cm sur autoroute et route &agrave; chauss&eacute;es s&eacute;par&eacute;es, 6 cm sur les routes importantes, 5 cm sur les autres routes et 3 cm sur les pistes cyclables</li>
         <li>Couleur : blanche</li>
         <li>Application : peinture routi&egrave;re, enduit &agrave; chaud ou bande pr&eacute;form&eacute;e</li>
       </ul>
       <p>
-        Le franchissement d&apos;une ligne continue est sanctionn&eacute; d&apos;une contravention de 4e classe (135 EUR d&apos;amende) et d&apos;un retrait de trois points sur le permis de conduire.
+        Selon le m&ecirc;me article R. 412-19, enfreindre une ligne continue est une contravention de 4e classe (135 EUR d&apos;amende forfaitaire). Le franchissement entra&icirc;ne un retrait de trois points, le simple chevauchement un retrait d&apos;un point, et le juge peut prononcer une suspension du permis de trois ans au plus.
       </p>
 
       <h3>Ligne discontinue</h3>
       <p>
-        La ligne discontinue autorise le franchissement. En axe, elle permet le d&eacute;passement lorsque la visibilit&eacute; est suffisante. Les <strong>lignes au sol signification</strong> varient selon le rapport entre les pleins et les vides.
+        La ligne discontinue autorise le franchissement. En axe, elle permet le d&eacute;passement lorsque la visibilit&eacute; est suffisante. Les <strong>lignes au sol signification</strong> varient selon le rapport entre les pleins et les vides, fix&eacute; par l&apos;article 113-1 de la 7e partie de l&apos;IISR :
       </p>
       <ul>
-        <li><strong>Ligne axiale discontinue (T1) :</strong> les vides dominent nettement sur les pleins. Elle autorise le dépassement.</li>
-        <li><strong>Ligne d&apos;avertissement (T3) :</strong> les pleins dominent sur les vides pour annoncer une ligne continue imminente.</li>
-        
+        <li><strong>Ligne axiale discontinue (T1) :</strong> traits de 3 m s&eacute;par&eacute;s de 10 m de vide, selon l&apos;article 113-1 de l&apos;IISR (T&apos;1 : 1,50 m et 5 m en agglom&eacute;ration). Les vides dominent : le d&eacute;passement est permis.</li>
+        <li><strong>Ligne d&apos;annonce (T3) :</strong> traits de 3 m s&eacute;par&eacute;s de 1,33 m, selon le m&ecirc;me article 113-1. Les pleins dominent pour annoncer une ligne continue imminente.</li>
+        <li><strong>Ligne de d&eacute;limitation (T2) :</strong> traits de 3 m et vides de 3,50 m, pleins et vides presque &eacute;quilibr&eacute;s, utilis&eacute;e notamment en rive de chauss&eacute;e selon l&apos;article 113-1 de l&apos;IISR.</li>
       </ul>
 
       <h3>Ligne mixte</h3>
       <p>
-        La ligne mixte combine une ligne continue et une ligne discontinue juxtapos&eacute;es. Le conducteur qui circule du c&ocirc;t&eacute; de la ligne discontinue peut franchir le marquage. Celui qui circule du c&ocirc;t&eacute; de la ligne continue ne le peut pas. Ce syst&egrave;me est tr&egrave;s courant sur les routes d&eacute;partementales &agrave; double sens.
+        La ligne mixte combine une ligne continue et une ligne discontinue (T1 ou T3) accol&eacute;es. Selon l&apos;article 113 de la 7e partie de l&apos;IISR, elle ne peut &ecirc;tre franchie que si, au d&eacute;but de la man&oelig;uvre de d&eacute;passement, la ligne discontinue se trouve la plus proche du v&eacute;hicule. Celui qui circule du c&ocirc;t&eacute; de la ligne continue ne peut donc pas d&eacute;passer.
       </p>
 
       <h3>Ligne de rive</h3>
       <p>
-        La ligne de rive d&eacute;limite le bord droit de la chauss&eacute;e. Elle s&eacute;pare la voie de circulation de l&apos;accotement ou de la bande d&apos;arr&ecirc;t d&apos;urgence.
+        La ligne de rive d&eacute;limite le bord de la chauss&eacute;e et la s&eacute;pare de l&apos;accotement. Selon l&apos;article 114-4 de la 7e partie de l&apos;IISR, elle n&apos;est pas obligatoire : c&apos;est le gestionnaire qui juge opportun de la tracer lorsque la chauss&eacute;e n&apos;a pas de bordure.
       </p>
       <ul>
-        <li><strong>Continue (T2) :</strong> interdiction de circuler sur l&apos;accotement</li>
-        <li><strong>Discontinue (T2) :</strong> possibilit&eacute; d&apos;utiliser l&apos;accotement pour l&apos;arr&ecirc;t ou le stationnement</li>
+        <li><strong>Sur route :</strong> la ligne de rive est discontinue de type T2 et de largeur 3u, selon l&apos;article 114-4 de l&apos;IISR</li>
+        <li><strong>Sur autoroute :</strong> la ligne qui d&eacute;limite la bande d&apos;arr&ecirc;t d&apos;urgence est de type T4 (traits de 39 m, vides de 13 m) ; sans bande d&apos;arr&ecirc;t d&apos;urgence, la ligne de rive est continue, de largeur 3u</li>
+        <li><strong>Aux carrefours &agrave; priorit&eacute; &agrave; droite :</strong> la ligne de rive est interrompue au droit de la voie affluente</li>
       </ul>
 
       <h3>Ligne de dissuasion</h3>
       <p>
-        Moins connue, la ligne de dissuasion est compos&eacute;e de traits courts et rapproch&eacute;s. Elle n&apos;interdit pas formellement le franchissement mais le d&eacute;conseille fortement. On la trouve &agrave; l&apos;approche de virages dangereux ou dans les zones o&ugrave; la visibilit&eacute; est r&eacute;duite.
+        Moins connue, la ligne de dissuasion est une ligne discontinue de type T3 (traits de 3 m, vides de 1,33 m) et de largeur 2u. Selon l&apos;article 116 de la 7e partie de l&apos;IISR, elle remplace une ligne continue qui devrait r&eacute;gner sur une longueur excessive, sup&eacute;rieure &agrave; un kilom&egrave;tre par exemple, dans une zone &agrave; visibilit&eacute; r&eacute;duite. Juridiquement, elle reste franchissable, mais ses pleins dominants invitent &agrave; ne d&eacute;passer qu&apos;avec une grande prudence.
       </p>
 
       <h3>Exemple : un marquage axial devenu invisible</h3>
@@ -90,6 +93,63 @@ export default function Content() {
       </p>
       <p>
         Pour limiter ce risque, il a intérêt à reprendre le marquage de nuit, afin de réduire la gêne à la circulation, et à inscrire son renouvellement dans un plan d&apos;entretien.
+      </p>
+
+      <h2>Stop, cédez-le-passage, priorité à droite : le marquage aux carrefours</h2>
+      <p>
+        Le marquage des chauss&eacute;es n&apos;est pas obligatoire en g&eacute;n&eacute;ral, sauf sur autoroute et route express. L&apos;article 113 de la 7e partie de l&apos;IISR fait toutefois une exception : les lignes qui compl&egrave;tent les panneaux STOP (AB4) et C&Eacute;DEZ-LE-PASSAGE (AB3a) doivent toujours &ecirc;tre marqu&eacute;es.
+      </p>
+
+      <h3>Marquage au sol du stop : la ligne d&apos;arrêt</h3>
+      <p>
+        Selon l&apos;article 117-4 de la 7e partie de l&apos;IISR, la ligne qui compl&egrave;te le panneau STOP est une ligne transversale continue d&apos;une largeur de 50 cm. Elle s&apos;&eacute;tend sur toute la largeur des voies dont les v&eacute;hicules doivent marquer l&apos;arr&ecirc;t, et elle ne doit jamais &ecirc;tre trac&eacute;e sans panneau STOP.
+      </p>
+      <p>
+        Elle n&apos;est pas forc&eacute;ment dans le prolongement des bordures de la chauss&eacute;e prioritaire : on l&apos;implante l&agrave; o&ugrave; le conducteur arr&ecirc;t&eacute; voit le mieux le trafic prioritaire, sans le g&ecirc;ner. Sur une route &agrave; double sens sans &icirc;lot, le m&ecirc;me article 117-4 la fait pr&eacute;c&eacute;der, sur 10 &agrave; 20 m&egrave;tres, d&apos;une ligne axiale continue de largeur 2u.
+      </p>
+      <p>
+        Selon l&apos;article R. 415-6 du code de la route, le conducteur doit marquer un temps d&apos;arr&ecirc;t &agrave; la limite de la chauss&eacute;e abord&eacute;e, puis c&eacute;der le passage. Ne pas marquer l&apos;arr&ecirc;t est une contravention de 4e classe qui entra&icirc;ne un retrait de 4 points.
+      </p>
+
+      <h3>Cédez-le-passage au sol : ligne discontinue et triangle</h3>
+      <p>
+        Selon l&apos;article 117-4 de la 7e partie de l&apos;IISR, la ligne qui compl&egrave;te le panneau C&Eacute;DEZ-LE-PASSAGE est une ligne transversale discontinue de 50 cm de large et de modulation T&apos;2 : des traits de 0,50 m altern&eacute;s avec des vides de 0,50 m, d&apos;apr&egrave;s l&apos;article 113-1. Elle couvre toute la largeur des voies concern&eacute;es et marque la limite de la chauss&eacute;e prioritaire.
+      </p>
+      <p>
+        Avant cette ligne, le gestionnaire peut peindre un triangle dont un c&ocirc;t&eacute; est parall&egrave;le &agrave; la ligne et dont la pointe est dirig&eacute;e vers les v&eacute;hicules qui arrivent. Ce triangle est facultatif ; il rappelle au sol le panneau AB3a. Comme pour le stop, la ligne ne doit jamais &ecirc;tre trac&eacute;e sans le panneau correspondant, sauf cas particulier pr&eacute;vu par l&apos;IISR.
+      </p>
+      <p>
+        L&apos;article R. 415-7 du code de la route impose de c&eacute;der le passage aux v&eacute;hicules de l&apos;autre route et de ne s&apos;engager qu&apos;apr&egrave;s s&apos;&ecirc;tre assur&eacute; de pouvoir le faire sans danger. L&apos;infraction est elle aussi une contravention de 4e classe avec retrait de 4 points.
+      </p>
+
+      <h3>Stop ou cédez-le-passage : quelle différence au sol ?</h3>
+      <div className="overflow-x-auto">
+        <table>
+          <thead>
+            <tr>
+              <th>Crit&egrave;re</th>
+              <th>Stop</th>
+              <th>C&eacute;dez-le-passage</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Ligne au sol</td><td>Continue, 50 cm de large</td><td>Discontinue T&apos;2 (traits et vides de 0,50 m), 50 cm de large</td></tr>
+            <tr><td>Marquage compl&eacute;mentaire</td><td>Aucun triangle</td><td>Triangle facultatif avant la ligne</td></tr>
+            <tr><td>Obligation du conducteur</td><td>Arr&ecirc;t complet, puis c&eacute;der le passage (R. 415-6)</td><td>C&eacute;der le passage, sans arr&ecirc;t obligatoire si la voie est libre (R. 415-7)</td></tr>
+            <tr><td>Sanction</td><td colSpan={2}>Contravention de 4e classe et retrait de 4 points dans les deux cas</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Une ligne voisine pr&ecirc;te souvent &agrave; confusion : la ligne d&apos;effet des feux. Selon l&apos;article 117-4 de l&apos;IISR, elle est aussi discontinue de type T&apos;2, mais large de 15 cm seulement, et indique o&ugrave; s&apos;arr&ecirc;ter au feu rouge.
+      </p>
+
+      <h3>Priorité à droite : l&apos;absence de marquage</h3>
+      <p>
+        La priorit&eacute; &agrave; droite n&apos;a pas de marquage au sol qui lui soit propre. Selon l&apos;article R. 415-5 du code de la route, lorsque deux conducteurs abordent une intersection par des routes diff&eacute;rentes, celui qui vient de gauche doit c&eacute;der le passage, sauf signalisation contraire. Un carrefour sans ligne transversale ni panneau rel&egrave;ve donc de la priorit&eacute; &agrave; droite.
+      </p>
+      <p>
+        Au sol, ce r&eacute;gime se lit surtout par d&eacute;faut : selon l&apos;article 114-4 de la 7e partie de l&apos;IISR, la ligne de rive est interrompue au droit de la voie affluente, sans ligne de stop ni de c&eacute;dez-le-passage. Ne pas respecter la priorit&eacute; &agrave; droite co&ucirc;te une contravention de 4e classe et 4 points.
       </p>
 
       <h2>Signification des couleurs du marquage au sol</h2>
@@ -154,25 +214,14 @@ export default function Content() {
         Le zigzag jaune signale un emplacement réservé à l&apos;arrêt des bus : l&apos;arrêt et le stationnement des autres véhicules y sont interdits. Vous le trouvez :
       </p>
       <ul>
-        <li>Aux arrêts de bus</li>
-        
-        
+        <li>Aux arrêts de bus, selon l&apos;article 118-3 de la 7e partie de l&apos;IISR</li>
       </ul>
 
       <h3>Marquage en damier</h3>
       <p>
-        Le damier rouge et blanc ou jaune et noir signale une zone de danger. Il est utilis&eacute; aux extr&eacute;mit&eacute;s de terre-pleins centraux, aux divergents d&apos;autoroute et aux approches d&apos;obstacles fixes.
+        Selon l&apos;article 113-1 de la 7e partie de l&apos;IISR, le damier rouge et blanc mat&eacute;rialise le d&eacute;but des voies de d&eacute;tresse, ces voies en forte pente qui permettent &agrave; un poids lourd priv&eacute; de freins de s&apos;arr&ecirc;ter. C&apos;est le seul usage du rouge pr&eacute;vu par l&apos;instruction.
       </p>
 
-      <h3>Inscription STOP</h3>
-      <p>
-        Le mot STOP peint au sol pr&eacute;c&egrave;de la ligne d&apos;arr&ecirc;t transversale. Il annonce un arr&ecirc;t obligatoire. La ligne d&apos;arr&ecirc;t STOP est continue et traversante, contrairement &agrave; la ligne de c&eacute;dez-le-passage qui est compos&eacute;e de triangles blancs pointe vers le conducteur.
-      </p>
-
-      <h3>C&eacute;dez-le-passage</h3>
-      <p>
-        Le c&eacute;dez-le-passage au sol est mat&eacute;rialis&eacute; par une ligne de triangles blancs. Ces triangles, pointe orient&eacute;e vers le conducteur, indiquent l&apos;obligation de c&eacute;der la priorit&eacute;. Ils sont souvent accompagn&eacute;s d&apos;un triangle peint sur la chauss&eacute;e en amont.
-      </p>
       <p>
         <strong>Vous g&eacute;rez un parking ou une voirie ?</strong> Nos &eacute;quipes ma&icirc;trisent tous les marquages sp&eacute;ciaux conformes &agrave; l&apos;IISR. Consultez <Link href="/realisations">nos r&eacute;alisations</Link> ou contactez notre &eacute;quipe de <Link href="/competences/conseil-expertise">conseil et expertise</Link> pour un diagnostic de votre signalisation.
       </p>
@@ -188,10 +237,14 @@ export default function Content() {
       </p>
       <p><strong>Dimensions r&eacute;glementaires :</strong></p>
       <ul>
-        <li>Largeur des bandes : 50 cm</li>
-        <li>Espacement entre les bandes : 50 cm</li>
-        <li>Largeur totale du passage : 2,50 mètres minimum (g&eacute;n&eacute;ralement 4 &agrave; 6 mètres)</li>
+        <li>Largeur des bandes : 50 cm (article 118 de la 7e partie de l&apos;IISR)</li>
+        <li>Espacement entre les bandes : 50 &agrave; 80 cm, selon le m&ecirc;me article 118</li>
+        <li>Largeur totale du passage (longueur des bandes) : 2,50 mètres minimum en ville, 4 &agrave; 6 mètres en rase campagne ou dans les traverses de petites agglomérations, selon l&apos;article 118 de l&apos;IISR</li>
       </ul>
+      <p>
+        Le d&eacute;tail des dimensions, du nombre de bandes selon la largeur de chauss&eacute;e et des r&egrave;gles en agglom&eacute;ration est expliqu&eacute; dans notre guide sur la{' '}
+        <Link href="/guides/passage-pieton-parking-norme/">norme du passage piéton</Link>.
+      </p>
 
       <h3>Type B : bandes parall&egrave;les et lignes lat&eacute;rales</h3>
       <p>
@@ -243,7 +296,8 @@ export default function Content() {
         <li><strong>Pictogrammes</strong> pour les places r&eacute;serv&eacute;es (PMR, v&eacute;hicules &eacute;lectriques, covoiturage)</li>
       </ul>
       <p>
-        Le <Link href="/competences/tracage-retracage-parking">tra&ccedil;age et retra&ccedil;age de parking</Link> est une comp&eacute;tence cl&eacute; de Renov&apos;Route. Depuis 2016, nous avons r&eacute;alis&eacute; plus de 1 000 projets de marquage pour des parkings de toutes tailles.
+        Le <Link href="/competences/tracage-retracage-parking">tra&ccedil;age et retra&ccedil;age de parking</Link> est une comp&eacute;tence cl&eacute; de Renov&apos;Route. Depuis 2016, nous avons r&eacute;alis&eacute; plus de 1 000 projets de marquage pour des parkings de toutes tailles. Pour le budget, consultez notre guide du prix du{' '}
+        <Link href="/guides/prix-marquage-sol-parking/">marquage au sol de parking</Link>.
       </p>
 
       <h2>Bandes rugueuses et bandes sonores</h2>
@@ -312,7 +366,9 @@ export default function Content() {
 
       <h3>La <Link href="/competences/signalisation-verticale">signalisation verticale</Link> et le marquage au sol sont compl&eacute;mentaires</h3>
       <p>
-        Un panneau de signalisation et un marquage au sol se renforcent mutuellement. La r&eacute;glementation pr&eacute;voit d&apos;ailleurs que certains marquages doivent obligatoirement &ecirc;tre associ&eacute;s &agrave; un panneau (STOP, c&eacute;dez-le-passage, limitation de vitesse). La signalisation verticale seule ne suffit pas : le marquage au sol est indispensable pour guider le conducteur dans sa trajectoire.
+        Un panneau de signalisation et un marquage au sol se renforcent mutuellement. La r&eacute;glementation pr&eacute;voit d&apos;ailleurs que certains marquages doivent obligatoirement &ecirc;tre associ&eacute;s &agrave; un panneau (STOP, c&eacute;dez-le-passage, limitation de vitesse). La signalisation verticale seule ne suffit pas : le marquage au sol est indispensable pour guider le conducteur dans sa trajectoire. Notre guide de la{' '}
+        <Link href="/guides/signalisation-horizontale-et-verticale/">signalisation verticale et horizontale</Link>{' '}
+        détaille leur articulation.
       </p>
 
       <h2>Dur&eacute;e de vie et entretien du marquage au sol</h2>
@@ -418,7 +474,22 @@ export default function Content() {
 
       <h3>Quelle est la largeur r&eacute;glementaire d&apos;un passage pi&eacute;ton ?</h3>
       <p>
-        Un passage piéton à bandes doit avoir une largeur minimale de 2,50 mètres. En pratique, la largeur standard est de 4 &agrave; 6 mètres. Les bandes qui le composent mesurent 50 cm de large avec un espacement de 50 cm entre elles.
+        Selon l&apos;article 118 de la 7e partie de l&apos;IISR, un passage piéton à bandes a une largeur minimale de 2,50 mètres en ville, et de 4 &agrave; 6 mètres en rase campagne. Les bandes qui le composent mesurent 50 cm de large, avec un espacement de 50 &agrave; 80 cm entre elles.
+      </p>
+
+      <h3>Comment est marqu&eacute; un c&eacute;dez-le-passage au sol ?</h3>
+      <p>
+        Selon l&apos;article 117-4 de la 7e partie de l&apos;IISR, le c&eacute;dez-le-passage est marqu&eacute; par une ligne transversale discontinue de 50 cm de large, faite de traits de 0,50 m et de vides de 0,50 m (modulation T&apos;2). Un triangle peut &ecirc;tre peint avant la ligne, pointe vers les v&eacute;hicules qui arrivent. La ligne ne doit jamais &ecirc;tre trac&eacute;e sans le panneau correspondant.
+      </p>
+
+      <h3>Quelle est la largeur de la ligne d&apos;un stop au sol ?</h3>
+      <p>
+        Selon l&apos;article 117-4 de la 7e partie de l&apos;IISR, la ligne d&apos;un stop est continue et mesure 50 cm de large. Elle couvre toutes les voies qui doivent marquer l&apos;arr&ecirc;t et ne se trace jamais sans panneau STOP. L&apos;article R. 415-6 du code de la route impose un temps d&apos;arr&ecirc;t &agrave; cette limite, sous peine d&apos;une contravention de 4e classe et d&apos;un retrait de 4 points.
+      </p>
+
+      <h3>Que signifie un carrefour sans marquage au sol ?</h3>
+      <p>
+        Sans ligne de stop, sans ligne de c&eacute;dez-le-passage et sans panneau, la priorit&eacute; &agrave; droite s&apos;applique. Selon l&apos;article R. 415-5 du code de la route, le conducteur qui vient de gauche doit c&eacute;der le passage &agrave; celui qui vient de droite. Ne pas la respecter est une contravention de 4e classe avec retrait de 4 points.
       </p>
 
       <h2>Le marquage au sol, un investissement de s&eacute;curit&eacute; et de conformit&eacute;</h2>

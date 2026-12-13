@@ -5,7 +5,7 @@ import Link from 'next/link'
 export const meta: Guide = {
   slug: 'signalisation-horizontale-et-verticale',
   title: 'Signalisation horizontale et verticale : comprendre, combiner et mettre en conformité',
-  metaTitle: 'Signalisation horizontale et verticale : quelle différence ?',
+  metaTitle: 'Signalisation horizontale ou verticale ?',
   metaDescription: 'Horizontale = marquage au sol, verticale = panneaux. Ce que dit la loi sur leur combinaison, les normes NF EN 1436 et 12899-1, et les tarifs.',
   publishDate: '2026-03-31',
   updatedDate: '2026-07-28',
@@ -48,7 +48,8 @@ export default function Content() {
       <ul>
         <li><strong>Lignes de délimitation</strong> : lignes continues ou discontinues qui séparent les voies, délimitent les places de stationnement ou interdisent le franchissement</li>
         <li><strong>Flèches directionnelles</strong> : flèches peintes au sol indiquant le sens de circulation, les virages ou les voies d&apos;affectation</li>
-        <li><strong>Passages piétons</strong> : bandes blanches parallèles (dites &quot;zebre&quot;) de 50 cm de large, espacées de 50 cm</li>
+        <li><strong>Passages piétons</strong> : bandes blanches parallèles (dites &quot;zebre&quot;) de 50 cm de large, espacées de 50 à 80 cm, selon l&apos;article 118 de la 7e partie de l&apos;IISR</li>
+        <li><strong>Lignes d&apos;arrêt</strong> : ligne continue de 50 cm de large pour le STOP, ligne discontinue de 50 cm pour le cédez-le-passage (article 113-2 de la 7e partie de l&apos;IISR)</li>
         <li><strong>Pictogrammes</strong> : symboles PMR (fauteuil roulant), vélo, zone de livraison, stop, cédez-le-passage</li>
         <li><strong>Bandes d&apos;alerte et de guidage</strong> : bandes podotactiles ou contrastées pour l&apos;accessibilité des personnes malvoyantes</li>
         <li><strong>Hachures</strong> : zones neutralisées (jaunes pour interdiction de stationnement, blanches pour séparation de flux)</li>
@@ -74,7 +75,7 @@ export default function Content() {
         <li><strong>Adhérence (SRT)</strong> : résistance au glissement, critique pour les passages piétons et les zones de freinage</li>
       </ul>
       <p>
-        L&apos;<strong>IISR (Instruction Interministérielle sur la Signalisation Routière)</strong>, 7e partie, définit les dimensions, les couleurs et les règles de pose du marquage sur voie publique. Pour les parkings privés, l&apos;IISR sert de référence technique même si elle n&apos;est pas directement contraignante.
+        L&apos;<strong>IISR (Instruction Interministérielle sur la Signalisation Routière)</strong>, 7e partie, définit les dimensions, les <Link href="/guides/marquage-au-sol-signification-couleurs/">couleurs</Link> et les règles de pose du marquage sur voie publique. Pour les parkings privés, l&apos;IISR sert de référence technique même si elle n&apos;est pas directement contraignante.
       </p>
       <p>
         <strong>Votre marquage au sol est effacé ou non conforme ?</strong>{' '}
@@ -188,7 +189,7 @@ export default function Content() {
         </table>
       </div>
       <p>
-        Ce tableau montre que la <strong>signalisation horizontale et verticale</strong> couvrent des besoins différents. L&apos;une ne remplacé pas l&apos;autre.
+        Ce tableau montre que la <strong>signalisation horizontale et verticale</strong> couvrent des besoins différents. L&apos;une ne remplace pas l&apos;autre.
       </p>
 
       <h2>Pourquoi la signalisation horizontale et verticale sont complémentaires</h2>
@@ -203,7 +204,7 @@ export default function Content() {
       <ul>
         <li><strong>Redondance</strong> : un conducteur qui ne voit pas le marquage (sol mouillé, nuit, véhicule masquant) voit le panneau. Un piéton qui ne voit pas le panneau voit le marquage au sol</li>
         <li><strong>Completude</strong> : le panneau donne l&apos;information réglementaire (interdit, autorisé, vitesse). Le marquage donne l&apos;information spatiale (ou exactement s&apos;arrêter, ou tourner)</li>
-        <li><strong>Conformité</strong> : de nombreuses réglementations exigent les deux. Un passage piéton doit combiner bandes au sol et panneaux C20a. Une place PMR doit combiner pictogramme au sol et panneau B6a1 avec panonceau M6h</li>
+        <li><strong>Conformité</strong> : de nombreuses réglementations exigent les deux. Un passage piéton se marque au sol et peut être complété par des panneaux C20a (article 118 de la 7e partie de l&apos;IISR). Dans un ERP, l&apos;article 3 de l&apos;arrêté du 20 avril 2017 impose pour chaque place PMR un marquage au sol et une signalisation verticale, soit le panneau B6d avec panonceau M6h</li>
       </ul>
       <p>
         Prenons l&apos;exemple d&apos;une zone industrielle de 12 hectares soumise à un audit de sécurité. L&apos;inspecteur a relevé 23 non-conformités. Toutes concernaient des marquages au sol sans panneau associé (zones de stockage, voies piétonnes, sens de circulation). La signalisation horizontale existait. La signalisation verticale manquait. Le site a reçu une mise en demeure avec un délai de 3 mois pour mise en conformité.
@@ -226,8 +227,8 @@ export default function Content() {
         Un parking de 100 places nécessite en général :
       </p>
       <ul>
-        <li><strong>Signalisation horizontale</strong> : traçage des 100 places (lignes T3 de 5 cm), 4-6 places PMR avec pictogramme, 2-4 passages piétons, flèches directionnelles, zones hachurées (accès pompiers, livraison)</li>
-        <li><strong>Signalisation verticale</strong> : panneau P à l&apos;entrée, panneau B14 (20 km/h), panneaux directionnels (entrée/sortie), panneaux PMR, panneaux places réservées (visiteurs, direction, livraison)</li>
+        <li><strong>Signalisation horizontale</strong> : traçage des 100 places (lignes blanches de largeur 2u, soit 10 cm avec u = 5 cm, selon l&apos;article 118-2 de la 7e partie de l&apos;IISR), au moins 2 places PMR avec pictogramme (2 % selon l&apos;article 3 de l&apos;arrêté du 20 avril 2017 dans un ERP), 2-4 passages piétons, flèches directionnelles, zones hachurées (accès pompiers, livraison)</li>
+        <li><strong>Signalisation verticale</strong> : panneau P à l&apos;entrée, panneau B14 (20 km/h, disque de 650 mm en petite gamme selon l&apos;article 5-3 de la 1re partie de l&apos;IISR), panneaux directionnels (entrée/sortie), panneaux PMR, panneaux places réservées (visiteurs, direction, livraison)</li>
         <li><strong>Accessoires</strong> :{' '}
           <Link href="/competences/accessoires-parking">butées de parking, potelets, miroirs de sécurité</Link>
         </li>

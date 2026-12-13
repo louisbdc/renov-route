@@ -4,9 +4,9 @@ import Link from 'next/link'
 
 export const meta: Guide = {
   slug: 'resine-epoxy-ou-peinture-sol-comparatif',
-  title: 'Peinture époxy sol : prix, usages et comparatif avec la résine',
-  metaTitle: 'Peinture époxy sol : prix au m² et comparatif résine 2026',
-  metaDescription: 'Peinture époxy sol pour garage, parking ou entrepôt : prix au m² dès 14 €, durée de vie et comparatif avec la résine époxy. Devis gratuit sous 48h.',
+  title: 'Résine époxy ou peinture époxy sol (garage, parking) : prix au m² et comparatif',
+  metaTitle: 'Résine époxy sol garage ou peinture : prix m²',
+  metaDescription: 'Peinture époxy sol dès 14 €/m² (3-5 ans) ou résine époxy dès 35 €/m² (8-15 ans) : prix au m², usage garage, parking, entrepôt et coût sur 10 ans.',
   publishDate: '2026-03-04',
   updatedDate: '2026-11-11',
   category: 'marquage-parking',
@@ -39,10 +39,10 @@ export default function Content() {
       </p>
       <ul>
         <li><strong>La peinture époxy monocomposant</strong> : un film mince de 0,2-0,5 mm, prêt à l&apos;emploi, appliqué au rouleau ou à l&apos;airless. Durée de vie : 3-5 ans.</li>
-        <li><strong>La résine époxy bicomposant</strong> (résine + durcisseur) : un revêtement de 0,5-3 mm, posé sur un sol grenaillé. Durée de vie : 8-15 ans.</li>
+        <li><strong>La résine époxy bicomposant</strong> (résine + durcisseur) : un revêtement de 0,5-3 mm, posé sur un sol grenaillé. Durée de vie : 8-15 ans. La norme NF EN 13813 désigne ces matériaux par le sigle SR (résine synthétique) et les classe selon leur adhérence, leur résistance à l&apos;usure et au choc.</li>
       </ul>
       <p>
-        Les deux se posent sur béton, mais ni le prix, ni la préparation, ni la tenue dans le temps ne sont comparables.
+        Les deux se posent sur béton, mais ni le prix, ni la préparation, ni la tenue dans le temps ne sont comparables. Pour tous les types de résine, intérieur comme extérieur, voir notre guide du <Link href="/guides/sol-resine-epoxy-prix-types-pose/">sol en résine époxy</Link>.
       </p>
 
       <h2>Prix d&apos;une peinture époxy sol au m²</h2>
@@ -97,10 +97,10 @@ export default function Content() {
 
       <h3>Ce que c&apos;est</h3>
       <p>
-        La <strong>peinture de sol</strong> est un film d&eacute;coratif de 0,1-0,5 mm d&apos;&eacute;paisseur. Elle colore et prot&egrave;ge la surface du b&eacute;ton. Elle peut &ecirc;tre acrylique (&agrave; l&apos;eau), polyur&eacute;thane ou &eacute;poxy monocomposant.
+        La <strong>peinture de sol</strong> est un film d&eacute;coratif de 0,1-0,5 mm d&apos;&eacute;paisseur. Elle colore et prot&egrave;ge la surface du b&eacute;ton. Elle peut &ecirc;tre acrylique (&agrave; l&apos;eau), polyur&eacute;thane ou &eacute;poxy monocomposant. Pour un usage int&eacute;rieur, l&apos;arrêté du 19 avril 2011 impose d&apos;afficher sur l&apos;emballage sa classe d&apos;&eacute;mission de polluants volatils, de A+ (tr&egrave;s faibles &eacute;missions) &agrave; C.
       </p>
       <p>
-        La <strong>r&eacute;sine &eacute;poxy</strong> est un rev&ecirc;tement autolissant de 0,3-3 mm d&apos;&eacute;paisseur. Elle forme une couche dure, lisse et chimiquement r&eacute;sistante qui transforme la surface du b&eacute;ton. Elle est bicomposant (r&eacute;sine + durcisseur).
+        La <strong>r&eacute;sine &eacute;poxy</strong> est un rev&ecirc;tement autolissant de 0,3-3 mm d&apos;&eacute;paisseur. Elle forme une couche dure, lisse et chimiquement r&eacute;sistante qui transforme la surface du b&eacute;ton. Elle est bicomposant (r&eacute;sine + durcisseur). Ses constituants sont allergisants : l&apos;ecz&eacute;ma qu&apos;ils provoquent figure au <a href="https://www.inrs.fr/publications/bdd/mp/tableau.html?refINRS=RG+51" target="_blank" rel="noopener noreferrer">tableau n° 51 des maladies professionnelles</a>, une raison de plus de confier sa pose &agrave; des applicateurs &eacute;quip&eacute;s.
       </p>
 
       <h3>Comparatif complet</h3>
@@ -208,7 +208,7 @@ export default function Content() {
         Co&ucirc;t pr&eacute;paration : &agrave; partir de 20 euros/m&sup2;. Dur&eacute;e : 2-3 jours. Pour les &eacute;tapes d&eacute;taill&eacute;es, consultez notre guide sur la <Link href="/guides/preparation-sol-avant-resine-epoxy">pr&eacute;paration de sol avant r&eacute;sine</Link>.
       </p>
       <p>
-        La pr&eacute;paration repr&eacute;sente 40-50% du co&ucirc;t de la r&eacute;sine. C&apos;est aussi ce qui fait la diff&eacute;rence entre une r&eacute;sine qui tient 15 ans et une qui se d&eacute;colle en 12 mois.
+        La pr&eacute;paration repr&eacute;sente 40-50% du co&ucirc;t de la r&eacute;sine. C&apos;est aussi ce qui fait la diff&eacute;rence entre une r&eacute;sine qui tient 15 ans et une qui se d&eacute;colle en 12 mois. L&apos;accroche obtenue se v&eacute;rifie par un essai d&apos;arrachement, dont la m&eacute;thode est d&eacute;crite par la norme NF EN 1542.
       </p>
 
       <h2>Entretien et r&eacute;paration</h2>

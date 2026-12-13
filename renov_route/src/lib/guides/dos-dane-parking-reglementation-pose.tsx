@@ -44,9 +44,9 @@ export default function Content() {
       </p>
       <p><strong>Caractéristiques :</strong></p>
       <ul>
-        <li>Hauteur : 10 cm maximum</li>
+        <li>Hauteur : 10 cm maximum (décret n° 94-447 du 27 mai 1994 et norme NF P 98-300)</li>
         <li>Longueur du plateau : 2,5 à 4 mètres (zone plate au sommet)</li>
-        <li>Rampes d&apos;accès : pente de 7 à 10%</li>
+        <li>Rampes d&apos;accès : pente de 7 à 10%, selon la norme NF P 98-300</li>
         <li>Largeur : toute la voie (pas de contournement possible)</li>
       </ul>
       <p>
@@ -59,7 +59,7 @@ export default function Content() {
       </p>
       <p><strong>Caractéristiques :</strong></p>
       <ul>
-        <li>Hauteur : 10 cm maximum</li>
+        <li>Hauteur : 10 cm maximum (décret n° 94-447 du 27 mai 1994)</li>
         <li>Longueur : 4 mètres (norme NF P 98-300)</li>
         <li>Profil circulaire continu (pas de plateau)</li>
       </ul>
@@ -303,7 +303,7 @@ export default function Content() {
 
       <h3>1. Dos d&apos;âne trop haut</h3>
       <p>
-        Un dos d&apos;âne de plus de 10 cm endommage les véhicules et expose le gestionnaire à des recours. Respectez la hauteur maximale de 10 cm prévue par la norme.
+        Un dos d&apos;âne de plus de 10 cm endommage les véhicules et expose le gestionnaire à des recours. Respectez la hauteur maximale de 10 cm prévue par la norme NF P 98-300.
       </p>
 
       <h3>2. Absence de signalisation</h3>

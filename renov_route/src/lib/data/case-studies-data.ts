@@ -9,7 +9,7 @@ export const caseStudiesData: CaseStudy[] = [
     industry: "Éducation",
     year: 2020,
     stack: ["Retraçage Intégral", "Marquage Routier", "Signalisation"],
-    summary: "Entreprise traçage de parking à Lyon (69) : retraçage complet du parking Saint Louis de l'EM Lyon à Écully avec marquage au sol professionnel et peinture époxy durable.",
+    summary: "Retraçage complet du parking Saint Louis de l'EM Lyon à Écully (69) en 2020 : 80+ places sur 500 m², marquage au sol en peinture époxy durable.",
     thumbnail: "/assets/images/realisations/em_lyon_saint_louis_1.avif",
     heroMedia: "/assets/images/realisations/em_lyon_saint_louis_1.avif",
     images: [
@@ -178,7 +178,7 @@ export const caseStudiesData: CaseStudy[] = [
     industry: "Supermarché",
     year: 2020,
     stack: ["Marquage Anti-stationnement", "Signalisation", "Sécurité"],
-    summary: "Marquage au sol et installation de marquage anti-stationnement pour sécuriser les zones de circulation du magasin Lidl.",
+    summary: "Marquage anti-stationnement au Lidl de Vénissieux (69200) en 2020 : 3 zones de circulation sécurisées par un marquage au sol professionnel.",
     thumbnail: "/assets/images/realisations/lidl-venissieux-anti-stationnement_1.avif",
     heroMedia: "/assets/images/realisations/lidl-venissieux-anti-stationnement_1.avif",
     images: [
@@ -200,7 +200,7 @@ export const caseStudiesData: CaseStudy[] = [
     industry: "Éducation",
     year: 2020,
     stack: ["Bornes Anti-stationnement", "Sécurité", "Installation"],
-    summary: "Marquage au sol et pose de bornes anti-stationnement pour sécuriser les zones piétonnes de l'EM Lyon.",
+    summary: "Pose de 4 bornes anti-stationnement et marquage au sol sur le campus de l'EM Lyon en 2020, pour sécuriser les zones piétonnes et la circulation.",
     thumbnail: "/assets/images/realisations/em-lyon-bornes-anti-stationnement_1.avif",
     heroMedia: "/assets/images/realisations/em-lyon-bornes-anti-stationnement_1.avif",
     images: [
@@ -222,7 +222,7 @@ export const caseStudiesData: CaseStudy[] = [
     industry: "Automobile",
     year: 2020,
     stack: ["Zébra Intérieur", "Peinture Époxy", "Marquage Industriel"],
-    summary: "Peinture époxy et zébra intérieur jaune et noir pour l'atelier Carglass d'Angoulême avec peinture époxy résistante.",
+    summary: "Zébra intérieur jaune et noir sur 200 m² pour l'atelier Carglass d'Angoulême en 2020, en peinture époxy haute résistance adaptée à l'atelier.",
     thumbnail: "/assets/images/realisations/carglass-angouleme-zebra_1.avif",
     heroMedia: "/assets/images/realisations/carglass-angouleme-zebra_1.avif",
     images: [
@@ -244,7 +244,7 @@ export const caseStudiesData: CaseStudy[] = [
     industry: "Industriel",
     year: 2019,
     stack: ["Passage Piéton", "Marquage Routier", "Sécurité"],
-    summary: "Marquage au sol Saint-Étienne : création de passage piéton pour l'usine Richardson avec marquage au sol professionnel.",
+    summary: "Création de 2 passages piétons pour l'usine Richardson de Saint-Étienne en 2019 : marquage au sol conforme pour les employés et visiteurs.",
     thumbnail: "/assets/images/realisations/richardson-saint-etienne-passage_1.avif",
     heroMedia: "/assets/images/realisations/richardson-saint-etienne-passage_1.avif",
     images: [
@@ -271,7 +271,7 @@ export const caseStudiesData: CaseStudy[] = [
     industry: "Automobile",
     year: 2019,
     stack: ["Places Publicitaires", "Marquage Personnalisé", "Création"],
-    summary: "Marquage au sol et création de places publicitaires pour Feu Vert à Lyon (Écully) et Bordeaux (Bègles).",
+    summary: "Création de 4 places publicitaires en marquage au sol personnalisé pour Feu Vert, sur 2 sites : Lyon (Écully) et Bordeaux (Bègles), en 2019.",
     thumbnail: "/assets/images/realisations/feu-vert-places-publicitaires_1.avif",
     heroMedia: "/assets/images/realisations/feu-vert-places-publicitaires_1.avif",
     images: [
@@ -300,7 +300,7 @@ export const caseStudiesData: CaseStudy[] = [
     industry: "Supermarché",
     year: 2019,
     stack: ["Normes PMR", "Résine Gravillonnée", "Accessibilité"],
-    summary: "Renov résine et mise aux normes PMR des magasins Lidl avec résine gravillonnée pour une accessibilité optimale.",
+    summary: "Mise aux normes PMR de 12+ magasins Lidl en Rhône-Alpes en 2019, avec une résine gravillonnée pour une accessibilité conforme aux normes PMR.",
     thumbnail: "/assets/images/realisations/lidl-normes-pmr-resine_1.avif",
     heroMedia: "/assets/images/realisations/lidl-normes-pmr-resine_1.avif",
     images: [

@@ -5,7 +5,7 @@ import Link from 'next/link'
 export const meta: Guide = {
   slug: 'revetement-sol-industriel-types-prix',
   title: 'Revêtement sol industriel : types, prix au m2 et guide de pose',
-  metaTitle: 'Revêtement sol industriel : types, prix et pose',
+  metaTitle: 'Revêtement sol industriel : types et prix',
   metaDescription: "Résine époxy, polyuréthane, méthacrylate : comparatif des revêtements de sol industriel avec prix au m², résistance et conditions d'application.",
   publishDate: '2026-03-04',
   updatedDate: '2026-07-28',
@@ -252,7 +252,7 @@ export default function Content() {
       <ul>
         <li><strong>Âge du béton</strong> : un béton de moins de 28 jours n&apos;est pas sec (humidité trop élevée)</li>
         <li><strong>Taux d&apos;humidité</strong> : inférieur à 4,5 % pour l&apos;époxy (test à la bombe carbure ou à l&apos;hygromètre)</li>
-        <li><strong>Résistance à l&apos;arrachement</strong> : test de pastillage pour vérifier la cohésion du béton (minimum 1,5 MPa)</li>
+        <li><strong>Résistance à l&apos;arrachement</strong> : test de pastillage pour vérifier la cohésion du béton (minimum 1,5 MPa), selon la méthode d&apos;arrachement décrite par la norme NF EN 13892-8</li>
         <li><strong>Contamination</strong> : présence d&apos;huile, de graisse ou de produits chimiques dans les pores du béton</li>
       </ul>
 
@@ -281,7 +281,7 @@ export default function Content() {
 
       <h3>Zones à marquer</h3>
       <ul>
-        <li><strong>Voies de circulation</strong> : bandes de 10 cm, couleur contrastante (généralement jaune ou blanc)</li>
+        <li><strong>Voies de circulation</strong> : bandes de 10 cm, couleur contrastante ; l&apos;article 13 de l&apos;arrêté du 4 novembre 1993 demande des bandes continues, de préférence blanches ou jaunes selon la couleur du sol</li>
         <li><strong>Zones de stockage</strong> : délimitation par couleur de sol (vert, bleu, gris)</li>
         <li><strong>Zones dangereuses</strong> : hachures jaune/noir (zones de machines, quais de chargement)</li>
         <li><strong>Passages piétons</strong> : bandes blanches ou vertes au sol</li>
@@ -295,8 +295,8 @@ export default function Content() {
       <p>Le marquage de sécurité en milieu industriel doit respecter :</p>
       <ul>
         <li><strong>NF EN ISO 7010</strong> : pictogrammes de sécurité</li>
-        <li><strong>Code couleur INRS</strong> : rouge (interdiction/danger), jaune (avertissement), vert (secours), bleu (obligation)</li>
-        <li><strong>Largeur minimale des bandes</strong> : 5 cm pour les bandes de guidage, 10 cm pour les voies de circulation</li>
+        <li><strong>Code couleur de l&apos;arrêté du 4 novembre 1993</strong> (repris par l&apos;INRS) : rouge (interdiction/danger), jaune (avertissement), vert (secours), bleu (obligation)</li>
+        <li><strong>Largeur des bandes</strong> : l&apos;arrêté du 4 novembre 1993 ne fixe pas de largeur ; l&apos;usage retient 10 cm pour les voies de circulation et 5 cm pour les bandes de guidage</li>
       </ul>
 
       <h2>Choisir le revêtement adapté à son activité</h2>
@@ -341,8 +341,8 @@ export default function Content() {
 
       <h3>Par type de site</h3>
       <ul>
-        <li><strong>Entrepôt logistique</strong> : résine époxy autolissante 2-3 mm + marquage voies de circulation</li>
-        <li><strong>Atelier mécanique</strong> : résine époxy haute résistance 3-5 mm + finition antidérapante</li>
+        <li><strong>Entrepôt logistique</strong> : résine époxy autolissante 2-3 mm + marquage voies de circulation, avec un produit dont la classe d&apos;usure (AR) selon la norme NF EN 13813 correspond au trafic</li>
+        <li><strong>Atelier mécanique</strong> : résine époxy haute résistance 3-5 mm + finition antidérapante, l&apos;article R. 4214-3 du code du travail exigeant des sols de locaux de travail non glissants</li>
         <li><strong>Cuisine industrielle</strong> : polyuréthane antidérapante R12 + pente vers caniveaux</li>
         <li><strong>Chambre froide</strong> : polyuréthane souple (résistance aux cycles gel/dégel)</li>
         <li><strong>Salle blanche/pharmaceutique</strong> : époxy autolissante sans joint + finition mate</li>

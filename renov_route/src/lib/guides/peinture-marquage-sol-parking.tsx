@@ -4,9 +4,9 @@ import Link from 'next/link'
 
 export const meta: Guide = {
   slug: 'peinture-marquage-sol-parking',
-  title: 'Peinture marquage au sol parking : comment choisir la bonne',
-  metaTitle: 'Peinture marquage au sol parking : laquelle choisir ?',
-  metaDescription: 'Acrylique, thermoplastique ou époxy : quelle peinture choisir pour le marquage au sol de votre parking ? Comparatif, prix au m² et durée de vie.',
+  title: 'Peinture pour parking : choisir la bonne peinture de marquage au sol',
+  metaTitle: 'Peinture pour parking : laquelle choisir ?',
+  metaDescription: 'Peinture pour sol de parking : acrylique (2-3 ans), thermoplastique (4-6 ans) ou résine (5-10 ans) ? Tableau comparatif, prix au m², norme NF EN 1436.',
   publishDate: '2026-03-04',
   updatedDate: '2026-05-22',
   category: 'marquage-parking',
@@ -296,8 +296,8 @@ export default function Content() {
         C&apos;est la norme européenne de référence pour les produits de marquage routier. Elle définit les performances minimales en termes de :
       </p>
       <ul>
-        <li><strong>Rétroréflexion</strong> (visibilité nocturne) : classes RL0 à RL5</li>
-        <li><strong>Luminance</strong> (visibilité diurne) : classes Q0 à Q4</li>
+        <li><strong>Rétroréflexion</strong> (visibilité nocturne, coefficient RL) : classes R0 à R5</li>
+        <li><strong>Luminance</strong> (visibilité diurne) : classes Q0 à Q5 dans l&apos;édition 2018</li>
         <li><strong>Résistance au dérapage</strong> : classes S0 à S4</li>
         <li><strong>Durabilité</strong> sous trafic normalisé</li>
       </ul>
@@ -390,7 +390,7 @@ export default function Content() {
         </table>
       </div>
       <p>
-        Pour la <Link href="/guides/renovation-parking-copropriete">rénovation complète d&apos;un parking de copropriété</Link>, le choix de la peinture n&apos;est qu&apos;un élément parmi d&apos;autres. L&apos;état du support, le marquage PMR et la signalisation doivent être traités ensemble.
+        Pour la <Link href="/guides/renovation-parking-copropriete">rénovation complète d&apos;un parking de copropriété</Link>, le choix de la peinture n&apos;est qu&apos;un élément parmi d&apos;autres. L&apos;état du support, le marquage PMR et la signalisation doivent être traités ensemble. Pour chiffrer l&apos;ensemble, consultez le <Link href="/guides/cout-renovation-parking/">coût de rénovation d&apos;un parking</Link>.
       </p>
 
       <h2>FAQ : peinture marquage au sol parking</h2>

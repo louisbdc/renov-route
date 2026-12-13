@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: { absolute: 'Résine de sol industriel à Lyon : époxy et marquage' },
   description:
-    "Sol industriel et résine époxy à Lyon : revêtement d'entrepôts, ateliers, garages. Marquage de zones, allées, sécurité. Antidérapant, résistant aux charges lourdes. Devis gratuit.",
+    "Résine époxy de sol industriel à Lyon : entrepôts, ateliers, garages. Chape de 2 à 8 mm, praticable en 24 h, antidérapant R11 à R13. Devis gratuit.",
   alternates: {
     canonical: 'https://renov-route.com/competences/resine-sol-marquage-interieur/',
   },

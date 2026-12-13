@@ -7,11 +7,11 @@ export const meta: Guide = {
   title:
     'Signalisation de parking en copropriété : panneaux, marquage et obligations',
   metaTitle:
-    'Signalisation parking copropriété : obligations et prix',
+    'Signalisation parking copropriété : règles',
   metaDescription:
     'Signalisation de parking en copropriété : panneaux obligatoires, marquage au sol, normes PMR, vote en AG et budget. Guide complet pour les syndics.',
   publishDate: '2026-03-04',
-  updatedDate: '2026-07-28',
+  updatedDate: '2026-12-13',
   category: 'securite-parking',
   readingTime: 10,
   excerpt:
@@ -73,21 +73,25 @@ export default function Content() {
       <h3>Places PMR</h3>
 
       <p>
-        Depuis la loi du 11 février 2005 relative à l&apos;accessibilité, les immeubles d&apos;habitation neufs sont soumis à des règles d&apos;accessibilité qui concernent aussi le stationnement. Pour un immeuble existant, vérifiez les obligations applicables avant tout projet de rénovation du parking.
+        Depuis la loi du 11 février 2005 relative à l&apos;accessibilité, les immeubles d&apos;habitation neufs sont soumis à des règles d&apos;accessibilité qui concernent aussi le stationnement. Pour un immeuble collectif neuf, l&apos;arrêté du 24 décembre 2015 impose au moins 5 % de places adaptées parmi les places des occupants et 5 % parmi celles des visiteurs. Pour un immeuble existant, vérifiez les obligations applicables avant tout projet de rénovation du parking.
       </p>
 
       <p>Chaque place PMR n&eacute;cessite :</p>
 
       <ul>
         <li>
-          Un marquage au sol (pictogramme fauteuil roulant, bandes de
-          d&eacute;limitation, surlargeur de 0,80 m)
+          Un marquage au sol : selon l&apos;article 118-2 de la 7e partie de
+          l&apos;IISR, un pictogramme fauteuil roulant blanc de 0,50 x 0,60 m sur
+          les limites de la place ou de 1 x 1,20 m au milieu, le fond bleu
+          restant facultatif
         </li>
         <li>
           Un panneau vertical (panneau B6d + panonceau M6h)
         </li>
         <li>
-          Des dimensions conformes (3,30 m de large minimum, longueur standard)
+          Des dimensions conformes : 3,30 m de large et 5 m de long au minimum,
+          valeurs fixées pour les ERP par l&apos;article 3 de l&apos;arrêté du
+          20 avril 2017 et reprises comme référence en logement
         </li>
       </ul>
 
@@ -182,7 +186,7 @@ export default function Content() {
 
       <p>
         Le sens de circulation est particuli&egrave;rement important dans les
-        parkings souterrains o&ugrave; les manoeuvres sont difficiles et les
+        parkings souterrains o&ugrave; les man&oelig;uvres sont difficiles et les
         croisements impossibles dans les all&eacute;es &eacute;troites.
       </p>
 
@@ -254,15 +258,22 @@ export default function Content() {
 
       <ul>
         <li>
-          <strong>Lignes de 7 cm de largeur</strong> en peinture blanche ou
-          jaune
+          <strong>Lignes blanches de 7 &agrave; 10 cm</strong> : pour la voirie,
+          l&apos;article 118-2 de la 7e partie de l&apos;IISR fixe une largeur de
+          2u, soit 10 cm lorsque l&apos;unit&eacute; u vaut 5 cm ; le jaune est
+          r&eacute;serv&eacute; aux interdictions par l&apos;article 113-1
         </li>
         <li>
-          <strong>Places standards</strong> : 2,30 m x 5,00 m (minimum)
+          <strong>Places standards</strong> : 2,30 &agrave; 2,50 m x 5,00 m
+          d&apos;usage ; aucun texte national n&apos;impose de minimum, mais les
+          normes NF P 91-120 (parcs privatifs) et NF P 91-100 servent de
+          r&eacute;f&eacute;rence
         </li>
         <li>
-          <strong>Places PMR</strong> : 3,30 m x 5,00 m (avec surlargeur
-          hachur&eacute;e de 0,80 m)
+          <strong>Places PMR</strong> : 3,30 m x 5,00 m minimum, selon
+          l&apos;article 3 de l&apos;arr&ecirc;t&eacute; du 20 avril 2017, avec
+          une surlongueur de 1,20 m mat&eacute;rialis&eacute;e sur l&apos;all&eacute;e
+          pour les places en &eacute;pi ou en bataille
         </li>
         <li>
           <strong>Places en &eacute;pi</strong> (45&deg; ou 60&deg;) : largeur
@@ -282,8 +293,9 @@ export default function Content() {
           sorties
         </li>
         <li>
-          <strong>Passage pi&eacute;ton</strong> : bandes blanches dans les
-          zones de cheminement
+          <strong>Passage pi&eacute;ton</strong> : selon l&apos;article 118 de
+          la 7e partie de l&apos;IISR, bandes blanches de 0,50 m espac&eacute;es de
+          0,50 &agrave; 0,80 m, longues d&apos;au moins 2,50 m
         </li>
       </ul>
 
@@ -291,7 +303,7 @@ export default function Content() {
 
       <ul>
         <li>
-          <strong>Zone de manoeuvre</strong> : espace libre devant les places en
+          <strong>Zone de man&oelig;uvre</strong> : espace libre devant les places en
           bataille ou en &eacute;pi
         </li>
         <li>
@@ -622,7 +634,7 @@ export default function Content() {
       </h3>
 
       <p>
-        Les immeubles d&apos;habitation neufs sont soumis à des règles d&apos;accessibilité qui concernent le stationnement. Pour un immeuble existant, l&apos;obligation dépend de la nature des travaux : faites-la vérifier avant le vote en AG.
+        Pour un immeuble d&apos;habitation collectif neuf, oui : l&apos;arrêté du 24 décembre 2015 impose au moins 5 % de places adaptées parmi les places des occupants et 5 % parmi celles des visiteurs. Pour un immeuble existant, l&apos;obligation dépend de la nature des travaux : faites-la vérifier avant le vote en AG.
       </p>
 
       <h3>

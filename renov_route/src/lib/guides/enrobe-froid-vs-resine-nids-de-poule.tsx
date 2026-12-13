@@ -5,7 +5,7 @@ import Link from 'next/link'
 export const meta: Guide = {
   slug: 'enrobe-froid-vs-resine-nids-de-poule',
   title: 'Enrobé à froid vs résine polyuréthane : quelle solution pour réparer vos nids de poule ?',
-  metaTitle: "Enrobé à froid ou résine : réparer un nid de poule",
+  metaTitle: "Enrobé à froid ou résine pour nid de poule",
   metaDescription: 'Enrobé à froid ou résine polyuréthane pour réparer vos nids de poule ? Comparatif durée de vie, prix, mise en œuvre. Guide pour choisir la bonne solution.',
   publishDate: '2026-03-04',
   updatedDate: '2026-05-22',

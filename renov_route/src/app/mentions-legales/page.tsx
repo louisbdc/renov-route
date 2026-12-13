@@ -4,7 +4,7 @@ import Layout from '@/components/Layout'
 
 export const metadata: Metadata = {
   title: 'Mentions légales',
-  description: 'Mentions légales du site renov-route.com.',
+  description: "Mentions légales du site renov-route.com : éditeur Rénov'Route, entreprise de marquage au sol à Tassin-la-Demi-Lune (69), hébergeur et données personnelles.",
   alternates: {
     canonical: 'https://renov-route.com/mentions-legales/',
   },

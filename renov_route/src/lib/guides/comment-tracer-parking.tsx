@@ -136,7 +136,7 @@ export default function Content() {
             <tr>
               <td>Passage piéton</td>
               <td>2,50 m de large minimum</td>
-              <td>Code de la route</td>
+              <td>IISR, 7e partie, article 118</td>
             </tr>
             <tr>
               <td>Bande de guidage PMR</td>
@@ -219,7 +219,7 @@ export default function Content() {
         </table>
       </div>
       <p>
-        Les places PMR doivent être situées au plus près de l&apos;entrée de l&apos;établissement, sur un sol plat et sans obstacle. Elles nécessitent une <Link href="/guides/signalisation-pmr-parking">signalisation spécifique</Link> : pictogramme au sol, panneau vertical B6d avec panonceau M6h et bande podotactile de guidage.
+        Les places PMR doivent être situées au plus près de l&apos;entrée de l&apos;établissement, sur un sol plat et sans obstacle : l&apos;arrêté du 20 avril 2017 limite leur dévers à 2 % dans un ERP neuf, l&apos;arrêté du 8 décembre 2014 à 3 % dans un ERP existant. Elles nécessitent une <Link href="/guides/signalisation-pmr-parking">signalisation spécifique</Link> : pictogramme au sol, panneau vertical B6d avec panonceau M6h et bande podotactile de guidage.
       </p>
       <p>
         Pour le détail complet des <Link href="/guides/normes-pmr-parking">normes PMR en parking</Link>, consultez notre guide dédié.
@@ -330,8 +330,8 @@ export default function Content() {
       <ol>
         <li><strong>Reporter les repères</strong> au sol (cordeau, craie, ruban)</li>
         <li><strong>Tracer les voies de circulation</strong> en premier (elles définissent la structure)</li>
-        <li><strong>Tracer les places de stationnement</strong> en partant des extrémités vers le centre</li>
-        <li><strong>Tracer les places PMR</strong> avec bandes d&apos;accès et pictogrammes</li>
+        <li><strong>Tracer les places de stationnement</strong> en partant des extrémités vers le centre, en lignes blanches de largeur 2u, soit 10 cm avec u = 5 cm (articles 113-2 et 118-2 de la 7e partie de l&apos;IISR)</li>
+        <li><strong>Tracer les places PMR</strong> avec bandes d&apos;accès et pictogrammes, de 0,50 × 0,60 m sur les limites ou de 1 × 1,20 m au centre de la place (article 118-2 de la 7e partie de l&apos;IISR)</li>
         <li><strong>Appliquer les flèches directionnelles</strong> et la signalétique au sol</li>
         <li><strong>Tracer les passages piétons</strong> et les zones d&apos;interdiction (hachures)</li>
         <li><strong>Poser les microbilles de verre</strong> pour la rétroréflexion nocturne (si nécessaire)</li>
@@ -383,7 +383,7 @@ export default function Content() {
       <h3>Panneaux à prévoir</h3>
       <ul>
         <li><strong>Panneau STOP</strong> aux intersections internes</li>
-        <li><strong>Panneau B6d avec panonceau M6h</strong> (stationnement réservé PMR) devant chaque place PMR</li>
+        <li><strong>Panneau B6d avec panonceau M6h</strong> (stationnement réservé PMR) devant chaque place PMR : l&apos;arrêté du 20 avril 2017 impose, pour chaque place adaptée, un marquage au sol et une signalisation verticale</li>
         <li><strong>Limitation de vitesse</strong> (10 ou 20 km/h selon la taille du parking)</li>
         <li><strong>Sens de circulation</strong> (flèches, sens interdit)</li>
       </ul>
@@ -460,12 +460,12 @@ export default function Content() {
 
       <h3>Comment tracer un parking étape par étape ?</h3>
       <p>
-        Suivez 7 étapes : relevé du terrain, plan de marquage, calcul des places PMR (2 % minimum), préparation du support, choix de la peinture, traçage, puis signalisation complémentaire. Une place standard mesure 2,50 × 5 m, une place PMR 3,30 × 5 m. Comptez 1 à 2 jours de traçage pour 50 à 100 places.
+        Suivez 7 étapes : relevé du terrain, plan de marquage, calcul des places PMR (2 % minimum selon l&apos;arrêté du 20 avril 2017), préparation du support, choix de la peinture, traçage, puis signalisation complémentaire. Une place standard mesure 2,50 × 5 m, une place PMR 3,30 × 5 m. Comptez 1 à 2 jours de traçage pour 50 à 100 places.
       </p>
 
       <h3>Quelles sont les dimensions d&apos;une place de stationnement ?</h3>
       <p>
-        Une place de stationnement standard mesure <strong>2,50 m de large sur 5 m de long</strong>. En épi ou en bataille, la largeur peut descendre à 2,30 m. Une place PMR fait <strong>3,30 m de large</strong> (dont 0,80 m de bande d&apos;accès) sur 5 m.
+        Une place de stationnement standard mesure <strong>2,50 m de large sur 5 m de long</strong>. En épi ou en bataille, la largeur peut descendre à 2,30 m. Une place PMR fait <strong>3,30 m de large</strong> (dont 0,80 m de bande d&apos;accès) sur 5 m, les minimums fixés par l&apos;arrêté du 20 avril 2017.
       </p>
 
       <h3>Combien de temps dure le traçage d&apos;un parking ?</h3>
@@ -485,7 +485,7 @@ export default function Content() {
 
       <h3>Quelle est la largeur minimale d&apos;une place de parking ?</h3>
       <p>
-        La largeur minimale recommandée est de 2,30 m, mais la norme courante est de 2,50 m. Pour un confort optimal (facilité d&apos;ouverture des portières), privilégiez 2,50 à 2,60 m. Les places PMR mesurent 3,30 m de large (place de 2,50 m + bande d&apos;accès de 0,80 m).
+        La largeur minimale recommandée est de 2,30 m, mais la norme courante est de 2,50 m. Pour un confort optimal (facilité d&apos;ouverture des portières), privilégiez 2,50 à 2,60 m. Les places PMR mesurent au moins 3,30 m de large selon l&apos;arrêté du 20 avril 2017 (en pratique, une place de 2,50 m + une bande d&apos;accès de 0,80 m).
       </p>
 
       <h3>Combien coûte le traçage d&apos;un parking ?</h3>

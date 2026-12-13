@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Barrières, bornes et butées de parking : devis en 48h',
+  title: 'Bornes, barrières et butées de parking',
   description:
     "Accessoires de parking professionnels à Lyon : bornes anti-bélier, ralentisseurs, butées de parking. Installation et maintenance. Devis gratuit.",
   alternates: {

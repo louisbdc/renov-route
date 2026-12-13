@@ -187,7 +187,7 @@ export default function MarquageAuSolLyonPage() {
           <>Nos équipes interviennent sur tous types de surfaces et de marquages : <Link href="/competences/tracage-retracage-parking/" className="text-[#FACC15] hover:text-[#0F172A] underline">traçage de parking</Link>, marquage de voirie, <Link href="/competences/resine-sol-marquage-interieur/" className="text-[#FACC15] hover:text-[#0F172A] underline">résine de sol industriel</Link>, traçage sportif et <Link href="/guides/normes-pmr-parking/" className="text-[#FACC15] hover:text-[#0F172A] underline">mise en conformité PMR</Link>.</>,
           <>Nous utilisons exclusivement des peintures routières certifiées NF EN 1436 et des résines haute performance pour garantir un résultat durable. Si votre sol nécessite une remise en état avant le marquage, nous assurons également la <Link href="/competences/reparation-nids-de-poule/" className="text-[#FACC15] hover:text-[#0F172A] underline">réparation de nids de poule</Link> et la préparation de surface.</>,
           "La signalisation horizontale regroupe tout ce qui est peint ou appliqué au sol pour guider (lignes, flèches, bandes de guidage), informer (pictogrammes PMR, vélo ou livraison, numérotation des places) et protéger les usagers (passages piétons, lignes de stop, zones hachurées). Elle complète la signalisation verticale, c'est-à-dire les panneaux.",
-          "Le choix du produit dépend de l'usage : peinture acrylique à l'eau pour le parking extérieur, thermoplastique pour les passages piétons, les lignes de stop et les zones à fort trafic, résine à froid pour le marquage industriel et les parkings souterrains.",
+          <>Le choix du produit dépend de l&apos;usage : peinture acrylique à l&apos;eau pour le parking extérieur, thermoplastique pour les passages piétons, les lignes de stop et les zones à fort trafic, résine à froid pour le <Link href="/guides/marquage-au-sol-entreprise-industriel/" className="text-[#FACC15] hover:text-[#0F172A] underline">marquage industriel</Link> et les parkings souterrains.</>,
         ]}
         features={FEATURES}
         ctaTitle="Un projet de marquage au sol à Lyon ?"
@@ -291,9 +291,9 @@ export default function MarquageAuSolLyonPage() {
               <h3 className="text-[11px] font-black uppercase tracking-[0.25em] text-slate-400 mb-5 pb-3 border-b border-slate-200">Arrondissements de Lyon</h3>
               <div className="grid gap-2 grid-cols-3 sm:grid-cols-5 lg:grid-cols-9">
                 {CITIES.filter(c => c.isArrondissement).map(c => (
-                  <Link key={c.slug} href={`/marquage-au-sol-${c.slug}/`} className="text-center px-3 py-3 bg-white border border-slate-200 hover:border-[#FACC15] hover:bg-[#FACC15]/5 transition-colors group">
-                    <div className="text-sm font-black uppercase italic text-[#0F172A] group-hover:text-[#FACC15] tracking-tight">{c.name.replace('Lyon ', '')}</div>
-                  </Link>
+                  <div key={c.slug} className="text-center px-3 py-3 bg-white border border-slate-200">
+                    <div className="text-sm font-black uppercase italic text-[#0F172A] tracking-tight">{c.name.replace('Lyon ', '')}</div>
+                  </div>
                 ))}
               </div>
             </div>

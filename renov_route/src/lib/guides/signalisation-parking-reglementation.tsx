@@ -5,7 +5,7 @@ import Link from 'next/link'
 export const meta: Guide = {
   slug: 'signalisation-parking-reglementation',
   title: 'Signalisation parking : panneaux obligatoires, normes et réglementation',
-  metaTitle: 'Signalisation parking : panneaux et normes obligatoires',
+  metaTitle: 'Signalisation parking : panneaux obligatoires',
   metaDescription: "Panneaux obligatoires, marquage au sol, normes PMR : guide de la signalisation en parking privé. Réglementation, erreurs et conseils d'installation.",
   publishDate: '2026-03-04',
   updatedDate: '2026-08-06',
@@ -104,7 +104,7 @@ export default function Content() {
         Un panneau de sortie clair évite les manoeuvres dangereuses et les conducteurs perdus qui remontent une voie en sens inverse. Les flèches directionnelles (M3) complètent utilement la signalisation de sortie.
       </p>
       <p>
-        Prenons l&apos;exemple d&apos;une directrice d&apos;hôtel, qui a fait refaire toute la signalisation de son parking de 80 places après un audit de conformité. Le parking n&apos;avait que deux panneaux : un STOP rouillé et un sens interdit à moitié caché par un buisson. L&apos;installateur a posé 14 panneaux au total (3 limitations de vitesse, 2 STOP, 4 sens uniques, 2 PMR, 2 passages piétons, 1 sortie). Co&ucirc;t total : plusieurs milliers d&apos;euros, pose comprise. Depuis, plus un seul accrochage.
+        Prenons l&apos;exemple d&apos;une directrice d&apos;hôtel, qui a fait refaire toute la signalisation de son parking de 80 places après un audit de conformité. Le parking n&apos;avait que deux panneaux : un STOP rouillé et un sens interdit à moitié caché par un buisson. L&apos;installateur a posé 14 panneaux au total (3 limitations de vitesse, 2 STOP, 4 sens uniques, 2 PMR, soit le minimum de 2 % qu&apos;impose l&apos;article 3 de l&apos;arrêté du 20 avril 2017 pour 80 places, 2 passages piétons, 1 sortie). Co&ucirc;t total : plusieurs milliers d&apos;euros, pose comprise. Depuis, plus un seul accrochage.
       </p>
 
       <h2>Le marquage au sol : complément indispensable</h2>
@@ -119,7 +119,7 @@ export default function Content() {
 
       <h3>Les lignes de délimitation des places</h3>
       <p>
-        Chaque place de stationnement est délimitée par des lignes blanches (places standard) ou bleues (zone bleue). La largeur des lignes est de 5 à 7 centimètres. Les places PMR sont délimitées par des lignes bleues avec le pictogramme fauteuil roulant peint au sol. Retrouvez les règles de couleur dans notre{' '}
+        Chaque place de stationnement est délimitée par des lignes blanches (places standard) ou bleues (<Link href="/guides/place-bleu-parking-zone-bleue/">zone bleue</Link>). La largeur des lignes est de 5 à 7 centimètres. Les places PMR sont délimitées par des lignes bleues avec le pictogramme fauteuil roulant peint au sol. Retrouvez les règles de couleur dans notre{' '}
         <Link href="/guides/marquage-au-sol-signification-couleurs">guide du marquage au sol par couleur</Link>.
       </p>
 
@@ -177,7 +177,7 @@ export default function Content() {
       </p>
       <ul>
         <li>Places de stationnement délimitées par des lignes</li>
-        <li>Places PMR conformes (nombre, dimensions, signalisation)</li>
+        <li>Places PMR conformes (<Link href="/guides/dimensions-nombre-places-pmr-parking/">nombre, dimensions</Link>, signalisation)</li>
         <li>Passages piétons marqués et signalisés</li>
         <li>Voies de circulation identifiées</li>
         <li>Zones interdites matérialisées (zébras, hachures)</li>
@@ -185,7 +185,7 @@ export default function Content() {
 
       <h3>Parking privé fermé</h3>
       <p>
-        Parking de copropriété sans accès public, parking d&apos;entreprise réservé aux employés : aucune obligation légale de marquage au sol. Mais la responsabilité civile du propriétaire est engagée en cas d&apos;accident. Un parking sans marquage ou un marquage défaillant constitue un &quot;défaut d&apos;aménagement&quot; qui peut être retenu contre le propriétaire.
+        Parking de copropriété sans accès public, parking d&apos;entreprise réservé aux employés : aucune obligation légale de <Link href="/guides/marquage-au-sol-parking-prive/">marquage au sol</Link>. Mais la responsabilité civile du propriétaire est engagée en cas d&apos;accident. Un parking sans marquage ou un marquage défaillant constitue un &quot;défaut d&apos;aménagement&quot; qui peut être retenu contre le propriétaire.
       </p>
 
       <h3>Parking de copropriété avec accès visiteurs</h3>
@@ -240,11 +240,11 @@ export default function Content() {
 
       <h3>Dimensions des lignes</h3>
       <ul>
-        <li><strong>Lignes de délimitation de places</strong> : 5 à 7 centimètres de large</li>
+        <li><strong>Lignes de délimitation de places</strong> : blanches, de largeur 2u selon l&apos;article 118-2 de la 7e partie de l&apos;IISR, soit 10 centimètres avec l&apos;unité courante u = 5 cm</li>
         <li><strong>Lignes de rive (bord de voie)</strong> : 10 à 15 centimètres</li>
-        <li><strong>Bandes de passage piéton</strong> : 50 centimètres</li>
-        <li><strong>Bandes STOP</strong> : 50 centimètres</li>
-        <li><strong>Largeur d&apos;une place standard</strong> : 2,30 mètres minimum (2,50 mètres recommandé)</li>
+        <li><strong>Bandes de passage piéton</strong> : 50 centimètres de large, espacées de 50 à 80 centimètres (article 118 de la 7e partie de l&apos;IISR)</li>
+        <li><strong>Ligne STOP</strong> : continue, 50 centimètres de large (article 113-2 de la 7e partie de l&apos;IISR)</li>
+        <li><strong><Link href="/guides/dimension-place-de-parking-normes/">Largeur d&apos;une place standard</Link></strong> : 2,30 mètres minimum (2,50 mètres recommandé)</li>
         <li><strong>Longueur d&apos;une place standard</strong> : 5 mètres minimum</li>
       </ul>
 
@@ -293,7 +293,7 @@ export default function Content() {
 
       <h3>4. Absence de signalisation PMR</h3>
       <p>
-        L&apos;oubli le plus courant et le plus sanctionné. Les places PMR doivent être identifiées par un panneau vertical ET un marquage au sol (pictogramme + lignes bleues). L&apos;absence de signalisation PMR expose le gestionnaire à une amende et à une mise en demeure.
+        L&apos;oubli le plus courant et le plus sanctionné. Les places PMR doivent être identifiées par un panneau vertical ET un marquage au sol (<Link href="/guides/logo-parking-pictogrammes/">pictogramme</Link> + lignes bleues). L&apos;absence de signalisation PMR expose le gestionnaire à une amende et à une mise en demeure.
       </p>
 
       <h3>5. Signalisation usée non remplacée</h3>

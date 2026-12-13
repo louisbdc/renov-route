@@ -5,7 +5,7 @@ import Link from 'next/link'
 export const meta: Guide = {
   slug: 'nid-de-poule-responsabilite-parking',
   title: 'Nid de poule dans un parking privé : qui est responsable ?',
-  metaTitle: "Nid de poule parking privé : qui est responsable ?",
+  metaTitle: "Nid de poule parking : qui est responsable ?",
   metaDescription: 'Nid de poule dans un parking privé : qui paie les réparations ? Responsabilité du propriétaire, syndic, exploitant. Droits et recours en cas d\'accident.',
   publishDate: '2026-03-04',
   updatedDate: '2026-05-22',
@@ -108,7 +108,7 @@ export default function Content() {
         <li>Être renversé par un véhicule qui fait une embardée pour éviter le nid de poule</li>
       </ul>
       <p>
-        Les indemnisations pour dommages corporels sont sans commune mesure avec les dommages matériels. Une fracture du poignet avec arrêt de travail peut se chiffrer à 5 000 - 15 000 €. Un traumatisme plus grave, bien davantage.
+        Les indemnisations pour dommages corporels sont sans commune mesure avec les dommages matériels. Une fracture du poignet avec arrêt de travail peut se chiffrer à 5 000 - 15 000 €. Un traumatisme plus grave, bien davantage. Et la victime dispose de plus de temps pour agir : 10 ans à compter de la consolidation du dommage corporel (article 2226 du Code civil), contre 5 ans pour un dommage matériel (article 2224).
       </p>
       <p>
         Prenons l'exemple d'un syndic informé de trois nids de poule dans un parking souterrain, qui reporte la réparation au prochain conseil syndical. Si une résidente chute entre-temps, le retard pris malgré le signalement peut être reproché au syndic.
@@ -176,7 +176,7 @@ export default function Content() {
 
       <h3>Étape 3 : Déclarer à votre assureur</h3>
       <p>
-        Transmettez la réclamation à votre assureur (responsabilité civile professionnelle ou multirisque immeuble pour les copropriétés) dans les 5 jours ouvrés. Joignez les éléments collectés aux étapes 1 et 2.
+        Transmettez la réclamation à votre assureur (responsabilité civile professionnelle ou multirisque immeuble pour les copropriétés) dans le délai prévu par votre contrat : l'article L. 113-2 du Code des assurances interdit qu'il soit inférieur à 5 jours ouvrés à compter du moment où vous avez connaissance du sinistre. Joignez les éléments collectés aux étapes 1 et 2.
       </p>
 
       <h3>Étape 4 : Faire réparer le nid de poule</h3>

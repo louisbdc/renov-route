@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Marquage routier et signalisation à Lyon',
-  description: '6 expertises complémentaires : traçage parking, signalisation verticale, résine de sol, réparation de nids de poule, accessoires parking, conseil. 1 000+ projets en Auvergne-Rhône-Alpes depuis 2016.',
+  description: '6 expertises : traçage parking, signalisation verticale, résine de sol, nids de poule, accessoires, conseil. 1 000+ projets en Rhône-Alpes depuis 2016.',
   alternates: {
     canonical: 'https://renov-route.com/competences/',
   },

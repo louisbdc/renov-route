@@ -50,6 +50,7 @@ import { meta as marquageAuSolPisteCyclable } from './marquage-au-sol-piste-cycl
 import { meta as arceauParkingTypesPrix } from './arceau-parking-types-prix'
 import { meta as codeDeLaRouteMarquageAuSol } from './code-de-la-route-marquage-au-sol'
 import { meta as choisirEntrepriseMarquageAuSol } from './choisir-entreprise-marquage-au-sol'
+import { meta as solResineEpoxyPrixTypesPose } from './sol-resine-epoxy-prix-types-pose'
 
 const GUIDES: Guide[] = [
   choisirEntrepriseMarquageAuSol,
@@ -103,6 +104,7 @@ const GUIDES: Guide[] = [
   marquageAuSolPisteCyclable,
   arceauParkingTypesPrix,
   codeDeLaRouteMarquageAuSol,
+  solResineEpoxyPrixTypesPose,
 ]
 
 GUIDES.sort((a, b) => {

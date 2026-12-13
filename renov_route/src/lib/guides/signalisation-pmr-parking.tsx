@@ -5,7 +5,7 @@ import Link from 'next/link'
 export const meta: Guide = {
   slug: 'signalisation-pmr-parking',
   title: 'Signalisation PMR parking : panneaux, marquage au sol et pictogrammes',
-  metaTitle: 'Signalisation PMR parking : panneau B6d, marquage, normes',
+  metaTitle: 'Signalisation PMR parking : B6d et marquage',
   metaDescription: 'Panneau B6d, pictogramme fauteuil roulant, bandes podotactiles : la signalisation PMR obligatoire d’un parking, avec dimensions, marquage et prix.',
   publishDate: '2026-03-04',
   updatedDate: '2026-08-06',
@@ -71,21 +71,21 @@ export default function Content() {
 
       <h3>Le panneau B6d : l&apos;élément central</h3>
       <p>
-        Le panneau B6d est le panneau carré à fond bleu avec le pictogramme fauteuil roulant blanc. C&apos;est l&apos;élément le plus visible et le plus important de la signalisation PMR.
+        Le panneau B6d est le panneau rond à fond bleu, bordé de rouge et barré d&apos;une croix rouge, qui interdit l&apos;arrêt et le stationnement. Complété par le panonceau M6h, qui porte le pictogramme fauteuil roulant, il réserve la place aux titulaires de la carte de stationnement (article 55-3 de la 4e partie de l&apos;IISR). C&apos;est l&apos;élément le plus visible et le plus important de la signalisation PMR.
       </p>
       <p><strong>Spécifications techniques :</strong></p>
       <ul>
-        <li><strong>Format</strong> : carré, 500 x 500 mm (parking) ou 700 x 700 mm (voirie)</li>
+        <li><strong>Format</strong> : disque de 650 mm de diamètre (petite gamme) ou 850 mm (gamme normale), selon l&apos;article 5-3 de la 1re partie de l&apos;IISR</li>
         <li><strong>Fond</strong> : bleu RAL 5005 ou bleu signal</li>
         <li><strong>Pictogramme</strong> : blanc, fauteuil roulant stylisé conforme à la norme ISO 7001</li>
         <li><strong>Matériau</strong> : aluminium avec film rétroréfléchissant classe 1 minimum</li>
-        <li><strong>Hauteur de pose</strong> : bord inférieur à 2,30 m du sol minimum (pour ne pas constituer un obstacle pour les malvoyants)</li>
+        <li><strong>Hauteur de pose</strong> : s&apos;il surplombe un cheminement piéton, l&apos;article 2 de l&apos;arrêté du 20 avril 2017 impose un passage libre d&apos;au moins 2,20 m sous le panneau ; l&apos;article 9 de la 1re partie de l&apos;IISR admet en agglomération une pose jusqu&apos;à 2,30 m</li>
         <li><strong>Position</strong> : face à l&apos;entrée de la place, visible depuis la voie de circulation</li>
       </ul>
 
       <blockquote>
         <p>
-          Prenons l&apos;exemple d&apos;un responsable technique d&apos;hôtel, qui avait fait poser deux panneaux PMR par un artisan local. Lors d&apos;un contrôle de la commission d&apos;accessibilité, l&apos;inspecteur a noté que les panneaux étaient fixés à 1,80 m du sol, donc trop bas. À cette hauteur, ils constituent un obstacle pour les personnes malvoyantes qui utilisent une canne. L&apos;hôtel a dû faire déposer et reposer les deux panneaux à la bonne hauteur. Co&ucirc;t de l&apos;erreur : plusieurs centaines d&apos;euros de main-d&apos;&oelig;uvre suppl&eacute;mentaire, alors que la pose correcte n&apos;aurait rien co&ucirc;t&eacute; de plus.
+          Prenons l&apos;exemple d&apos;un responsable technique d&apos;hôtel, qui avait fait poser deux panneaux PMR par un artisan local. Lors d&apos;un contrôle de la commission d&apos;accessibilité, l&apos;inspecteur a noté que les panneaux étaient fixés à 1,80 m du sol, au-dessus du cheminement, sous les 2,20 m de passage libre qu&apos;exige l&apos;article 2 de l&apos;arrêté du 20 avril 2017. À cette hauteur, ils constituent un obstacle pour les personnes malvoyantes qui utilisent une canne. L&apos;hôtel a dû faire déposer et reposer les deux panneaux à la bonne hauteur. Co&ucirc;t de l&apos;erreur : plusieurs centaines d&apos;euros de main-d&apos;&oelig;uvre suppl&eacute;mentaire, alors que la pose correcte n&apos;aurait rien co&ucirc;t&eacute; de plus.
         </p>
       </blockquote>
 
@@ -93,7 +93,7 @@ export default function Content() {
       <p>En plus du B6d, d&apos;autres panneaux peuvent être nécessaires :</p>
       <ul>
         <li><strong>Panneau directionnel</strong> : flèche indiquant la direction des places PMR, obligatoire lorsque les places ne sont pas visibles depuis l&apos;entrée du parking</li>
-        <li><strong>Panonceau M6h</strong> : panneau complémentaire indiquant &quot;Place réservée aux personnes handicapées&quot;, posé sous le B6d</li>
+        <li><strong>Panonceau M6h</strong> : panonceau portant le pictogramme fauteuil roulant, posé sous le B6d, qui réserve l&apos;emplacement aux titulaires de la carte de stationnement</li>
         <li><strong>Panneau de rappel des sanctions</strong> : indique l&apos;amende de 135 euros pour stationnement abusif sur place PMR (recommandé, non obligatoire)</li>
         <li><strong>Panneau d&apos;entrée de parking</strong> : signale la présence de places PMR à l&apos;entrée du parking</li>
       </ul>
@@ -128,7 +128,7 @@ export default function Content() {
       </p>
       <p><strong>Spécifications techniques :</strong></p>
       <ul>
-        <li><strong>Dimensions</strong> : 1,00 m x 1,20 m minimum (recommandation CERTU : 1,20 m x 1,50 m pour une meilleure visibilité)</li>
+        <li><strong>Dimensions</strong> : 1,00 m x 1,20 m au milieu de la place, ou 0,50 m x 0,60 m (voire 0,25 m x 0,30 m) sur ses limites, selon l&apos;article 118-2 de la 7e partie de l&apos;IISR</li>
         <li><strong>Couleur</strong> : blanc sur fond bleu, ou blanc directement sur l&apos;enrobé</li>
         <li><strong>Position</strong> : au centre de la place, orienté face à l&apos;entrée du véhicule</li>
         <li><strong>Technique</strong> : peinture acrylique certifiée NF EN 1436 ou thermoplastique préformée</li>
@@ -159,7 +159,7 @@ export default function Content() {
       <h3>Les lignes de délimitation</h3>
       <p>Chaque place PMR doit être délimitée par des lignes au sol. Les spécifications :</p>
       <ul>
-        <li><strong>Largeur de ligne</strong> : 5 cm minimum (recommandation : 7 à 10 cm pour une meilleure visibilité)</li>
+        <li><strong>Largeur de ligne</strong> : 2u selon l&apos;article 118-2 de la 7e partie de l&apos;IISR, soit 10 cm avec l&apos;unité courante u = 5 cm</li>
         <li><strong>Couleur</strong> : blanc ou bleu (le bleu est recommandé pour distinguer les places PMR des places standard)</li>
         <li><strong>Continuité</strong> : lignes continues sur tout le périmètre de la place</li>
         <li><strong>Bande latérale</strong> : la bande de circulation de 0,80 m minimum doit être clairement marquée, de préférence par des hachures en diagonale</li>
@@ -171,7 +171,7 @@ export default function Content() {
       <h3>Le marquage du cheminement accessible</h3>
       <p>Le cheminement entre la place PMR et l&apos;entrée de l&apos;établissement doit être signalé :</p>
       <ul>
-        <li><strong>Passage piéton</strong> : bandes blanches de 50 cm de large, espacement de 50 cm</li>
+        <li><strong>Passage piéton</strong> : bandes blanches de 50 cm de large, espacées de 50 à 80 cm (article 118 de la 7e partie de l&apos;IISR)</li>
         <li><strong>Flèches directionnelles</strong> : au sol, indiquant le chemin vers l&apos;entrée</li>
         <li><strong>Marquage de l&apos;abaissement de trottoir</strong> : lignes ou hachures signalant la zone d&apos;abaissement</li>
       </ul>
@@ -190,7 +190,7 @@ export default function Content() {
       </p>
       <ul>
         <li><strong>Abaissements de trottoir</strong> : bande de 40 cm de profondeur sur toute la largeur de l&apos;abaissement</li>
-        <li><strong>Hauts d&apos;escalier</strong> : bande à 50 cm du nez de la première marche</li>
+        <li><strong>Hauts d&apos;escalier</strong> : bande à 50 cm de la première marche, selon l&apos;article 7-1 de l&apos;arrêté du 20 avril 2017</li>
         <li><strong>Quais</strong> : bande en bordure de quai</li>
       </ul>
       <p>
@@ -200,7 +200,7 @@ export default function Content() {
       <h3>Spécifications techniques</h3>
       <ul>
         <li><strong>Profondeur</strong> : 40 cm (8 rangées de plots)</li>
-        <li><strong>Largeur</strong> : égale à la largeur du passage (minimum 1,20 m)</li>
+        <li><strong>Largeur</strong> : égale à la largeur de l&apos;abaissé, dont la partie abaissée mesure au moins 1,20 m selon l&apos;article 1er de l&apos;arrêté du 15 janvier 2007</li>
         <li><strong>Plots</strong> : diamètre 25 mm, hauteur 5 mm, espacement 75 mm entre axes</li>
         <li><strong>Couleur</strong> : contraste visuel avec le sol environnant (blanc ou jaune sur enrobé sombre)</li>
         <li><strong>Matériau</strong> : inox, résine polyuréthane, caoutchouc vulcanisé ou béton</li>
@@ -271,12 +271,14 @@ export default function Content() {
 
       <ul>
         <li>
-          <strong>Bord inférieur du panneau</strong> : minimum 2,30 m
-          au-dessus du sol (passage libre sous le panneau)
+          <strong>Bord inférieur du panneau</strong> : au moins 2,20 m
+          au-dessus du sol s&apos;il surplombe un cheminement piéton (article 2 de
+          l&apos;arrêté du 20 avril 2017)
         </li>
         <li>
-          <strong>Bord inférieur du panonceau</strong> : minimum 1,00 m
-          au-dessus du sol (si pas de passage dessous)
+          <strong>Bord inférieur du panonceau</strong> : 1,00 m
+          au-dessus du sol en principe hors cheminement, hauteur de référence de
+          l&apos;article 9 de la 1re partie de l&apos;IISR
         </li>
         <li>
           <strong>En parking souterrain</strong> : adapter la hauteur à
@@ -374,8 +376,8 @@ export default function Content() {
 
       <ul>
         <li>
-          Pictogramme fauteuil roulant au sol (dimensions minimales : 0,50 x
-          0,60 m)
+          Pictogramme fauteuil roulant au sol (0,50 x 0,60 m sur les limites ou
+          1 x 1,20 m au milieu, selon l&apos;article 118-2 de la 7e partie de l&apos;IISR)
         </li>
         <li>Bandes de délimitation de la place</li>
         <li>
@@ -392,7 +394,8 @@ export default function Content() {
         <Link href="/guides/dimensions-nombre-places-pmr-parking">
           guide des dimensions PMR
         </Link>
-        .
+        . Pour l&apos;ensemble du tracé (places standard, voies, flèches), voyez notre guide du{' '}
+        <Link href="/guides/marquage-au-sol-parking-prive/">marquage de parking privé</Link>.
       </p>
 
       <h2>Erreurs fréquentes de signalisation PMR</h2>
@@ -404,7 +407,7 @@ export default function Content() {
 
       <h3>Erreur 2 : Panneau B6d trop bas</h3>
       <p>
-        Le bord inférieur du panneau doit être à 2,30 m du sol minimum. En dessous, il constitue un obstacle pour les personnes malvoyantes. Cette erreur est la plus fréquente dans les parkings souterrains où la hauteur sous plafond est limitée.
+        Au-dessus d&apos;un cheminement piéton, l&apos;article 2 de l&apos;arrêté du 20 avril 2017 impose un passage libre d&apos;au moins 2,20 m sous le panneau. En dessous, il constitue un obstacle pour les personnes malvoyantes. Cette erreur est la plus fréquente dans les parkings souterrains où la hauteur sous plafond est limitée.
       </p>
 
       <h3>Erreur 3 : Absence de bande latérale marquée</h3>
@@ -520,7 +523,7 @@ export default function Content() {
 
       <h3>Quelle couleur pour le marquage PMR ?</h3>
       <p>
-        Le bleu est recommandé par le CERTU pour distinguer les places PMR des places standard, mais le blanc est également conforme. Le pictogramme fauteuil roulant doit être blanc. Le fond de la place peut être bleu ou rester en enrobé naturel.
+        Selon l&apos;article 118-2 de la 7e partie de l&apos;IISR, seul le pictogramme fauteuil roulant, peint en blanc, est obligatoire. Le fond bleu est facultatif : la place peut rester en enrobé naturel avec des lignes blanches, ou recevoir un fond bleu pour être plus visible.
       </p>
 
       <h3>Faut-il des bandes podotactiles dans un parking de plain-pied ?</h3>
@@ -530,7 +533,7 @@ export default function Content() {
 
       <h3>Le panneau B6d peut-il être fixé au mur au lieu d&apos;être sur poteau ?</h3>
       <p>
-        Oui, à condition de respecter la hauteur minimale de 2,30 m (bord inférieur) et d&apos;être visible depuis la voie de circulation. La fixation murale est courante dans les parkings souterrains.
+        Oui, à condition de laisser 2,20 m de passage libre s&apos;il surplombe un cheminement (article 2 de l&apos;arrêté du 20 avril 2017) et d&apos;être visible depuis la voie de circulation. La fixation murale est courante dans les parkings souterrains.
       </p>
 
       <h3>À quelle fréquence faut-il renouveler le pictogramme PMR au sol ?</h3>
@@ -544,8 +547,8 @@ export default function Content() {
       </p>
       <p>Les points clés :</p>
       <ul>
-        <li><strong>Panneau B6d</strong> : 500 x 500 mm, à 2,30 m du sol minimum, face à l&apos;entrée de la place</li>
-        <li><strong>Pictogramme</strong> : 1,00 m x 1,20 m minimum, conforme ISO 7001, au centre de la place</li>
+        <li><strong>Panneau B6d + panonceau M6h</strong> : disque de 650 ou 850 mm (article 5-3 de la 1re partie de l&apos;IISR), 2,20 m de passage libre au-dessus d&apos;un cheminement, face à l&apos;entrée de la place</li>
+        <li><strong>Pictogramme</strong> : 1,00 m x 1,20 m au centre de la place (article 118-2 de la 7e partie de l&apos;IISR)</li>
         <li><strong>Bande latérale</strong> : 0,80 m minimum, marquée par des hachures</li>
         <li><strong>Bandes podotactiles</strong> : 40 cm de profondeur, à chaque abaissement de trottoir</li>
         <li><strong>Budget</strong> : &agrave; partir de 550 euros par place neuve, &agrave; partir de 250 euros par place &agrave; rafra&icirc;chir</li>

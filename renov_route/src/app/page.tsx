@@ -466,7 +466,8 @@ export default function Home() {
                   Guides pratiques.
                 </h2>
                 <p className="text-slate-500 font-medium">
-                  Conseils d&apos;experts, réglementations et bonnes pratiques pour vos projets.
+                  Conseils d&apos;experts, réglementations et bonnes pratiques pour vos projets, jusqu&apos;à la{' '}
+                  <Link href="/guides/marquage-au-sol-travaux-chantier/" className="underline hover:text-[#0F172A]">signification des marquages de chantier</Link>.
                 </p>
               </div>
               <Link

@@ -49,8 +49,8 @@ export default function Content() {
         Les dimensions sont strictement encadrées :
       </p>
       <ul>
-        <li><strong>Dos d&apos;âne</strong> : longueur de 4 mètres, hauteur maximale de 10 centimètres</li>
-        <li><strong>Plateau surélevé</strong> : longueur variable (2,5 à 4 mètres pour les rampes), hauteur de 10 centimètres, plateau horizontal entre les rampes</li>
+        <li><strong>Dos d&apos;âne</strong> : longueur de 4 mètres, hauteur maximale de 10 centimètres, selon le décret n° 94-447 du 27 mai 1994 et la norme NF P 98-300</li>
+        <li><strong>Trapézoïdal (plateau surélevé)</strong> : plateau horizontal de 2,5 à 4 mètres, hauteur de 10 centimètres, rampants de 7 à 10 % de pente, selon la même norme NF P 98-300</li>
       </ul>
 
       <h3>La norme NF P 98-300</h3>
@@ -74,7 +74,7 @@ export default function Content() {
 
       <h3>Le dos d&apos;âne</h3>
       <p>
-        Le plus courant. C&apos;est une bosse arrondie de 4 mètres de long et 10 centimètres de haut, installée sur toute la largeur de la chaussée.
+        Le plus courant. C&apos;est une bosse arrondie de 4 mètres de long et 10 centimètres de haut au plus, profil défini par la norme NF P 98-300, installée sur toute la largeur de la chaussée.
       </p>
       <p><strong>Avantages :</strong></p>
       <ul>
@@ -290,7 +290,7 @@ export default function Content() {
 
       <h3>3. Poser un ralentisseur sur une voie de circulation rapide</h3>
       <p>
-        Les ralentisseurs sont conçus pour des zones à 30 km/h maximum. Sur une voie où les véhicules roulent à 50 km/h et plus, le ralentisseur crée un danger : freinage d&apos;urgence, perte de contrôle, dégâts mécaniques.
+        Les ralentisseurs sont conçus pour des zones à 30 km/h maximum, et le décret n° 94-447 du 27 mai 1994 limite leur implantation aux agglomérations sur les voies publiques. Sur une voie où les véhicules roulent à 50 km/h et plus, le ralentisseur crée un danger : freinage d&apos;urgence, perte de contrôle, dégâts mécaniques.
       </p>
 
       <h3>4. Négliger l&apos;entretien</h3>

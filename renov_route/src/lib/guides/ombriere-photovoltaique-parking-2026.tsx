@@ -5,7 +5,7 @@ import Link from 'next/link'
 export const meta: Guide = {
   slug: 'ombriere-photovoltaique-parking-2026',
   title: 'Ombrière photovoltaïque parking : obligations 2026 et préparation du sol',
-  metaTitle: 'Ombrière parking : obligations, échéances et sol',
+  metaTitle: 'Ombrière parking : obligations et échéances',
   metaDescription: "Ombrière parking : 50 % de la surface dès 1 500 m², échéances 2026 et 2028, sanction jusqu'à 40 000 € par an et préparation du sol avant la pose.",
   publishDate: '2026-03-04',
   updatedDate: '2026-07-28',
@@ -70,7 +70,7 @@ export default function Content() {
       </table>
 
       <p>
-        <strong>Ce que dit la loi Huwart :</strong> au moins 35% de la moitié couverte doit
+        <strong>Ce que dit la loi Huwart (loi n° 2025-1129 du 26 novembre 2025) :</strong> au moins 35% de la moitié couverte doit
         être constituée d&apos;ombrières photovoltaïques. Le reste peut être assuré par des
         dispositifs végétalisés (arbres, pergolas végétales).
       </p>
@@ -87,8 +87,10 @@ export default function Content() {
 
       <p>
         En Rhône-Alpes, plusieurs centaines de parkings dépassent le seuil de 10 000 m².
-        Les gestionnaires de ces sites doivent agir maintenant pour respecter l&apos;échéance
-        de juillet 2026, soit dans quatre mois.
+        L&apos;échéance du 1er juillet 2026 est passée pour ces sites. L&apos;article 40 de la loi
+        APER, modifié en 2025, ne la reporte au 1er janvier 2028 que si un contrat
+        d&apos;engagement a été signé avant le 30 juin 2026 et un bon de commande avant le
+        31 décembre 2026 : les autres gestionnaires doivent se mettre en conformité sans attendre.
       </p>
 
       <h2>Pourquoi préparer le sol avant l&apos;installation des ombrières ?</h2>
@@ -150,7 +152,7 @@ export default function Content() {
       <ul>
         <li>Retracer l&apos;ensemble des places de stationnement</li>
         <li>Mettre à jour les flèches directionnelles et la signalisation de circulation</li>
-        <li>Vérifier la conformité des <Link href="/guides/dimensions-nombre-places-pmr-parking">places PMR</Link> (3,30 m x 5 m minimum)</li>
+        <li>Vérifier la conformité des <Link href="/guides/dimensions-nombre-places-pmr-parking">places PMR</Link> (3,30 m x 5 m minimum selon l&apos;arrêté du 8 décembre 2014 pour un ERP existant)</li>
         <li>Ajouter le marquage des <strong>places de recharge électrique</strong> (pour les bâtiments non résidentiels de plus de 20 places, au moins un point de recharge, puis un par tranche de 20 places, sauf exceptions)</li>
         <li>Intégrer le marquage vert (RAL 6018) pour les places réservées aux véhicules propres en zone ZFE</li>
       </ul>
@@ -164,8 +166,10 @@ export default function Content() {
       <h3>3. Mise aux normes PMR</h3>
       <p>
         La <Link href="/guides/normes-pmr-parking">réglementation PMR</Link> impose 2% de places
-        adaptées avec des dimensions spécifiques (3,30 m de largeur, passage latéral de 0,80 m).
-        Les sanctions atteignent <strong>45 000 €</strong> pour non-conformité.
+        adaptées avec des dimensions spécifiques (3,30 m de largeur, passage latéral de 0,80 m) :
+        pour un parking existant, ces règles viennent de l&apos;arrêté du 8 décembre 2014. Les
+        sanctions atteignent <strong>45 000 €</strong> pour non-conformité (article L. 183-4 du code
+        de la construction et de l&apos;habitation).
       </p>
       <p>
         Le chantier d&apos;ombrières est l&apos;occasion de vérifier et de corriger la conformité
@@ -247,7 +251,7 @@ export default function Content() {
         Au-delà des ombrières, les autres non-conformités cumulables incluent :
       </p>
       <ul>
-        <li>Places PMR non conformes : jusqu&apos;à <strong>45 000 €</strong></li>
+        <li>Places PMR non conformes : jusqu&apos;à <strong>45 000 €</strong> d&apos;amende (article L. 183-4 du code de la construction et de l&apos;habitation)</li>
       </ul>
       <p> La rénovation préventive permet de traiter ces points en un seul chantier. </p>
 
@@ -361,7 +365,7 @@ export default function Content() {
 
       <h3>Peut-on remplacer les ombrières par des arbres ?</h3>
       <p>
-        Partiellement. La loi Huwart permet de couvrir jusqu&apos;à 65% de la surface requise
+        Partiellement. La loi du 26 novembre 2025, dite loi Huwart, permet de couvrir jusqu&apos;à 65% de la surface requise
         par des dispositifs végétalisés. Mais au moins 35% de la moitié du parking doit être
         couverte par des ombrières intégrant des panneaux photovoltaïques.
       </p>

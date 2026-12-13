@@ -5,7 +5,7 @@ import Link from 'next/link'
 export const meta: Guide = {
   slug: 'renovation-parking-entreprise',
   title: 'Rénovation de parking d\'entreprise : checklist complète et budget',
-  metaTitle: 'Rénovation parking entreprise : checklist et budget',
+  metaTitle: 'Rénovation parking entreprise : checklist',
   metaDescription: "Rénovation de parking d'entreprise : checklist, budget par poste et planning. Marquage, nids de poule, signalisation, équipements. Devis gratuit en 48h.",
   publishDate: '2026-03-04',
   updatedDate: '2026-07-28',
@@ -50,7 +50,7 @@ export default function Content() {
 
       <h3>La conformité réglementaire</h3>
       <p>
-        Les places PMR (Personne à Mobilité Réduite) doivent respecter des <Link href="/guides/dimensions-nombre-places-pmr-parking">dimensions précises</Link> et être signalées par un marquage au sol et un panneau vertical. La signalisation doit être conforme à l'IISR (Instruction Interministérielle sur la Signalisation Routière). Un parking non conforme expose à des amendes pouvant atteindre 225 000 euros pour un ERP (voir notre <Link href="/guides/normes-pmr-parking">guide des normes PMR</Link>).
+        Les places PMR (Personne à Mobilité Réduite) doivent respecter des <Link href="/guides/dimensions-nombre-places-pmr-parking">dimensions précises</Link> (au moins 3,30 m de large et 5 m de long selon l'arrêté du 8 décembre 2014 pour les ERP existants) et être signalées par un marquage au sol et un panneau vertical. La signalisation doit être conforme à l'IISR (Instruction Interministérielle sur la Signalisation Routière). Un parking non conforme expose à des amendes pouvant atteindre 225 000 euros pour un ERP (voir notre <Link href="/guides/normes-pmr-parking">guide des normes PMR</Link>).
       </p>
 
       <h3>Le coût de l'inaction</h3>
@@ -74,8 +74,8 @@ export default function Content() {
         C'est le poste le plus visible et souvent le premier à se dégrader. Vérifiez :
       </p>
       <ul>
-        <li><strong>Les lignes de places</strong> : sont-elles visibles à 10 mètres ? Si vous devez plisser les yeux, elles ne sont plus conformes.</li>
-        <li><strong>Les places PMR</strong> : le pictogramme est-il lisible ? La bande d'accès latérale (0,80 m minimum) est-elle marquée ?</li>
+        <li><strong>Les lignes de places</strong> : sont-elles visibles à 10 mètres ? Si vous devez plisser les yeux, elles ne sont plus conformes. Pour mémoire, l'article 113-2 de la 7e partie de l'IISR leur donne une largeur de 2u, soit 10 cm avec u = 5 cm.</li>
+        <li><strong>Les places PMR</strong> : le pictogramme est-il lisible ? La bande d'accès latérale (0,80 m minimum) est-elle marquée ? Le pictogramme mesure 0,50 × 0,60 m sur les limites ou 1 × 1,20 m au centre de la place (article 118-2 de la 7e partie de l'IISR).</li>
         <li><strong>Les passages piétons</strong> : sont-ils nets et bien positionnés ?</li>
         <li><strong>Les flèches directionnelles</strong> : orientent-elles clairement la circulation ?</li>
         <li><strong>Les zones d'interdiction</strong> : les hachures et zébras sont-ils encore marqués ?</li>
@@ -330,7 +330,7 @@ export default function Content() {
 
       <h3>Erreur 3 : Oublier les places PMR</h3>
       <p>
-        Beaucoup de gestionnaires font retracer leur parking sans vérifier le nombre et les dimensions des places PMR. C'est l'occasion idéale de se mettre en conformité, pour un surcoût minime (à partir de 280 euros par place PMR).
+        Beaucoup de gestionnaires font retracer leur parking sans vérifier le nombre et les dimensions des places PMR. C'est l'occasion idéale de se mettre en conformité, pour un surcoût minime (à partir de 280 euros par place PMR). Dans un ERP existant, l'arrêté du 8 décembre 2014 impose au moins 2 % de places adaptées, arrondi à l'unité supérieure.
       </p>
 
       <h3>Erreur 4 : Ne pas informer les usagers</h3>

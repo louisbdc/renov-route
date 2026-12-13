@@ -130,6 +130,13 @@ export const VARIANTS_O_Z: QuestionVariantsBySlug = {
       'Quel budget pour un passage piéton en résine ou en thermoplastique ?',
       'Quel est le surcoût des bandes podotactiles sur un passage piéton ?',
     ],
+    "Peut-on stationner à moins de 5 mètres d'un passage piéton ?": [
+      'Quelle distance laisser entre une place de parking et un passage piéton ?',
+      'Que dit la loi LOM sur le stationnement avant les passages piétons ?',
+      'Quelle est la réglementation du passage piéton en agglomération ?',
+      'Faut-il supprimer les places situées juste avant un passage piéton ?',
+      'Quelle amende pour une voiture garée juste avant un passage piéton ?',
+    ],
   },
   'peinture-marquage-sol-parking': {
     'Quelle est la meilleure peinture pour un parking extérieur ?': [
@@ -632,10 +639,15 @@ export const VARIANTS_O_Z: QuestionVariantsBySlug = {
     ],
     'Le parking de copropriété doit-il avoir des places PMR ?': [
       'Une copropriété est-elle obligée d’avoir une place handicapée ?',
+      'Combien de places PMR dans le parking d’une résidence neuve ?',
     ],
     'Peut-on imposer un sens de circulation dans le parking ?': [
       'Quelle majorité pour changer le sens de circulation d’un parking de copropriété ?',
       'Comment instaurer un sens unique dans un parking de résidence ?',
+    ],
+    'Combien coûte un retraçage complet du parking ?': [
+      'Quel est le prix du retraçage d’un parking de copropriété ?',
+      'Combien coûte le retraçage de 60 places de parking en résidence ?',
     ],
   },
   'signalisation-parking-reglementation': {
@@ -713,6 +725,40 @@ export const VARIANTS_O_Z: QuestionVariantsBySlug = {
     "L'entrepôt doit-il fermer pendant l'application ?": [
       'Peut-on poser un sol époxy sans arrêter l’activité logistique ?',
       'Combien de temps une zone d’entrepôt reste-t-elle inaccessible pendant la pose ?',
+    ],
+  },
+  'sol-resine-epoxy-prix-types-pose': {
+    "Quel est le prix d'un sol en résine époxy au m² ?": [
+      'Combien coûte une résine époxy pour sol au m² ?',
+      'Quel est le prix au m² d’un sol en résine posé ?',
+      'Combien coûte un sol en résine intérieur ?',
+      'Quel budget prévoir pour couler une résine époxy sur 100 m² ?',
+    ],
+    'Peut-on mettre de la résine époxy sur un sol extérieur ?': [
+      'Quelle résine choisir pour un sol extérieur ?',
+      'La résine époxy résiste-t-elle aux UV en extérieur ?',
+      'Quel revêtement en résine pour une terrasse ou une allée ?',
+      'Pourquoi la résine époxy jaunit-elle au soleil ?',
+    ],
+    'Quelle résine choisir pour un sol de garage ?': [
+      'Résine ou peinture époxy pour un sol de garage ?',
+      'Quel est le meilleur sol en résine pour un garage ?',
+      'Combien coûte un sol de garage en résine époxy ?',
+    ],
+    'Combien de temps dure un sol en résine époxy ?': [
+      'Combien d’années dure un sol en résine époxy ?',
+      'Combien d’années tient une résine époxy autolissante ?',
+      'Comment entretenir un sol en résine époxy pour qu’il dure ?',
+    ],
+    'Combien de temps attendre avant de marcher ou rouler sur une résine époxy ?': [
+      'Quel est le temps de séchage d’une résine époxy de sol ?',
+      'Quand peut-on rouler sur un sol en résine époxy ?',
+      'Combien de temps un local reste-t-il fermé pour une résine époxy ?',
+    ],
+    'Peut-on poser soi-même une résine époxy au sol ?': [
+      'Comment appliquer une résine époxy sur un sol en béton ?',
+      'Faut-il un professionnel pour un sol en résine époxy ?',
+      'Quelles sont les étapes de pose d’une résine époxy de sol ?',
     ],
   },
 }

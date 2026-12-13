@@ -283,6 +283,25 @@ export const VARIANTS_A_D: QuestionVariantsBySlug = {
       "Combien mesurent les bandes d'un passage piéton ?",
       "Quel espacement entre les bandes d'un passage piéton ?",
     ],
+    'Comment est marqué un cédez-le-passage au sol ?': [
+      'Que signifie la ligne en pointillé blanc avant un carrefour ?',
+      'À quoi ressemble le marquage au sol du cédez-le-passage ?',
+      'Que veut dire le triangle blanc peint sur la route ?',
+      'Quelle ligne au sol accompagne le panneau cédez-le-passage ?',
+      'Quelle est la dimension de la ligne de cédez-le-passage ?',
+    ],
+    "Quelle est la largeur de la ligne d'un stop au sol ?": [
+      "Comment est tracée la ligne d'arrêt d'un stop ?",
+      "Où faut-il s'arrêter à un stop marqué au sol ?",
+      'Peut-on tracer une ligne de stop sans panneau ?',
+      'Quelle est la différence entre la ligne du stop et celle du cédez-le-passage ?',
+    ],
+    'Que signifie un carrefour sans marquage au sol ?': [
+      'Qui est prioritaire à un croisement sans panneau ni ligne ?',
+      'Existe-t-il un marquage au sol pour la priorité à droite ?',
+      "Comment reconnaître une priorité à droite quand il n'y a aucun marquage ?",
+      'Que risque-t-on si on ne respecte pas la priorité à droite ?',
+    ],
   },
   'comment-tracer-parking': {
     'Comment tracer un parking étape par étape ?': [

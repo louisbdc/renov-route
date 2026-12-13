@@ -94,7 +94,7 @@ export default function Content() {
       <ul>
         <li>Prix élevé (2 à 4 fois une barrière levante)</li>
         <li>Ouverture lente (10 à 20 secondes)</li>
-        <li>Entretien plus fréquent (rails, moteur, guidage)</li>
+        <li>Entretien plus fréquent (rails, moteur, guidage) : sur un lieu de travail, l&apos;arrêté du 21 décembre 1993 impose d&apos;entretenir et de vérifier un portail automatique au moins tous les 6 mois, interventions consignées dans un livret d&apos;entretien</li>
         <li>Encombrement important</li>
       </ul>
       <p>
@@ -265,14 +265,14 @@ export default function Content() {
 
       <h3>Accessibilité PMR</h3>
       <p>
-        Le système de contrôle d&apos;accès doit être accessible aux personnes à mobilité réduite. L&apos;interphone ou le lecteur de badge doit être installé à une hauteur comprise entre 0,90 et 1,30 mètre. La commande ne doit pas nécessiter de force excessive.
+        Le système de contrôle d&apos;accès doit être accessible aux personnes à mobilité réduite. L&apos;interphone ou le lecteur de badge doit être installé à une hauteur comprise entre 0,90 et 1,30 mètre, la hauteur que l&apos;arrêté du 20 avril 2017 fixe pour les dispositifs de commande et de communication des ERP neufs (article 4). Pour le contrôle d&apos;accès d&apos;un parc de stationnement, son article 3 exige en outre que tout signal lié au fonctionnement soit sonore et visuel. La commande ne doit pas nécessiter de force excessive.
       </p>
 
       <h3>Signalisation</h3>
       <p>
         La barrière doit être signalée par un panneau de{' '}
         <Link href="/competences/signalisation-verticale">signalisation verticale</Link>{' '}
-        (panneau d&apos;accès interdit ou de propriété privée). Un éclairage de la zone est recommandé pour la sécurité nocturne. Consultez notre{' '}
+        (panneau d&apos;accès interdit ou de propriété privée). Un éclairage de la zone est recommandé pour la sécurité nocturne. Sur un lieu de travail, l&apos;arrêté du 21 décembre 1993 va plus loin pour les portails automatiques installés pour le passage des véhicules : 50 lux mesurés au sol dans le volume de débattement, un marquage au sol de cette aire et un feu orange clignotant visible de chaque côté. Consultez notre{' '}
         <Link href="/guides/signalisation-parking-reglementation">guide de la signalisation de parking</Link> pour les détails.
       </p>
 

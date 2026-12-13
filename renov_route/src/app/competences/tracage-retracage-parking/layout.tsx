@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: { absolute: 'Marquage au sol parking : traçage dès 2,50 €/ml' },
   description:
-    "Retraçage de parking : effacement de l'ancien marquage + nouveau tracé avec peintures certifiées NF EN 1436. Places, flèches, PMR, passages piétons dès 2,50€/ml. Devis gratuit en 48h, sans engagement.",
+    "Retraçage de parking : effacement de l'ancien marquage et nouveau tracé en peintures NF EN 1436. Places, flèches, PMR dès 2,50 €/ml. Devis gratuit en 48h.",
   alternates: {
     canonical: 'https://renov-route.com/competences/tracage-retracage-parking/',
   },

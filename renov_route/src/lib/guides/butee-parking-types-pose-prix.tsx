@@ -6,7 +6,7 @@ export const meta: Guide = {
   slug: 'butee-parking-types-pose-prix',
   title: 'Butée de parking : types, pose et guide des prix',
   metaTitle: "Butée de parking : types, pose et prix",
-  metaDescription: 'Butée de parking béton, caoutchouc, acier : comparatif des types avec prix, dimensions et conseils de pose pour parking privé et copropriété.',
+  metaDescription: 'Butée de parking dès 30 € pose incluse en plastique, 35 € en béton, 40 € en caoutchouc, 60 € en acier. Tableau comparatif, distance au mur et pose.',
   publishDate: '2026-03-04',
   updatedDate: '2026-07-28',
   category: 'securite-parking',
@@ -240,7 +240,7 @@ export default function Content() {
 
       <h3>Places PMR : pas de butée</h3>
       <p>
-        Évitez de poser des butées sur les places réservées aux personnes à mobilité réduite. La butée constitue un obstacle au déplacement en fauteuil roulant et gêne l&apos;ouverture complète des portes. Consultez notre{' '}
+        Évitez de poser des butées sur les places réservées aux personnes à mobilité réduite. La butée constitue un obstacle au déplacement en fauteuil roulant et gêne l&apos;ouverture complète des portes. Dans un ERP neuf, l&apos;article 3 de l&apos;arrêté du 20 avril 2017 fixe la place adaptée à 3,30 m x 5 m au minimum et exige qu&apos;un usager en fauteuil roulant puisse la quitter une fois le véhicule garé. Consultez notre{' '}
         <Link href="/guides/dimensions-nombre-places-pmr-parking">guide des dimensions PMR</Link> et notre{' '}
         <Link href="/guides/normes-pmr-parking">guide des normes PMR</Link> pour les détails.
       </p>
@@ -261,7 +261,7 @@ export default function Content() {
 
       <h3>1. Poser des butées sur les places PMR</h3>
       <p>
-        C&apos;est la plus courante. La butée gêne l&apos;accès en fauteuil roulant et l&apos;ouverture des portières. Les places PMR doivent rester libres de tout obstacle au sol.
+        C&apos;est la plus courante. La butée gêne l&apos;accès en fauteuil roulant et l&apos;ouverture des portières. Les places PMR doivent rester libres de tout obstacle au sol : l&apos;arrêté du 20 avril 2017 exige d&apos;ailleurs qu&apos;elles se raccordent au cheminement d&apos;accès sans ressaut de plus de 2 cm.
       </p>
 
       <h3>2. Placer la butée trop près du mur</h3>
@@ -320,7 +320,7 @@ export default function Content() {
 
       <h3>Combien de butées faut-il pour un parking de 50 places ?</h3>
       <p>
-        Comptez 1 butée par place, moins les places PMR (qui ne doivent pas avoir de butées). Pour 50 places dont 3 PMR : 47 butées. Budget indicatif en caoutchouc pose incluse : à partir de 2 500 euros.
+        Comptez 1 butée par place, moins les places PMR (qui ne doivent pas avoir de butées). Pour 50 places dont 3 PMR : 47 butées. Dans un parc d&apos;ERP neuf de 50 places, l&apos;arrêté du 20 avril 2017 impose au moins une place adaptée (2 %, arrondi à l&apos;unité supérieure). Budget indicatif en caoutchouc pose incluse : à partir de 2 500 euros.
       </p>
 
       <h3>Les butées gênent-elles le nettoyage du parking ?</h3>

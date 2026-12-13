@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Réalisations de marquage au sol à Lyon',
-  description: 'Entreprise de marquage au sol à Lyon : photos avant/après de 1 000+ chantiers. Traçage parking, marquage voirie, résine de sol. Carrefour, Lidl, McDonald\'s… Devis gratuit.',
+  description: "Photos avant/après de 1 000+ chantiers de marquage au sol à Lyon : traçage parking, voirie, résine de sol. Carrefour, Lidl, McDonald's… Devis gratuit.",
   alternates: {
     canonical: 'https://renov-route.com/realisations/',
   },

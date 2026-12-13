@@ -5,7 +5,7 @@ import Link from 'next/link'
 export const meta: Guide = {
   slug: 'preparation-sol-avant-resine-epoxy',
   title: 'Préparation du sol avant résine époxy : les 6 étapes',
-  metaTitle: 'Préparation sol avant résine époxy : les 6 étapes clés',
+  metaTitle: 'Préparation sol avant résine époxy : 6 étapes',
   metaDescription: 'Préparation sol avant résine époxy : diagnostic, grenaillage, réparation fissures, primaire. 6 étapes pour une adhérence parfaite et un résultat durable.',
   publishDate: '2026-03-04',
   updatedDate: '2026-07-28',
@@ -61,7 +61,7 @@ export default function Content() {
         Prenons l&apos;exemple d&apos;un responsable maintenance d&apos;un entrepôt logistique de 2 000 m², qui a fait appliquer une résine époxy sur le sol en béton de son entrepôt. Le prestataire a saut&eacute; l&apos;&eacute;tape du grenaillage pour gagner du temps et r&eacute;duire le devis. En 10 mois, la r&eacute;sine se d&eacute;collait par plaques sur 40% de la surface. La reprise (d&eacute;capage + grenaillage + nouvelle r&eacute;sine) a co&ucirc;t&eacute; le double du devis initial. L&apos;&eacute;conomie r&eacute;alis&eacute;e sur la pr&eacute;paration a fini par co&ucirc;ter plusieurs fois son montant en travaux suppl&eacute;mentaires.
       </p>
       <p>
-        Ce guide d&eacute;taille les 6 &eacute;tapes de pr&eacute;paration d&apos;un sol avant application de r&eacute;sine &eacute;poxy.
+        Ce guide d&eacute;taille les 6 &eacute;tapes de pr&eacute;paration d&apos;un sol avant application de r&eacute;sine &eacute;poxy. Pour choisir le syst&egrave;me lui-m&ecirc;me et conna&icirc;tre son prix au m&sup2;, consultez notre guide du <Link href="/guides/sol-resine-epoxy-prix-types-pose/">sol en r&eacute;sine &eacute;poxy</Link>.
       </p>
 
       <h2>&Eacute;tape 1 : Diagnostic du support</h2>
@@ -83,12 +83,12 @@ export default function Content() {
 
       <h3>Test de duret&eacute;</h3>
       <p>
-        Le b&eacute;ton doit avoir une r&eacute;sistance en compression suffisante (25 MPa minimum). Un b&eacute;ton trop tendre (parking ancien, b&eacute;ton de mauvaise qualit&eacute;) ne supporte pas la r&eacute;sine qui se d&eacute;colle avec la couche superficielle du b&eacute;ton.
+        Le b&eacute;ton doit avoir une r&eacute;sistance en compression suffisante (25 MPa minimum, soit au moins la classe C25/30 de la norme NF EN 206, dont la r&eacute;sistance caract&eacute;ristique sur cylindre est de 25 MPa). Un b&eacute;ton trop tendre (parking ancien, b&eacute;ton de mauvaise qualit&eacute;) ne supporte pas la r&eacute;sine qui se d&eacute;colle avec la couche superficielle du b&eacute;ton.
       </p>
 
       <h3>Test d&apos;adh&eacute;rence</h3>
       <p>
-        Un test de traction (pull-off test) mesure l&apos;adh&eacute;rence du support : un plot coll&eacute; sur le sol est arrach&eacute; avec un dynamom&egrave;tre. L&apos;adh&eacute;rence doit &ecirc;tre sup&eacute;rieure &agrave; 1,5 MPa. En dessous, le grenaillage seul ne suffit pas, un renforcement du support est n&eacute;cessaire.
+        Un test de traction (pull-off test) mesure l&apos;adh&eacute;rence du support : un plot coll&eacute; sur le sol est arrach&eacute; avec un dynamom&egrave;tre, selon la m&eacute;thode d&apos;arrachement par traction directe d&eacute;crite par la norme NF EN 1542. L&apos;adh&eacute;rence doit &ecirc;tre sup&eacute;rieure &agrave; 1,5 MPa. En dessous, le grenaillage seul ne suffit pas, un renforcement du support est n&eacute;cessaire.
       </p>
 
       <h3>Inspection visuelle</h3>
@@ -106,7 +106,7 @@ export default function Content() {
       <ul>
         <li><strong>Huiles et graisses</strong> : d&eacute;graissage chimique (produit alcalin), puis rin&ccedil;age haute pression. Les taches d&apos;huile anciennes (&gt; 5 ans) ont impr&eacute;gn&eacute; le b&eacute;ton en profondeur : un d&eacute;graissage par bio-rem&eacute;diation est parfois n&eacute;cessaire (48-72h de traitement)</li>
         <li><strong>Peinture existante</strong> : d&eacute;capage m&eacute;canique (grenaillage, sablage) ou chimique (d&eacute;capant). La peinture existante doit &ecirc;tre int&eacute;gralement retir&eacute;e</li>
-        <li><strong>Laitance</strong> : la couche superficielle friable du b&eacute;ton neuf (&lt; 28 jours) doit &ecirc;tre &eacute;limin&eacute;e par pon&ccedil;age ou grenaillage</li>
+        <li><strong>Laitance</strong> : la couche superficielle friable du b&eacute;ton neuf (moins de 28 jours, l&apos;&acirc;ge auquel la norme NF EN 206 &eacute;value sa r&eacute;sistance caract&eacute;ristique) doit &ecirc;tre &eacute;limin&eacute;e par pon&ccedil;age ou grenaillage</li>
         <li><strong>Poussi&egrave;res</strong> : aspiration industrielle apr&egrave;s chaque op&eacute;ration m&eacute;canique</li>
       </ul>
 
@@ -199,7 +199,7 @@ export default function Content() {
         <li><strong>Primaire de consolidation</strong> : pour les b&eacute;tons poreux ou friables. P&eacute;n&egrave;tre en profondeur et renforce la couche superficielle. Co&ucirc;t : &agrave; partir de 7 euros/m&sup2;</li>
       </ul>
       <p>
-        Le primaire doit &ecirc;tre appliqu&eacute; dans les 4 heures suivant le grenaillage pour &eacute;viter la re-contamination du support (poussi&egrave;re, humidit&eacute;). Consultez notre guide sur les <Link href="/guides/resine-sol-parking-prix-types">r&eacute;sines sol parking</Link> pour les syst&egrave;mes complets.
+        Le primaire doit &ecirc;tre appliqu&eacute; dans les 4 heures suivant le grenaillage pour &eacute;viter la re-contamination du support (poussi&egrave;re, humidit&eacute;). Primaire et r&eacute;sine contiennent des constituants &eacute;poxydiques allergisants, dont l&apos;ecz&eacute;ma figure au <a href="https://www.inrs.fr/publications/bdd/mp/tableau.html?refINRS=RG+51" target="_blank" rel="noopener noreferrer">tableau n° 51 des maladies professionnelles</a> : gants, manches longues et lunettes s&apos;imposent pendant l&apos;application. Consultez notre guide sur les <Link href="/guides/resine-sol-parking-prix-types">r&eacute;sines sol parking</Link> pour les syst&egrave;mes complets.
       </p>
 
       <h2>&Eacute;tape 6 : Contr&ocirc;le avant application de la r&eacute;sine</h2>

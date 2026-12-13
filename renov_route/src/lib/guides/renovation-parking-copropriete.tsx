@@ -5,8 +5,8 @@ import Link from 'next/link'
 export const meta: Guide = {
   slug: 'renovation-parking-copropriete',
   title: 'Marquage au sol parking copropriété : rénovation, vote AG et coûts 2026',
-  metaTitle: 'Marquage au sol parking copropriété : guide complet 2026',
-  metaDescription: 'Marquage au sol et rénovation de parking en copropriété : étapes, vote en AG, budget par poste et délais. Guide complet 2026 par Rénov’Route.',
+  metaTitle: 'Marquage au sol parking copropriété : prix',
+  metaDescription: 'Marquage au sol de parking en copropriété : 5 000 à 25 000 € pour 20 à 50 places, retraçage 3 à 8 €/ml, majorité de vote en AG et tableau par poste.',
   publishDate: '2026-03-04',
   updatedDate: '2026-07-28',
   category: 'renovation-parking',
@@ -28,7 +28,8 @@ export default function Content() {
         chantiers les plus fréquents et les plus structurants pour un syndic. Entre le diagnostic
         initial, le vote en assemblée générale et la réalisation des travaux, chaque étape demande
         une préparation rigoureuse. Ce guide complet 2026 couvre tout le processus de rénovation
-        d&apos;un parking de copropriété : marquage au sol, signalisation, mise aux normes PMR,
+        d&apos;un parking de copropriété :{' '}
+        <Link href="/guides/marquage-au-sol-parking-prive/">marquage au sol</Link>, signalisation, mise aux normes PMR,
         budget et financement.
       </p>
 
@@ -88,13 +89,44 @@ export default function Content() {
       <p>
         Le coût d&apos;une rénovation de parking varie selon l&apos;état initial et l&apos;étendue
         des travaux. Pour un parking de copropriété de taille moyenne (20 à 50 places), comptez
-        entre 5 000 € et 25 000 € selon les prestations retenues.
+        entre 5 000 € et 25 000 € selon les prestations retenues. Hors entretien courant, ces
+        travaux peuvent être financés par le fonds de travaux, que l&apos;article 14-2-1 de la loi du
+        10 juillet 1965 alimente par une cotisation annuelle d&apos;au moins 5 % du budget
+        prévisionnel.
       </p>
       <p>
         Le retraçage seul du marquage représente généralement entre 3 € et 8 € par mètre linéaire.
         Les réparations de sol et la mise aux normes PMR constituent souvent les postes les plus
         importants.
       </p>
+      <div className="overflow-x-auto">
+        <table>
+          <thead>
+            <tr>
+              <th>Poste</th>
+              <th>Repère de prix</th>
+              <th>Vote en AG</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Retraçage seul du marquage au sol</td>
+              <td>3 à 8 € par mètre linéaire</td>
+              <td>Majorité simple (article 24)</td>
+            </tr>
+            <tr>
+              <td>Mise aux normes PMR sans atteinte à la structure</td>
+              <td>Souvent l&apos;un des postes les plus importants</td>
+              <td>Majorité simple (article 24)</td>
+            </tr>
+            <tr>
+              <td>Rénovation complète d&apos;un parking de 20 à 50 places</td>
+              <td>5 000 à 25 000 €</td>
+              <td>Article 24, 25 ou 26 selon l&apos;ampleur</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
 
       <h2>Questions fréquentes</h2>
       <h3>Quelle majorité pour refaire le marquage d&apos;un parking de copropriété ?</h3>

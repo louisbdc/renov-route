@@ -5,7 +5,7 @@ import Link from 'next/link'
 export const meta: Guide = {
   slug: 'marquage-sol-supermarche-grande-surface',
   title: 'Marquage au sol de parking supermarché et grande surface : plan, normes et prix',
-  metaTitle: 'Marquage au sol supermarché : plan, normes et prix',
+  metaTitle: 'Marquage au sol supermarché : normes et prix',
   metaDescription: 'Marquage au sol de supermarché et grande surface : plan de circulation, places PMR, zones livraison, peinture certifiée et prix au m². Devis gratuit.',
   publishDate: '2026-03-04',
   updatedDate: '2026-05-22',
@@ -40,12 +40,12 @@ export default function Content() {
         Un parking de grande surface comprend des zones distinctes avec des exigences de marquage diff&eacute;rentes :
       </p>
       <ul>
-        <li><strong>Zone de stationnement client</strong> : places standards (2,50 m x 5,00 m), num&eacute;rotation optionnelle, lignes blanches de 7 cm</li>
-        <li><strong>Places PMR</strong> : 2% du nombre total de places (minimum), avec pictogramme, surlargeur hachur&eacute;e de 0,80 m et <Link href="/competences/signalisation-verticale">panneau vertical</Link></li>
+        <li><strong>Zone de stationnement client</strong> : places standards (2,50 m x 5,00 m), num&eacute;rotation optionnelle, lignes blanches de 10 cm (l&apos;IISR fixe leur largeur &agrave; 2u, avec u = 5 cm hors routes importantes)</li>
+        <li><strong>Places PMR</strong> : au moins 2 % du nombre total de places, arrondi &agrave; l&apos;unit&eacute; sup&eacute;rieure, de 3,30 m x 5 m minimum, avec une surlongueur de 1,20 m mat&eacute;rialis&eacute;e sur l&apos;all&eacute;e pour les places en &eacute;pi ou en bataille (article 3 de l&apos;arr&ecirc;t&eacute; du 20 avril 2017), pictogramme et <Link href="/competences/signalisation-verticale">panneau vertical</Link></li>
         <li><strong>Zone de retour chariot</strong> : d&eacute;limitation en peinture jaune, souvent pr&egrave;s des entr&eacute;es</li>
         <li><strong>Voies de circulation</strong> : fl&egrave;ches directionnelles, sens unique dans les all&eacute;es &eacute;troites, bandes de guidage</li>
-        <li><strong>Passages pi&eacute;tons</strong> : bandes blanches r&eacute;glementaires devant chaque entr&eacute;e du magasin</li>
-        <li><strong>Zone de livraison</strong> : marquage jaune &quot;LIVRAISON&quot; avec horaires, acc&egrave;s r&eacute;serv&eacute; aux poids lourds</li>
+        <li><strong>Passages pi&eacute;tons</strong> : devant chaque entr&eacute;e du magasin, bandes blanches de 0,50 m de large, espac&eacute;es de 0,50 &agrave; 0,80 m et longues d&apos;au moins 2,50 m en ville (IISR, article 118)</li>
+        <li><strong>Zone de livraison</strong> : ligne jaune de largeur 2u, mot &quot;LIVRAISON&quot; et croix jaune en diagonale (IISR, article 118-2) ; pour une r&eacute;servation p&eacute;riodique sans horaires indiqu&eacute;s, elle vaut les jours ouvrables de 7 h &agrave; 20 h</li>
         <li><strong>Zone drive / click &amp; collect</strong> : places num&eacute;rot&eacute;es, signalisation sp&eacute;cifique</li>
         <li><strong>Places r&eacute;serv&eacute;es</strong> : femmes enceintes, familles, v&eacute;hicules &eacute;lectriques (bornes de recharge)</li>
       </ul>

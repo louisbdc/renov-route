@@ -4,11 +4,11 @@ import Link from 'next/link'
 
 export const meta: Guide = {
   slug: 'passage-pieton-parking-norme',
-  title: 'Passage piéton parking : normes, dimensions et marquage obligatoire',
-  metaTitle: 'Passage piéton parking : normes et marquage',
-  metaDescription: 'Dimensions, couleur, signalisation : les normes du passage piéton en parking privé. Guide pratique avec erreurs fréquentes et obligations légales.',
+  title: 'Passage piéton parking : normes, largeur et cheminement piéton',
+  metaTitle: 'Cheminement piéton parking : largeur, normes',
+  metaDescription: 'Cheminement piéton en parking : largeur du passage piéton (2,50 à 4 m), bandes blanches de 50 cm, bandes podotactiles, signalisation. Dès 350 € par passage.',
   publishDate: '2026-03-04',
-  updatedDate: '2026-05-22',
+  updatedDate: '2026-12-13',
   category: 'securite-parking',
   readingTime: 10,
   excerpt: 'Dimensions, couleur, signalisation verticale, bandes podotactiles : toutes les normes du passage piéton en parking privé et public.',
@@ -19,7 +19,7 @@ export default function Content() {
     <>
       <KeyAnswer question="Quelles sont les normes d'un passage piéton de parking ?">
         <p>
-          Un <strong>passage piéton de parking</strong> se trace en bandes blanches de 50 cm, espacées de 50 cm, sur une largeur courante de 2,50 à 4 m. Le jaune n&apos;a pas de valeur réglementaire. Dans un parking ouvert au public, les bandes d&apos;éveil de vigilance se posent à 50 cm du bord de la chaussée. Comptez dès 350 € par passage.
+          Selon l&apos;article 118 de la 7e partie de l&apos;IISR, un <strong>passage piéton</strong> se trace en bandes blanches de 50 cm de large, espacées de 50 à 80 cm, longues d&apos;au moins 2,50 m en ville. En parking, une largeur de 2,50 à 4 m est courante. Le jaune n&apos;a pas de valeur réglementaire. Comptez dès 350 € par passage.
         </p>
       </KeyAnswer>
 
@@ -45,7 +45,7 @@ export default function Content() {
 
       <h3>L&apos;IISR (7e partie)</h3>
       <p>
-        L&apos;Instruction Interministérielle sur la Signalisation Routière précise les dimensions et les caractéristiques techniques du marquage. Les bandes du passage piéton doivent être blanches, d&apos;une largeur de 50 centimètres, espacées de 50 centimètres, sur une longueur minimale de 2,50 mètres.
+        L&apos;Instruction Interministérielle sur la Signalisation Routière précise les dimensions et les caractéristiques techniques du marquage. Selon son article 118, les bandes du passage piéton sont blanches, parallèles à l&apos;axe de la chaussée, larges de 50 centimètres et espacées de 50 à 80 centimètres, sur une longueur minimale de 2,50 mètres en ville.
       </p>
 
       <h3>La réglementation accessibilité</h3>
@@ -62,19 +62,37 @@ export default function Content() {
         <Link href="/competences/tracage-retracage-parking">Demandez un diagnostic gratuit</Link> par notre équipe technique.
       </p>
 
-      <h2>Dimensions et spécifications techniques du passage piéton</h2>
+      <h2>Dimensions d&apos;un passage piéton : les cotes officielles</h2>
       <p>
-        Les dimensions du passage piéton en parking suivent les recommandations de l&apos;IISR, adaptées au contexte de circulation lente.
+        Les dimensions d&apos;un passage piéton sont fixées par l&apos;article 118 de la 7e partie de l&apos;Instruction interministérielle sur la signalisation routière (IISR). En parking, elles s&apos;appliquent telles quelles sur les voies ouvertes à la circulation publique et servent de référence ailleurs.
       </p>
+      <div className="overflow-x-auto">
+        <table>
+          <thead>
+            <tr>
+              <th>Élément</th>
+              <th>Dimension réglementaire (IISR, art. 118)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Largeur de chaque bande</td><td>0,50 m</td></tr>
+            <tr><td>Espacement entre deux bandes</td><td>0,50 à 0,80 m</td></tr>
+            <tr><td>Longueur des bandes (largeur du passage)</td><td>2,50 m minimum en ville ; 4 à 6 m en rase campagne ou dans les traverses de petites agglomérations</td></tr>
+            <tr><td>Interruption du marquage axial</td><td>0,50 m de part et d&apos;autre du passage</td></tr>
+            <tr><td>Passage sur ralentisseur trapézoïdal</td><td>Bandes prolongées de 0,50 m de part et d&apos;autre du plateau</td></tr>
+            <tr><td>Couleur</td><td>Blanc</td></tr>
+          </tbody>
+        </table>
+      </div>
 
       <h3>Largeur des bandes</h3>
       <ul>
         <li><strong>Largeur de chaque bande</strong> : 50 cm (standard IISR)</li>
-        <li><strong>Espace entre les bandes</strong> : 50 cm (égal à la largeur des bandes)</li>
-        <li><strong>Nombre de bandes</strong> : minimum 5 bandes (soit une largeur totale de 4,50 mètres pour le passage)</li>
+        <li><strong>Espace entre les bandes</strong> : 50 à 80 cm selon l&apos;article 118 de la 7e partie de l&apos;IISR (50 cm, soit la largeur des bandes, est le choix le plus courant)</li>
+        <li><strong>Nombre de bandes</strong> : fonction de la largeur roulable traversée, selon le même article 118 : 3 à 5 bandes pour une chaussée de 4 à 6 m, 5 à 7 bandes pour 6 à 8 m, 6 à 9 bandes pour 8 à 10 m, 8 à 11 bandes pour 10 à 12 m et 9 à 13 bandes pour 12 à 14 m</li>
       </ul>
       <p>
-        En parking, où la vitesse est limitée à 15-30 km/h, une largeur totale de 2,50 à 4 mètres est courante et suffisante.
+        L&apos;article 118 de la 7e partie de l&apos;IISR fixe la longueur des bandes, c&apos;est-à-dire la largeur du passage sur laquelle marchent les piétons, à 2,50 m au minimum en ville. En parking, où la vitesse est limitée à 15-30 km/h, une largeur totale de 2,50 à 4 mètres est courante et suffisante.
       </p>
 
       <h3>Longueur du passage</h3>
@@ -91,6 +109,31 @@ export default function Content() {
       <p>
         Les passages piétons sont <strong>toujours blancs</strong> en France. Pas de jaune, pas de couleur personnalisée. Le blanc est la seule couleur réglementaire pour le marquage des passages piétons, que ce soit en voirie ou en parking. Pour comprendre le code couleur complet, consultez notre{' '}
         <Link href="/guides/marquage-au-sol-signification-couleurs">guide des couleurs de marquage au sol</Link>.
+      </p>
+
+      <h2>Réglementation du passage piéton en agglomération</h2>
+      <p>
+        En agglomération, le passage piéton n&apos;est pas qu&apos;un marquage : le code de la route fixe des obligations aux piétons, aux conducteurs et aux gestionnaires de voirie. Ces règles valent aussi dans un parking ouvert à la circulation publique.
+      </p>
+
+      <h3>Ce que doivent les piétons et les conducteurs</h3>
+      <ul>
+        <li><strong>Piétons</strong> : selon l&apos;article R. 412-37 du code de la route, ils doivent emprunter un passage piéton lorsqu&apos;il en existe un à moins de 50 mètres.</li>
+        <li><strong>Conducteurs</strong> : selon l&apos;article R. 415-11, ils doivent céder le passage, au besoin en s&apos;arrêtant, au piéton qui s&apos;engage ou manifeste clairement l&apos;intention de traverser. L&apos;infraction coûte 6 points sur le permis.</li>
+        <li><strong>Arrêt et stationnement</strong> : l&apos;article R. 417-11 qualifie de très gênant l&apos;arrêt ou le stationnement sur le passage lui-même, ainsi que celui d&apos;un véhicule motorisé sur cinq mètres en amont du passage, dans le sens de la circulation, hors emplacements matérialisés. C&apos;est une contravention de 4e classe.</li>
+      </ul>
+
+      <h3>Dégagement de 5 mètres en amont : l&apos;obligation de la loi LOM</h3>
+      <p>
+        L&apos;article L. 118-5-1 du code de la voirie routière, créé par l&apos;article 52 de la loi n° 2019-1428 du 24 décembre 2019 (loi d&apos;orientation des mobilités), interdit d&apos;aménager un emplacement de stationnement sur la chaussée dans les cinq mètres en amont d&apos;un passage piéton. Seuls les emplacements réservés aux vélos, aux vélos à assistance électrique et aux engins de déplacement personnel y sont admis.
+      </p>
+      <p>
+        Le même article impose de mettre les passages existants en conformité au plus tard le 31 décembre 2026, ou plus tôt lors de travaux d&apos;aménagement, de réhabilitation ou de réfection de la chaussée. Concrètement, la place située juste avant le passage doit être supprimée, neutralisée par des hachures ou transformée en stationnement vélo.
+      </p>
+
+      <h3>La ligne d&apos;effet du passage piéton</h3>
+      <p>
+        L&apos;article 117-4 de la 7e partie de l&apos;IISR autorise une ligne d&apos;effet des passages pour piétons, tracée entre 2 et 5 mètres en amont du passage : une ligne discontinue blanche de 0,15 m de large, qui indique aux conducteurs où s&apos;arrêter pour bien voir les piétons et être vus d&apos;eux.
       </p>
 
       <h2>Types de passages piétons pour parking</h2>
@@ -120,14 +163,15 @@ export default function Content() {
         Prenons l&apos;exemple d&apos;une responsable sécurité de zone commerciale, qui a fait installer des passages piétons surélevés en résine rouge aux deux entrées principales de son parking. Le trafic piéton y est intense (2 000 piétons/jour entre les magasins et le parking). Depuis l&apos;installation, aucun incident piéton n&apos;a été signalé en deux ans. Les véhicules ralentissent systématiquement grâce à l&apos;effet combiné du plateau et du contraste visuel.
       </p>
 
-      <h2>Signalisation complémentaire obligatoire</h2>
+      <h2>Signalisation complémentaire</h2>
       <p>
         Un passage piéton ne se résume pas à des bandes au sol. La signalisation complémentaire est indispensable.
       </p>
 
       <h3>Panneaux de signalisation verticale</h3>
       <p>
-        Chaque passage piéton doit être signalé par un panneau C20a (passage piéton) placé à droite de la chaussée, visible par les conducteurs qui approchent. Dans un parking, un panneau de chaque côté de la voie est recommandé pour les voies à double sens.
+        Selon l&apos;article 118 de la 7e partie de l&apos;IISR, le passage piéton est marqué au sol et, éventuellement, signalé par un panneau. Le panneau C20a (passage piéton), placé à droite de la chaussée, est recommandé lorsque le passage est peu visible. Dans un parking, un panneau de chaque côté de la voie est recommandé pour les voies à double sens. Les autres pictogrammes, dont le symbole parking, sont détaillés dans notre guide du{' '}
+        <Link href="/guides/logo-parking-pictogrammes/">logo parking et des pictogrammes</Link>.
       </p>
       <p>
         Pour la{' '}
@@ -256,7 +300,7 @@ export default function Content() {
 
       <h3>Quelle est la largeur réglementaire d&apos;un passage piéton ?</h3>
       <p>
-        Les bandes doivent mesurer 50 centimètres de large, espacées de 50 centimètres. La largeur totale du passage dépend du nombre de bandes (minimum 2,50 mètres). En parking, une largeur de 2,50 à 4 mètres est courante.
+        Selon l&apos;article 118 de la 7e partie de l&apos;IISR, les bandes mesurent 50 centimètres de large, espacées de 50 à 80 centimètres, et leur longueur, qui donne la largeur du passage, atteint au moins 2,50 mètres en ville. En parking, une largeur de 2,50 à 4 mètres est courante.
       </p>
 
       <h3>Peut-on utiliser du jaune pour un passage piéton en parking ?</h3>
@@ -272,6 +316,11 @@ export default function Content() {
       <h3>Combien coûte le marquage d&apos;un passage piéton ?</h3>
       <p>
         Comptez &agrave; partir de 350 euros par passage pi&eacute;ton en peinture acrylique (marquage + panneau). En thermoplastique ou r&eacute;sine, le co&ucirc;t monte &agrave; partir de 800 euros. L&apos;ajout de bandes podotactiles repr&eacute;sente &agrave; partir de 200 euros suppl&eacute;mentaires par passage.
+      </p>
+
+      <h3>Peut-on stationner à moins de 5 mètres d&apos;un passage piéton ?</h3>
+      <p>
+        Non pour un véhicule motorisé. L&apos;article R. 417-11 du code de la route qualifie de très gênant le stationnement sur cinq mètres en amont d&apos;un passage piéton, hors emplacements matérialisés : c&apos;est une contravention de 4e classe. L&apos;article L. 118-5-1 du code de la voirie routière, issu de la loi LOM de 2019, interdit d&apos;y aménager des places, sauf pour les vélos et engins de déplacement personnel, avec une mise en conformité exigée au plus tard le 31 décembre 2026.
       </p>
 
       <h2>Protéger les piétons, protéger votre responsabilité</h2>

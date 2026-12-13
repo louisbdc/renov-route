@@ -5,7 +5,7 @@ import Link from 'next/link'
 export const meta: Guide = {
   slug: 'rampe-pour-pmr-normes-types',
   title: 'Rampe pour PMR : le guide complet pour être en conformité',
-  metaTitle: 'Rampe PMR : pente de 5 %, 8 % ou 10 % selon la longueur',
+  metaTitle: 'Rampe PMR : pente maximale 5 %, 8 % ou 10 %',
   metaDescription: 'Une rampe PMR a une pente de 5 % maximum, tolérée à 8 % sur 2 m et à 10 % sur 0,50 m. Paliers de repos, types de rampes et prix constatés.',
   publishDate: '2026-03-31',
   updatedDate: '2026-08-08',
@@ -110,10 +110,10 @@ export default function Content() {
 
       <h3>Les dimensions obligatoires</h3>
       <ul>
-        <li><strong>Largeur minimale :</strong> 1,40 m libre de tout obstacle, ponctuellement 1,20 m sur une faible longueur</li>
-        <li><strong>Palier de repos :</strong> tous les 10 m lorsque la pente atteint 4 %</li>
+        <li><strong>Largeur minimale :</strong> 1,40 m libre de tout obstacle, ponctuellement 1,20 m sur une faible longueur (article 2 de l&apos;arrêté du 20 avril 2017)</li>
+        <li><strong>Palier de repos :</strong> tous les 10 m lorsque la pente atteint 4 % (même article 2), avec une dimension minimale de 1,20 m x 1,40 m fixée par l&apos;annexe 2 de l&apos;arrêté</li>
         <li><strong>Palier en haut et en bas :</strong> obligatoire pour chaque plan incliné, quelle que soit sa longueur</li>
-        <li><strong>Dévers latéral :</strong> 2% maximum pour l&apos;écoulement des eaux</li>
+        <li><strong>Dévers latéral :</strong> 2% maximum pour l&apos;écoulement des eaux, selon l&apos;article 2 de l&apos;arrêté du 20 avril 2017</li>
       </ul>
 
       <h3>Les équipements complémentaires</h3>
@@ -126,7 +126,7 @@ export default function Content() {
         <li><strong>Bande d&apos;éveil de vigilance</strong> en haut de la rampe (bande podo-tactile)</li>
         <li><strong>Contraste visuel</strong> entre la rampe et son environnement</li>
         <li><strong>Revêtement antidérapant</strong> en toutes conditions météorologiques</li>
-        <li><strong>Éclairage</strong> minimum de 20 lux au sol</li>
+        <li><strong>Éclairage</strong> minimum de 20 lux au sol sur un cheminement extérieur, selon l&apos;article 14 de l&apos;arrêté du 20 avril 2017</li>
       </ul>
       <p>
         <strong>Besoin d&apos;un diagnostic accessibilité ?</strong> Notre équipe <Link href="/competences/conseil-expertise">conseil et expertise</Link> évalue votre site et identifie les travaux nécessaires. Diagnostic gratuit sur site.
@@ -249,8 +249,8 @@ export default function Content() {
       </p>
       <ol>
         <li><strong>Pente trop raide.</strong> C&apos;est l&apos;erreur numéro un. Une rampe à 15% est inutilisable en fauteuil roulant. Respectez les 5-8-10% réglementaires.</li>
-        <li><strong>Absence de palier de repos.</strong> Dès 4 % de pente, un palier de repos est obligatoire tous les 10 m. Sans lui, la rampe est non conforme.</li>
-        <li><strong>Protection contre les chutes oubliée.</strong> Un dispositif est requis lorsque le cheminement longe, à moins de 0,90 m, une rupture de niveau de plus de 0,25 m.</li>
+        <li><strong>Absence de palier de repos.</strong> Dès 4 % de pente, l&apos;article 2 de l&apos;arrêté du 20 avril 2017 impose un palier de repos tous les 10 m. Sans lui, la rampe est non conforme.</li>
+        <li><strong>Protection contre les chutes oubliée.</strong> L&apos;article 2 de l&apos;arrêté du 20 avril 2017 exige un dispositif de protection lorsque le cheminement longe, à moins de 0,90 m, une rupture de niveau de plus de 0,25 m.</li>
         <li><strong>Rampe amovible par défaut.</strong> Beaucoup de commerçants installent une rampe amovible &quot;par facilité&quot;. Elle n&apos;est acceptée que si une rampe fixe est techniquement impossible, et elle doit être signalée par un bouton d&apos;appel.</li>
         <li><strong>Oublier le cheminement complet.</strong> La rampe ne sert à rien si le parking n&apos;a pas de places PMR conformes ou si le cheminement entre le parking et l&apos;entrée n&apos;est pas accessible. L&apos;accessibilité se pense de bout en bout, du stationnement à l&apos;accueil.</li>
       </ol>
@@ -299,7 +299,7 @@ export default function Content() {
       </p>
       <p>L&apos;accessibilité d&apos;un parking comprend :</p>
       <ul>
-        <li><strong>Places PMR conformes</strong> : 2% des places (minimum 1), dimensions 3,30 m x 5 m, marquage au sol et <Link href="/competences/signalisation-verticale">signalisation verticale</Link> (panneau PMR)</li>
+        <li><strong>Places PMR conformes</strong> : 2% des places arrondis à l&apos;unité supérieure, dimensions 3,30 m x 5 m (article 3 de l&apos;arrêté du 20 avril 2017), marquage au sol et <Link href="/competences/signalisation-verticale">signalisation verticale</Link> (panneau PMR)</li>
         <li><strong>Cheminement accessible</strong> : du stationnement à l&apos;entrée, sans obstacle, avec un revêtement stable et non meuble</li>
         <li><strong>Bande de guidage</strong> : bande podo-tactile pour les personnes malvoyantes</li>
         <li><strong>Rampe d&apos;accès</strong> : si dénivelé entre le parking et l&apos;entrée</li>
@@ -327,7 +327,7 @@ export default function Content() {
 
       <h3>Quelle pente maximale pour une rampe PMR ?</h3>
       <p>
-        5 % maximum, avec une tolérance à 8 % sur 2 m de long et à 10 % sur 0,50 m de long, pour un ERP neuf.
+        5 % maximum, avec une tolérance à 8 % sur 2 m de long et à 10 % sur 0,50 m de long, pour un ERP neuf, selon l&apos;article 2 de l&apos;arrêté du 20 avril 2017.
       </p>
 
       <h3>Une rampe amovible est-elle suffisante ?</h3>
@@ -342,7 +342,7 @@ export default function Content() {
 
       <h3>Quelle est la largeur minimale d&apos;une rampe PMR ?</h3>
       <p>
-        1,40 m libre de tout obstacle pour un cheminement extérieur d&apos;ERP neuf, avec un rétrécissement ponctuel possible à 1,20 m.
+        1,40 m libre de tout obstacle pour un cheminement extérieur d&apos;ERP neuf, avec un rétrécissement ponctuel possible à 1,20 m (article 2 de l&apos;arrêté du 20 avril 2017).
       </p>
 
       <h3>Rampe handicapé ou rampe PMR : quelle différence ?</h3>

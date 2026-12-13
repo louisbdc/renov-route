@@ -5,7 +5,7 @@ import Link from 'next/link'
 export const meta: Guide = {
   slug: 'normes-pmr-parking',
   title: 'Normes PMR parking 2026 : dimensions, nombre de places et mise en conformité',
-  metaTitle: "Normes PMR parking : obligations, places et sanctions",
+  metaTitle: "Normes PMR parking : obligations et sanctions",
   metaDescription: "Combien de places PMR prévoir ? 2 % du total, arrondi à l’entier supérieur. Dimensions, marquage, signalisation et étapes de mise en conformité.",
   publishDate: '2026-03-04',
   updatedDate: '2026-08-06',
@@ -42,8 +42,10 @@ export default function Content() {
       <h2>Combien de places PMR sont obligatoires dans un parking ?</h2>
       <p>
         La règle de base est simple : <strong>2% du nombre total de places</strong>, avec un
-        minimum d&apos;une place PMR. Ce ratio s&apos;applique à tous les parkings liés à un
-        ERP ou à un bâtiment d&apos;habitation collectif.
+        minimum d&apos;une place PMR. Ce ratio, fixé par l&apos;article 3 de l&apos;arrêté du 20 avril 2017,
+        s&apos;applique aux parkings des ERP. Pour un bâtiment d&apos;habitation collectif neuf,
+        l&apos;arrêté du 24 décembre 2015 porte le minimum à 5 % des places des occupants et 5 % des
+        places des visiteurs.
       </p>
 
       <table>
@@ -82,7 +84,7 @@ export default function Content() {
         le Code du travail impose des places adaptées pour les travailleurs handicapés.
       </p>
       <p>
-        Prenons l&apos;exemple d&apos;un centre commercial de 350 places qui ne compte que 5 places PMR. La règle des 2 % en impose 7 : il doit donc en créer 2 de plus, un coût limité au regard de l&apos;amende encourue.
+        Prenons l&apos;exemple d&apos;un centre commercial de 350 places qui ne compte que 5 places PMR. La règle des 2 % de l&apos;arrêté du 20 avril 2017 en impose 7 : il doit donc en créer 2 de plus, un coût limité au regard de l&apos;amende encourue.
       </p>
       <p>
         Vous n&apos;êtes pas certain du nombre de places PMR nécessaires dans votre parking ?
@@ -127,20 +129,20 @@ export default function Content() {
       <h3>Place PMR en bataille (longitudinale)</h3>
       <p>Pour les places en bataille le long d&apos;une voie de circulation, la réglementation impose :</p>
       <ul>
-        <li><strong>Largeur :</strong> 3,30 m (dont 0,80 m de bande de transfert)</li>
-        <li><strong>Longueur :</strong> identique aux places standards du parking</li>
+        <li><strong>Largeur :</strong> 3,30 m minimum selon l&apos;article 3 de l&apos;arrêté du 20 avril 2017 (on y prévoit en pratique 0,80 m de bande de transfert)</li>
+        <li><strong>Longueur :</strong> 5 m minimum, plus une surlongueur de 1,20 m matérialisée sur la voie de circulation, selon le même article 3</li>
       </ul>
 
       <h3>Pente et dévers</h3>
       <p>Le sol de la place PMR et de son cheminement vers l&apos;entrée du bâtiment doit respecter :</p>
       <ul>
-        <li><strong>Pente longitudinale :</strong> 2% maximum</li>
-        <li><strong>Dévers :</strong> 2% maximum</li>
-        <li><strong>Ressaut :</strong> 2 cm maximum (4 cm avec bord arrondi ou chanfreiné)</li>
+        <li><strong>Pente longitudinale :</strong> 2% maximum, la place étant horizontale au dévers près (article 3 de l&apos;arrêté du 20 avril 2017)</li>
+        <li><strong>Dévers :</strong> 2% maximum (articles 2 et 3 du même arrêté)</li>
+        <li><strong>Ressaut :</strong> 2 cm maximum, à bord arrondi ou chanfreiné, porté à 4 cm si le chanfrein ne dépasse pas 33 % de pente (article 2 du même arrêté)</li>
       </ul>
 
       <p>
-        Prenons l&apos;exemple d&apos;un hôtel-restaurant qui fait tracer 3 places PMR de 2,50 m de large, soit la largeur d&apos;une place standard. Ces places ne sont pas conformes : il faut reprendre le marquage pour les repositionner à 3,30 m, ce qui coûte bien plus qu&apos;un tracé correct dès le départ.
+        Prenons l&apos;exemple d&apos;un hôtel-restaurant qui fait tracer 3 places PMR de 2,50 m de large, soit la <Link href="/guides/dimension-place-de-parking-normes/">largeur d&apos;une place standard</Link>. Ces places ne sont pas conformes : il faut reprendre le marquage pour les repositionner à 3,30 m, ce qui coûte bien plus qu&apos;un tracé correct dès le départ.
       </p>
 
       <h2>Marquage au sol PMR : les règles à respecter</h2>
@@ -150,11 +152,11 @@ export default function Content() {
       </p>
 
       <h3>Le pictogramme au sol</h3>
-      <p>Le symbole international d&apos;accessibilité (personne en fauteuil roulant) doit être peint :</p>
+      <p>Le <Link href="/guides/logo-parking-pictogrammes/">symbole international d&apos;accessibilité</Link> (personne en fauteuil roulant) doit être peint :</p>
       <ul>
         <li><strong>Au sol</strong>, au centre de la place ou à l&apos;entrée de celle-ci</li>
-        <li><strong>En blanc</strong> sur fond bleu, ou en bleu sur le revêtement</li>
-        <li><strong>Dimensions recommandées :</strong> 0,50 m x 0,60 m minimum (pour une bonne lisibilité, nous recommandons 1,00 m x 1,20 m)</li>
+        <li><strong>En blanc</strong>, comme le prévoit l&apos;IISR, avec un fond bleu facultatif</li>
+        <li><strong>Dimensions :</strong> selon l&apos;article 118-2 de la 7e partie de l&apos;IISR, 0,50 m x 0,60 m (ou 0,25 m x 0,30 m) sur les limites de la place, 1,00 m x 1,20 m au milieu de la place</li>
       </ul>
 
       <h3>La bande de transfert</h3>
@@ -178,13 +180,14 @@ export default function Content() {
         Pour un{' '}
         <Link href="/competences/tracage-retracage-parking">traçage de parking</Link>{' '}
         conforme aux normes PMR, nous utilisons des peintures certifiées NF EN 1436 qui
-        garantissent la durabilité et la visibilité du marquage.
+        garantissent la durabilité et la visibilité du marquage. À ne pas confondre avec la{' '}
+        <Link href="/guides/place-bleu-parking-zone-bleue/">place bleue de parking</Link>, à durée limitée et ouverte à tous les véhicules.
       </p>
 
       <h3>Le raccordement au cheminement accessible</h3>
       <p>La place PMR doit être reliée à l&apos;entrée du bâtiment par un cheminement accessible :</p>
       <ul>
-        <li>Largeur minimale : 1,40 m (1,20 m en cas de rétrécissement ponctuel)</li>
+        <li>Largeur minimale : 1,40 m (1,20 m en cas de rétrécissement ponctuel), selon l&apos;article 2 de l&apos;arrêté du 20 avril 2017</li>
         <li>Sans marche ni obstacle</li>
         <li>Guidage podotactile si nécessaire</li>
         <li>Abaissement de trottoir (bateau) si bordure de trottoir</li>
@@ -322,7 +325,7 @@ export default function Content() {
 
       <blockquote>
         <p>
-          Prenons l&apos;exemple d&apos;un supermarché de 120 places avec seulement 2 places PMR, alors que la règle des 2 % en impose 3. Si les pictogrammes sont à peine visibles et qu&apos;un poteau gêne le cheminement vers l&apos;entrée, la mise en conformité porte à la fois sur le nombre de places, le marquage, les panneaux et le cheminement.
+          Prenons l&apos;exemple d&apos;un supermarché de 120 places avec seulement 2 places PMR, alors que la règle des 2 % de l&apos;arrêté du 20 avril 2017 en impose 3. Si les pictogrammes sont à peine visibles et qu&apos;un poteau gêne le cheminement vers l&apos;entrée, la mise en conformité porte à la fois sur le nombre de places, le marquage, les panneaux et le cheminement.
         </p>
       </blockquote>
 
@@ -462,7 +465,7 @@ export default function Content() {
 
       <h3>Peut-on verbaliser sur une place PMR dans un parking privé ?</h3>
       <p>
-        Oui. Le stationnement abusif sur une place PMR est passible d&apos;une amende de 135 € (4e classe), y compris dans les parkings privés
+        Oui. L&apos;article R. 417-11 du code de la route classe le stationnement sur une place PMR comme très gênant : amende de 135 € (4e classe), y compris dans les parkings privés
         ouverts à la circulation publique (centres commerciaux, supermarchés, hôpitaux).
       </p>
 

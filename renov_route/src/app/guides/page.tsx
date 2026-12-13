@@ -53,7 +53,9 @@ export default function GuidesPage() {
               Un projet de <span className="text-[#FACC15]">parking ?</span>
             </h2>
             <p className="text-slate-300 text-lg mb-10 leading-relaxed font-medium">
-              Contactez-nous pour un diagnostic gratuit et un devis personnalisé.
+              Contactez-nous pour un{' '}
+              <Link href="/competences/conseil-expertise/" className="text-[#FACC15] underline">audit de parking</Link>{' '}
+              gratuit et un devis personnalisé.
             </p>
             <Link
               href="/devis"

@@ -6,9 +6,9 @@ export const meta: Guide = {
   slug: 'choisir-entreprise-marquage-au-sol',
   title:
     'Comment choisir son entreprise de marquage au sol : 7 critères essentiels',
-  metaTitle: "Choisir son entreprise de marquage au sol",
+  metaTitle: "Entreprise de marquage au sol : 7 critères",
   metaDescription:
-    "Comment choisir son entreprise de marquage au sol ? 7 critères essentiels : certifications, références, garanties, réactivité. Guide pratique pour décider.",
+    "Entreprise de marquage au sol : 7 critères pour bien choisir (NF EN 1436, références, garantie 2 ans, coût sur 5 ans) et checklist des questions à poser.",
   publishDate: '2026-04-27',
   updatedDate: '2026-08-06',
   category: 'marquage-parking',
@@ -215,7 +215,7 @@ export default function Content() {
           <Link href="/guides/normes-pmr-parking/">
             places PMR obligatoires
           </Link>
-          , dimensions réglementaires (3,30 m × 5 m minimum), pictogrammes,
+          , dimensions réglementaires (3,30 m × 5 m minimum selon l&apos;arrêté du 20 avril 2017), pictogrammes,
           bandes de guidage
         </li>
         <li>
@@ -259,7 +259,9 @@ export default function Content() {
       <p>
         Si le prestataire n&apos;a pas la réponse immédiate, il manque de
         compétence réglementaire. Un professionnel du marquage connaît le
-        calcul : 2 % du nombre total de places, avec un minimum de 1 place.
+        calcul fixé par l&apos;arrêté du 20 avril 2017 : 2 % du nombre total de
+        places destinées au public, arrondi à l&apos;unité supérieure, soit au
+        minimum 1 place.
       </p>
 
       <h2>Critère 4 : le processus d&apos;intervention</h2>
@@ -433,7 +435,9 @@ export default function Content() {
 
       <p>
         Le vrai coût d&apos;un marquage au sol se calcule sur 5 ans, pas sur
-        un seul chantier.
+        un seul chantier. Si le marquage s&apos;inscrit dans des travaux plus larges,
+        voyez le{' '}
+        <Link href="/guides/cout-renovation-parking/">coût de rénovation d&apos;un parking</Link>.
       </p>
 
       <p>
@@ -586,7 +590,7 @@ export default function Content() {
 
       <h3>Quelle garantie exiger d&apos;une entreprise de marquage au sol ?</h3>
       <p>
-        Exigez une garantie écrite d&apos;au moins 2 ans sur les travaux, couvrant l&apos;adhérence, la résistance et la conformité, ainsi qu&apos;une attestation d&apos;assurance RC professionnelle. La garantie décennale ne concerne, le cas échéant, que les ouvrages structurels comme la résine de sol.
+        Exigez une garantie écrite d&apos;au moins 2 ans sur les travaux, couvrant l&apos;adhérence, la résistance et la conformité, ainsi qu&apos;une attestation d&apos;assurance RC professionnelle. La garantie décennale de l&apos;article 1792 du code civil ne concerne, le cas échéant, que les ouvrages structurels comme la résine de sol.
       </p>
 
       <h2>Conclusion : ne choisissez pas au hasard</h2>

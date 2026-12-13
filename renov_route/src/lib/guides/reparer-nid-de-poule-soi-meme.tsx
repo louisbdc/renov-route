@@ -5,7 +5,7 @@ import Link from 'next/link'
 export const meta: Guide = {
   slug: 'reparer-nid-de-poule-soi-meme',
   title: 'Réparer un nid de poule soi-même : est-ce possible ?',
-  metaTitle: 'Réparer un nid de poule soi-même : possible ou pas ?',
+  metaTitle: 'Réparer un nid de poule soi-même : possible ?',
   metaDescription: 'Réparer un nid de poule soi-même : enrobé à froid, résine, outils nécessaires. Quand le DIY fonctionne et quand il faut un professionnel. Guide pratique.',
   publishDate: '2026-03-04',
   updatedDate: '2026-05-22',
@@ -27,7 +27,7 @@ export const meta: Guide = {
       },
       {
         name: "Appliquer l'émulsion de collage",
-        text: "Badigeonner le fond et les bords du trou avec une émulsion de collage. Sans elle, le risque de décollement augmente de 50%.",
+        text: "Badigeonner le fond et les bords du trou avec une émulsion de collage. Sans elle, l'enrobé adhère mal et risque de se décoller au premier gel.",
       },
       {
         name: 'Remplir par couches',
@@ -110,7 +110,7 @@ export default function Content() {
       <ol>
         <li><strong>Nettoyer le trou</strong> : retirer tous les d&eacute;bris, graviers, terre et v&eacute;g&eacute;tation. Brosser les bords avec la brosse m&eacute;tallique</li>
         <li><strong>S&eacute;cher</strong> : le trou doit &ecirc;tre compl&egrave;tement sec. Reporter l&apos;intervention s&apos;il a plu dans les 24 derni&egrave;res heures</li>
-        <li><strong>Appliquer l&apos;&eacute;mulsion de collage</strong> : badigeonner le fond et les bords du trou. L&apos;&eacute;mulsion am&eacute;liore l&apos;adh&eacute;rence de l&apos;enrob&eacute; (sans elle, le risque de d&eacute;collement augmente de 50%)</li>
+        <li><strong>Appliquer l&apos;&eacute;mulsion de collage</strong> : badigeonner le fond et les bords du trou. L&apos;&eacute;mulsion am&eacute;liore l&apos;adh&eacute;rence de l&apos;enrob&eacute; ; sans elle, il risque de se d&eacute;coller au premier gel</li>
         <li><strong>Remplir par couches</strong> : verser l&apos;enrob&eacute; &agrave; froid en couches de 3-4 cm maximum. Chaque couche doit &ecirc;tre compact&eacute;e avant d&apos;ajouter la suivante</li>
         <li><strong>Compacter</strong> : utiliser la dame de compactage ou la plaque vibrante. L&apos;enrob&eacute; doit d&eacute;passer de 1-2 cm au-dessus du niveau du sol (il se tassera sous le trafic)</li>
         <li><strong>Laisser durcir</strong> : circulation l&eacute;g&egrave;re possible apr&egrave;s 1 heure, trafic normal apr&egrave;s 24 heures</li>
@@ -197,7 +197,7 @@ export default function Content() {
 
       <h3>L&apos;enrob&eacute; &agrave; froid en sac est-il efficace ?</h3>
       <p>
-        Oui, pour des r&eacute;parations temporaires de petits nids de poule (&lt; 30 cm) sur des parkings &agrave; faible trafic. Non, pour des r&eacute;parations durables ou des zones &agrave; fort trafic. L&apos;enrob&eacute; &agrave; froid en sac n&apos;a pas la densit&eacute; ni l&apos;adh&eacute;rence d&apos;un enrob&eacute; &agrave; chaud ou d&apos;une r&eacute;sine professionnelle.
+        Oui, pour des r&eacute;parations temporaires de petits nids de poule (&lt; 30 cm) sur des parkings &agrave; faible trafic. Non, pour des r&eacute;parations durables ou des zones &agrave; fort trafic. L&apos;enrob&eacute; &agrave; froid en sac n&apos;a pas la densit&eacute; ni l&apos;adh&eacute;rence d&apos;un enrob&eacute; &agrave; chaud (b&eacute;ton bitumineux fabriqu&eacute; en centrale, sp&eacute;cifi&eacute; par la norme NF EN 13108-1) ou d&apos;une r&eacute;sine professionnelle.
       </p>
 
       <h3>Peut-on utiliser du b&eacute;ton pour reboucher un nid de poule ?</h3>

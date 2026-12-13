@@ -5,10 +5,10 @@ import Link from 'next/link'
 export const meta: Guide = {
   slug: 'marquage-au-sol-signification-couleurs',
   title: 'Marquage au sol signification : le guide complet des couleurs, lignes et symboles',
-  metaTitle: "Marquage au sol : signification des couleurs et des lignes",
-  metaDescription: "Blanc, jaune, bleu, vert : que signifie chaque couleur, ligne et pictogramme du marquage au sol ? Tableau récapitulatif, erreurs fréquentes et sanctions.",
+  metaTitle: "Marquage au sol : signification des couleurs",
+  metaDescription: "Marquage au sol : signification du blanc, du jaune (ligne jaune, zigzag le long du trottoir), du bleu et du vert. Tableau récapitulatif et sanctions.",
   publishDate: '2026-03-31',
-  updatedDate: '2026-08-06',
+  updatedDate: '2026-12-13',
   category: 'marquage-parking',
   readingTime: 12,
   excerpt: 'Signification du marquage au sol couleur par couleur : blanc pour la circulation, jaune pour les interdictions, bleu pour le stationnement réglementé. Tableau récapitulatif, sanctions et règles parking.',
@@ -41,7 +41,7 @@ export default function Content() {
 
       <h2>Le code couleur du marquage au sol</h2>
       <p>
-        La <strong>couleur marquage au sol</strong> est le premier niveau de lecture de la signalisation horizontale. Chaque couleur correspond à une catégorie de message codifiée par l&apos;Instruction Interministérielle sur la Signalisation Routière (IISR).
+        La <strong>couleur marquage au sol</strong> est le premier niveau de lecture de la <Link href="/guides/signalisation-horizontale-et-verticale/">signalisation horizontale</Link>. Chaque couleur correspond à une catégorie de message codifiée par l&apos;Instruction Interministérielle sur la Signalisation Routière (IISR).
       </p>
 
       <h3>Blanc : le marquage standard</h3>
@@ -99,19 +99,20 @@ export default function Content() {
 
       <h2>Marquage au sol blanc signification : les lignes en détail</h2>
       <p>
-        Le blanc étant la couleur dominante, il est essentiel de comprendre les nuances entre les différentes lignes blanches. Voici ce que chaque type de ligne signifie.
+        Le blanc étant la couleur dominante, il est essentiel de comprendre les nuances entre les différentes lignes blanches. Voici ce que chaque type de ligne signifie du point de vue de la couleur. Les règles de conduite associées (stop, cédez-le-passage, priorité à droite, sanctions) sont détaillées dans notre guide du{' '}
+        <Link href="/guides/code-de-la-route-marquage-au-sol/">marquage au sol du code de la route</Link>.
       </p>
 
       <h3>Ligne continue</h3>
       <p>
-        La ligne continue blanche est la plus contraignante. Elle <strong>interdit tout franchissement et tout chevauchement</strong>. En axe de chaussée, elle sépare les deux sens de circulation et interdit le dépassement. En rive, elle délimite la chaussée et interdit l&apos;arrêt.
+        La ligne continue blanche est la plus contraignante. Elle <strong>interdit tout franchissement et tout chevauchement</strong>. En axe de chaussée, elle sépare les deux sens de circulation et interdit le dépassement. En rive, elle délimite le bord de la chaussée.
       </p>
       <p>
         <strong>Caractéristiques :</strong>
       </p>
       <ul>
-        <li>Largeur : 2U ou 3U (U = unité de base, 6 cm en agglomération, 7,5 cm hors agglomération)</li>
-        <li>Franchissement interdit = contravention de 4e classe (135 EUR, retrait de 3 points)</li>
+        <li>Largeur : 2u ou 3u. Selon l&apos;article 113-1 de la 7e partie de l&apos;IISR, l&apos;unité u vaut 7,5 cm sur autoroute et route à chaussées séparées, 6 cm sur les routes importantes, 5 cm sur les autres routes et 3 cm sur les pistes cyclables</li>
+        <li>Franchissement interdit par l&apos;article R. 412-19 du code de la route = contravention de 4e classe (135 EUR, retrait de 3 points)</li>
       </ul>
 
       <h3>Ligne discontinue</h3>
@@ -119,8 +120,8 @@ export default function Content() {
         La ligne discontinue autorise le franchissement. En axe, elle permet le dépassement si la visibilité est suffisante. Le rapport entre les pleins et les vides définit le type de ligne :
       </p>
       <ul>
-        <li><strong>Ligne T1 (dépassement) :</strong> 3 m de plein / 1,33 m de vide</li>
-        <li><strong>Ligne T3 (guidage) :</strong> Traits courts de 20 cm, intervalles de 50 cm, pour guider dans les carrefours</li>
+        <li><strong>Ligne T1 (axiale courante) :</strong> 3 m de plein / 10 m de vide, selon l&apos;article 113-1 de la 7e partie de l&apos;IISR</li>
+        <li><strong>Ligne T3 (annonce d&apos;une ligne continue) :</strong> 3 m de plein / 1,33 m de vide, selon le même article de l&apos;IISR</li>
         <li><strong>Ligne T1 rapprochée :</strong> Annonce une ligne continue imminente</li>
       </ul>
 
@@ -131,7 +132,7 @@ export default function Content() {
 
       <h3>Passages piétons</h3>
       <p>
-        Les bandes blanches parallèles (dites &laquo; zebra &raquo;) délimitent les passages piétons. Leur <strong>signification marquage au sol</strong> est claire : le piéton est prioritaire. Le non-respect de cette priorité est sanctionné de 135 EUR d&apos;amende et d&apos;un retrait de 6 points.
+        Les bandes blanches parallèles (dites &laquo; zebra &raquo;) délimitent les <Link href="/guides/passage-pieton-parking-norme/">passages piétons</Link>. Leur <strong>signification marquage au sol</strong> est claire : le piéton est prioritaire. Le non-respect de cette priorité est sanctionné de 135 EUR d&apos;amende et d&apos;un retrait de 6 points.
       </p>
 
       <h3>Flèches directionnelles</h3>
@@ -146,7 +147,7 @@ export default function Content() {
 
       <h3>Ligne jaune en zigzag : arrêt de bus et taxi</h3>
       <p>
-        La ligne jaune en zigzag tracée le long du trottoir matérialise un arrêt de bus ou une station de taxi. <strong>Il est interdit de s&apos;arrêter ou de stationner</strong> sur toute la zone couverte par ce marquage, même pour &laquo; juste une minute &raquo;.
+        La ligne jaune en zigzag tracée le long du trottoir matérialise un arrêt d&apos;autobus (article 118-3 de la 7e partie de l&apos;IISR). <strong>Il est interdit de s&apos;arrêter ou de stationner</strong> sur toute la zone couverte par ce marquage, même pour &laquo; juste une minute &raquo;.
       </p>
       <p>
         Prenons l&apos;exemple d&apos;un commerçant qui laisse régulièrement son utilitaire sur le zigzag jaune devant sa boutique : il s&apos;expose à une amende à chaque constat.
@@ -154,7 +155,7 @@ export default function Content() {
 
       <h3>Ligne jaune et stationnement : la bande continue le long du trottoir</h3>
       <p>
-        Une bande jaune continue peinte sur la bordure du trottoir signifie <strong>stationnement interdit</strong>. C&apos;est l&apos;équivalent au sol d&apos;un panneau d&apos;interdiction de stationner. La différence : la bande jaune est souvent plus visible et ne peut pas être masquée par la végétation.
+        Selon l&apos;article 118-2 de la 7e partie de l&apos;IISR, une ligne jaune discontinue peinte sur la bordure du trottoir signifie <strong>stationnement interdit</strong>, et une ligne jaune continue signifie <strong>arrêt et stationnement interdits</strong>. C&apos;est l&apos;équivalent au sol d&apos;un panneau d&apos;interdiction de stationner. La différence : la bande jaune est souvent plus visible et ne peut pas être masquée par la végétation.
       </p>
 
       <h3>Ligne jaune continue en axe de chaussée</h3>
@@ -242,7 +243,7 @@ export default function Content() {
         Même dans un parking privé ouvert au public (supermarché, centre commercial, clinique), certaines obligations s&apos;imposent :
       </p>
       <ul>
-        <li><strong>Places PMR :</strong> Nombre minimal réglementaire (2% des places, minimum 1), marquage blanc (fond bleu facultatif) + pictogramme + panneau</li>
+        <li><strong>Places PMR :</strong> Nombre minimal réglementaire (2 % des places arrondis à l&apos;unité supérieure dans un ERP neuf, selon l&apos;article 3 de l&apos;arrêté du 20 avril 2017), marquage blanc (fond bleu facultatif) + pictogramme + panneau</li>
         <li><strong>Sens de circulation :</strong> Flèches au sol et signalisation verticale recommandées</li>
         <li><strong>Passages piétons :</strong> Obligatoires aux points de conflit véhicules/piétons</li>
         <li><strong>Issues de secours :</strong> Marquage au sol pour les cheminements d&apos;évacuation</li>
@@ -264,7 +265,8 @@ export default function Content() {
 
       <h3>L&apos;exemple d&apos;un parking d&apos;hypermarché</h3>
       <p>
-        Prenons l&apos;exemple d&apos;un hypermarché qui reprend intégralement le marquage de son parking. Le plan peut comprendre des places blanches standard, des places PMR avec pictogramme sur fond bleu, des places vertes pour les véhicules électriques, un cheminement piéton et des flèches directionnelles. Un chantier de nuit évite de perturber l&apos;activité commerciale.
+        Prenons l&apos;exemple d&apos;un hypermarché qui reprend intégralement le marquage de son parking. Le plan peut comprendre des places blanches standard, des places PMR avec pictogramme sur fond bleu, des places vertes pour les véhicules électriques, un cheminement piéton et des flèches directionnelles. Un chantier de nuit évite de perturber l&apos;activité commerciale. Pour estimer le budget, consultez notre guide du prix du{' '}
+        <Link href="/guides/prix-marquage-sol-parking/">marquage au sol de parking</Link>.
       </p>
 
       <h2>Tableau récapitulatif : couleur, type et signification du marquage au sol</h2>
@@ -521,7 +523,7 @@ export default function Content() {
         <strong>Renov&apos;Route vous accompagne</strong> dans le <Link href="/competences/tracage-retracage-parking">traçage et retraçage</Link> de vos espaces de circulation. Depuis 2016, nous avons réalisé plus de 1 000 projets pour des enseignes comme Carrefour, Lidl et McDonald&apos;s, en respectant les normes NF EN 1436 et l&apos;IISR.
       </p>
       <p>
-        <strong><Link href="/devis">Demandez votre devis gratuit</Link></strong> en 48h ou appelez le 07 86 81 96 92. Un expert Renov&apos;Route vous conseillé sur le marquage adapté à votre site.
+        <strong><Link href="/devis">Demandez votre devis gratuit</Link></strong> en 48h ou appelez le 07 86 81 96 92. Un expert Renov&apos;Route vous conseille sur le marquage adapté à votre site.
       </p>
     </>
   )

@@ -12,6 +12,10 @@ RewriteRule ^guides/nids-de-poule-hiver-2026-solutions/?$ https://renov-route.co
 # vaut 2 octets en UTF-8. [^e] est indispensable : accepter le « e » simple ferait
 # boucler la vraie page sur elle-meme.
 RewriteRule ^competences/r[^e]{1,2}sine-sol-marquage-int[^e]{1,2}rieur/?$ https://renov-route.com/competences/resine-sol-marquage-interieur/ [R=301,L]
+RewriteRule ^guides/parking-visiteurs-am[^e]{1,2}nagement/?$ https://renov-route.com/guides/parking-visiteurs-amenagement/ [R=301,L]
+RewriteRule ^guides/nid-de-poule-responsabilit[^e]{1,2}-parking/?$ https://renov-route.com/guides/nid-de-poule-responsabilite-parking/ [R=301,L]
+RewriteRule ^guides/reparation-chauss[^e]{1,2}e-parking-methodes-prix/?$ https://renov-route.com/guides/reparation-chaussee-parking-methodes-prix/ [R=301,L]
+RewriteRule ^guides/duree-vie-marquage-au-sol/?$ https://renov-route.com/guides/duree-vie-marquage-sol-parking/ [R=301,L]
 
 # Canonicalisation en UN saut : schema, hote et slash final d'un coup.
 # Place avant les regles HTTPS et www a dessein — sinon une requete

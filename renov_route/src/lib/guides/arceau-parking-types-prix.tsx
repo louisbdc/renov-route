@@ -354,11 +354,11 @@ export default function Content() {
       </ol>
 
       <h2>Arceau parking et accessibilité PMR</h2>
-      <p>Les places PMR méritent une attention particulière. La réglementation impose :</p>
+      <p>Les places PMR méritent une attention particulière. Dans les parcs des ERP neufs, la réglementation impose :</p>
       <ul>
-        <li><strong>2% des places</strong> (minimum 1) doivent être PMR</li>
-        <li>Dimensions minimales : <strong>3,30 m x 5 m</strong> (espace de manoeuvre pour fauteuil roulant)</li>
-        <li><Link href="/competences/tracage-retracage-parking">Marquage au sol spécifique</Link> : pictogramme PMR, lignes bleues</li>
+        <li><strong>2 % des places</strong> au minimum, arrondi à l&apos;unité supérieure, doivent être adaptées (article 3 de l&apos;arrêté du 20 avril 2017)</li>
+        <li>Dimensions minimales : <strong>3,30 m x 5 m</strong>, sur un espace horizontal au dévers près inférieur ou égal à 2 % (même article 3)</li>
+        <li><Link href="/competences/tracage-retracage-parking">Marquage au sol spécifique</Link> : pictogramme PMR peint en blanc, le seul marquage imposé par l&apos;IISR ; les lignes bleues sont facultatives</li>
         <li><Link href="/competences/signalisation-verticale">Panneau de signalisation verticale</Link> PMR</li>
       </ul>
       <p>
@@ -413,7 +413,7 @@ export default function Content() {
 
       <h3>Quelle différence entre un arceau parking et un arceau vélo parking ?</h3>
       <p>
-        L&apos;arceau vélo parking (ou arceau range-vélo) sert à attacher les vélos, pas à bloquer les voitures. Sa forme en U inversé est plus étroite (40-60 cm). Ne confondez pas les deux lors de votre commande.
+        L&apos;arceau vélo parking (ou arceau range-vélo) sert à attacher les vélos, pas à bloquer les voitures. Sa forme en U inversé est plus étroite (40-60 cm). Dans les bâtiments soumis à l&apos;obligation de stationnement sécurisé des vélos, l&apos;arrêté du 30 juin 2022 prévoit 1,5 m² au minimum par emplacement, hors espace de dégagement. Ne confondez pas les deux lors de votre commande.
       </p>
 
       <h2>Protégez votre parking efficacement</h2>

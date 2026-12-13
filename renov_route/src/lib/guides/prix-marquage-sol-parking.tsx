@@ -5,7 +5,7 @@ import Link from 'next/link'
 export const meta: Guide = {
   slug: 'prix-marquage-sol-parking',
   title: 'Prix marquage au sol parking : tarifs détaillés et devis (2026)',
-  metaTitle: 'Prix marquage au sol parking : dès 2,50 €/ml (tarifs 2026)',
+  metaTitle: 'Prix marquage au sol parking : dès 2,50 €/ml',
   metaDescription: 'Prix marquage au sol parking en 2026 : tarifs au m² et par place, exemples de devis, comparatif peinture/résine/thermocollé. Devis gratuit en 48h.',
   publishDate: '2026-03-04',
   updatedDate: '2026-08-08',
@@ -118,12 +118,15 @@ export default function Content() {
       <p>
         Le tarif varie selon le type de prestation. Le traçage ou retraçage de places de
         stationnement standard est la prestation la plus courante et la plus économique.
-        Les places PMR, qui nécessitent un marquage complet avec pictogramme réglementaire,
+        Les places PMR, qui nécessitent un marquage complet sur 3,30 m de large (article 3 de
+        l&apos;arrêté du 20 avril 2017) avec un pictogramme de 1 m x 1,20 m au centre ou de
+        0,50 m x 0,60 m sur les limites (article 118-2 de la 7e partie de l&apos;IISR),
         représentent un coût plus élevé par unité.
       </p>
       <p>
-        La signalisation au sol (flèches directionnelles, passages piétons, zébras, textes
-        au sol, pictogrammes) est tarifée à la pièce ou au m² selon la prestation. Le coût
+        La signalisation au sol (flèches directionnelles, passages piétons à bandes de 50 cm
+        selon l&apos;article 118 de la 7e partie de l&apos;IISR, zébras, textes au sol,
+        pictogrammes) est tarifée à la pièce ou au m² selon la prestation. Le coût
         dépend de la complexité du marquage, du type de peinture utilisé et de la surface
         concernée.
       </p>
@@ -136,7 +139,8 @@ export default function Content() {
       <p>
         Prenons l&apos;exemple d&apos;une gestionnaire de supermarché. Son parking
         de 50 places n&apos;avait pas été retracé depuis six ans. Les lignes étaient presque
-        invisibles et deux places PMR manquaient de pictogramme. Après diagnostic, le projet
+        invisibles et deux places PMR manquaient du marquage au sol qu&apos;impose l&apos;article 3
+        de l&apos;arrêté du 20 avril 2017. Après diagnostic, le projet
         comprenait le retraçage de toutes les places, la mise en conformité PMR, la pose de
         flèches directionnelles, de passages piétons et un nettoyage haute pression préalable.
       </p>
@@ -195,7 +199,11 @@ export default function Content() {
         Un parking rectangulaire avec des places droites coûte moins cher qu&apos;un parking
         en épi, en bataille, avec des courbes ou des zones de manoeuvre complexes. Les
         pictogrammes PMR, logos d&apos;entreprise et marquages spéciaux (texte, symboles)
-        ajoutent aussi au coût.
+        ajoutent aussi au coût, tout comme les marquages colorés (voir la{' '}
+        <Link href="/guides/marquage-au-sol-signification-couleurs/">signification des couleurs au sol</Link>).
+        Un site industriel, avec ses allées piétonnes et ses zones de stockage, relève
+        plutôt du{' '}
+        <Link href="/guides/marquage-au-sol-entreprise-industriel/">marquage au sol en entreprise</Link>.
       </p>
 
       <h3>5. La localisation géographique</h3>
@@ -297,6 +305,8 @@ export default function Content() {
       <p>
         Pour un parking de 30 places avec retraçage des lignes, flèches et passages piétons,
         comptez entre 1 800 € et 4 500 € HT selon le type de peinture et l&apos;état du sol.
+        Si le parking dessert un ERP, prévoyez au moins une place PMR : l&apos;article 3 de
+        l&apos;arrêté du 20 avril 2017 impose 2 % des places, arrondis à l&apos;unité supérieure.
         Un devis personnalisé permet d&apos;affiner cette estimation.
       </p>
 
@@ -324,8 +334,9 @@ export default function Content() {
       <h3>La TVA s&apos;applique-t-elle au taux réduit ?</h3>
       <p>
         Non, le marquage au sol de parking relève du taux de TVA normal (20%). Le taux réduit
-        de 10% ne s&apos;applique qu&apos;aux travaux d&apos;amélioration des logements de
-        plus de 2 ans, pas aux parkings.
+        de 10% de l&apos;article 279-0 bis du code général des impôts ne vise que les travaux
+        dans des locaux d&apos;habitation achevés depuis plus de 2 ans, pas les parkings de
+        commerces ou d&apos;entreprises.
       </p>
 
       <h2>Obtenez votre devis personnalisé</h2>

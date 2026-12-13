@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Réparation de nids de poule : intervention et devis en 48h',
+  title: 'Réparation de nids de poule : devis en 48h',
   description:
     'Rénov\'Route répare durablement les nids de poule sur vos parkings et routes à Lyon. Solution innovante et résistante. Obtenez votre devis en 48h.',
   alternates: {

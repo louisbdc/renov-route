@@ -33,7 +33,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!city) return { title: 'Page introuvable' }
 
   const title = `Marquage au sol ${city.name} (${city.postalCode})`
-  const description = `Entreprise de marquage au sol à ${city.name} : parking, voirie, industriel, PMR. Depuis 2016, 1 000+ chantiers. Devis gratuit en 48h. Peintures certifiées NF EN 1436.`
+  const description = city.metaDescription
+    ?? `Marquage au sol à ${city.name} (${city.postalCode}) : parking, voirie, industriel, PMR. 1 000+ chantiers depuis 2016, peintures NF EN 1436. Devis gratuit en 48h.`
   const url = `https://renov-route.com/${slug}/`
 
   // Les communes sans contenu différencié restent accessibles mais ne sont pas

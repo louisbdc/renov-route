@@ -179,6 +179,41 @@ export default function LocalCityPage({ city }: LocalCityPageProps) {
                     Tous nos marquages sont réalisés avec des peintures routières <Link href="/guides/norme-nf-en-1436-marquage-routier/" className="underline hover:text-[#FACC15]">certifiées NF EN 1436</Link>, garantissant une durabilité de 2 à 5 ans selon le trafic.
                   </p>
                 </div>
+                {/* Récapitulatif : uniquement des données déjà affichées sur la page */}
+                <table className="mt-10 w-full text-left text-sm sm:text-base border border-slate-200">
+                  <caption className="text-left text-[11px] font-black uppercase tracking-[0.25em] text-[#0F172A] mb-3">
+                    Marquage au sol à {city.name} en bref
+                  </caption>
+                  <tbody className="text-slate-600 font-medium">
+                    <tr className="border-t border-slate-200">
+                      <th scope="row" className="p-3 font-black text-[#0F172A]">Zone</th>
+                      <td className="p-3">
+                        {city.fullName}
+                        {city.distanceFromTassin > 0 && `, à ${city.distanceFromTassin} km de notre siège de Tassin-la-Demi-Lune`}
+                      </td>
+                    </tr>
+                    <tr className="border-t border-slate-200">
+                      <th scope="row" className="p-3 font-black text-[#0F172A]">Prestations</th>
+                      <td className="p-3">Parking, voirie, marquage industriel, PMR, résine de sol, nids de poule</td>
+                    </tr>
+                    <tr className="border-t border-slate-200">
+                      <th scope="row" className="p-3 font-black text-[#0F172A]">Peintures</th>
+                      <td className="p-3">Certifiées NF EN 1436, durabilité de 2 à 5 ans selon le trafic</td>
+                    </tr>
+                    <tr className="border-t border-slate-200">
+                      <th scope="row" className="p-3 font-black text-[#0F172A]">Références</th>
+                      <td className="p-3">
+                        {city.references && city.references.length > 0
+                          ? city.references.map(r => r.client).join(', ')
+                          : '1 000+ chantiers depuis 2016'}
+                      </td>
+                    </tr>
+                    <tr className="border-t border-slate-200">
+                      <th scope="row" className="p-3 font-black text-[#0F172A]">Devis</th>
+                      <td className="p-3">Gratuit, détaillé, remis en 48h après visite sur site</td>
+                    </tr>
+                  </tbody>
+                </table>
               </div>
 
               {/* Carte Google Maps */}
